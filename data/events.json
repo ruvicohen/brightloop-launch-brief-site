@@ -1,0 +1,4665 @@
+[
+ {
+  "id": "evt-claude-code-65213349",
+  "competitor": "Claude Code",
+  "product": "Claude Code",
+  "title": "Claude Code 2.1.349",
+  "summary": null,
+  "event_type": "bugfix_patch",
+  "availability": "beta",
+  "capabilities": [
+   "Added a sign-in prompt when an MCP server or a claude.ai connector asks for authentication during a tool call",
+   "Added `CLAUDE_CODE_WEB_SEARCH_MODEL` to choose the model that runs web searches and summarizes the results",
+   "Fixed Claude Code turning written unicode escapes such as `\\u00e9` into characters in files, edits and commands",
+   "Fixed Claude replacing a long conversation with a summary on your return after you had turned idle compaction off (anthropics/claude-code#108089)",
+   "Fixed sessions forked in VS Code or with the Agent SDK's `forkSession()` losing earlier messages after a very long message",
+   "Fixed text typed while the rewind menu is open getting lost or moving the menu's selection: it now closes the menu and goes into the prompt",
+   "Fixed several lines pasted into an answer to Claude's question showing as one line with `�` between them",
+   "Fixed the IDE's open file or selected lines disappearing from the prompt when MCP servers reloaded in the background",
+   "Fixed Claude sometimes applying a queued request to a file that you opened in the IDE after sending the request",
+   "Fixed Claude sometimes ignoring a request typed right after a pasted email that ends in a quoted line, in the desktop app and VS Code (regression in 2.1.347)"
+  ],
+  "affected_plans": [],
+  "integrations": [
+   "GitHub"
+  ],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "low",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: github.com/anthropics/claude-code/blob/main/CHANGELOG.md (official, Wed 16 Dec 17:17 IL). First collected 2026-12-16T21:08:58Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-16T15:17:50Z",
+  "reported_local": "Wed 16 Dec 17:17 IL",
+  "first_seen_at": "2026-12-16T21:08:58.979702+00:00",
+  "last_updated_at": "2026-12-16T21:08:58.979702+00:00",
+  "field_sources": {
+   "product": "rule",
+   "event_type": "rule",
+   "availability": "rule",
+   "integrations": "rule",
+   "capabilities": "rule"
+  },
+  "skip_reason": "small release: bugfix_patch, medium relevance",
+  "evidence": [
+   {
+    "id": "@anthropic-ai/claude-code@2.1.349",
+    "source": "github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+    "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21349",
+    "ts_original": "2026-12-16T15:17:50.010Z",
+    "ts_utc": "2026-12-16T15:17:50Z",
+    "ts_precision": "exact",
+    "collected_at": "2026-12-16T21:08:58Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Claude Code 2.1.349\n- Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://github.com/anthropics/claude-code/issues\n- Added Claude Platform, a built-in plugin that searches the Claude API docs as you "
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-claude-code-a5de697c",
+  "competitor": "Claude Code",
+  "product": "Claude Code",
+  "title": "Claude Code 2.1.350",
+  "summary": null,
+  "event_type": "bugfix_patch",
+  "availability": "unknown",
+  "capabilities": [
+   "Bug fixes and reliability improvements"
+  ],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "low",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: github.com/anthropics/claude-code/blob/main/CHANGELOG.md (official, Wed 16 Dec 21:16 IL). First collected 2026-12-16T21:08:58Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-16T19:16:30Z",
+  "reported_local": "Wed 16 Dec 21:16 IL",
+  "first_seen_at": "2026-12-16T21:08:58.979702+00:00",
+  "last_updated_at": "2026-12-16T21:08:58.979702+00:00",
+  "field_sources": {
+   "product": "rule",
+   "event_type": "rule",
+   "capabilities": "rule"
+  },
+  "skip_reason": "small release: bugfix_patch, low relevance",
+  "evidence": [
+   {
+    "id": "@anthropic-ai/claude-code@2.1.350",
+    "source": "github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+    "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21350",
+    "ts_original": "2026-12-16T19:16:30.877Z",
+    "ts_utc": "2026-12-16T19:16:30Z",
+    "ts_precision": "exact",
+    "collected_at": "2026-12-16T21:08:58Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Claude Code 2.1.350\n- Bug fixes and reliability improvements"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-bolt-2bba801e",
+  "competitor": "Bolt",
+  "product": "Bolt Database",
+  "title": "Bolt database tables are now private by default",
+  "summary": null,
+  "event_type": "security_default",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "high",
+  "status": "this_week",
+  "action": "Add \"Bolt database tables are now private by default\" to this week's competitor notes.",
+  "why": "One report: support.bolt.new/release-notes (official, Mon 14 Dec to Sun 20 Dec (week only)). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-14/2026-12-20",
+  "reported_local": "Mon 14 Dec to Sun 20 Dec (week only)",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "product": "rule",
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "bolt:a77a2f2cdbe4829a#bolt-database-tables-are-now-private-by-default",
+    "source": "support.bolt.new/release-notes",
+    "url": "https://support.bolt.new/release-notes#dec-14-20",
+    "ts_original": "Dec 14 - 20",
+    "ts_utc": "2026-12-14/2026-12-20",
+    "ts_precision": "week-range",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Bolt database tables are now private by default\nStarting December 14, 2026, Bolt database will keep tables private by default, and your app will need to have explicit permissions to read or write information to the database. This applies to new database tables created after December 14, so existing "
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-bolt-638d03eb",
+  "competitor": "Bolt",
+  "product": null,
+  "title": "Bolt Forge research preview has ended",
+  "summary": null,
+  "event_type": "availability_change",
+  "availability": "preview",
+  "capabilities": [
+   "New subscribers : Lite is no longer available to new subscribers."
+  ],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "high",
+  "status": "this_week",
+  "action": "Add \"Bolt Forge research preview has ended\" to this week's competitor notes.",
+  "why": "One report: support.bolt.new/release-notes (official, Mon 30 Nov to Sun 6 Dec (week only)). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-11-30/2026-12-06",
+  "reported_local": "Mon 30 Nov to Sun 6 Dec (week only)",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule",
+   "availability": "rule",
+   "capabilities": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "bolt:92668c7650dbb224#bolt-forge-research-preview-has-ended",
+    "source": "support.bolt.new/release-notes",
+    "url": "https://support.bolt.new/release-notes#nov-30-dec-6",
+    "ts_original": "Nov 30 - Dec 6",
+    "ts_utc": "2026-11-30/2026-12-06",
+    "ts_precision": "week-range",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Bolt Forge research preview has ended\nThe Bolt Forge research preview ended on November 30. Forge is now available only on the Lite plan.\n- Pro subscribers : Forge is no longer included. The agent picker shows Standard and Max, and projects you built with Forge open with the Standard agent. Unused F"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-bolt-6d671380",
+  "competitor": "Bolt",
+  "product": null,
+  "title": "After Bolt finishes building a prompt, it can now suggest a few prompts you might want to build next",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: support.bolt.new/release-notes (official, Mon 30 Nov to Sun 6 Dec (week only)). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-11-30/2026-12-06",
+  "reported_local": "Mon 30 Nov to Sun 6 Dec (week only)",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "bolt:92668c7650dbb224#follow-up-prompts",
+    "source": "support.bolt.new/release-notes",
+    "url": "https://support.bolt.new/release-notes#nov-30-dec-6",
+    "ts_original": "Nov 30 - Dec 6",
+    "ts_utc": "2026-11-30/2026-12-06",
+    "ts_precision": "week-range",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "After Bolt finishes building a prompt, it can now suggest a few prompts you might want to build next. Follow-up prompts appear as buttons above the chatbox. Click the button to add the prompt to the chatbox, edit it if you want, then send it. Follow-up prompts appear only when Bolt has a clear next "
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-bolt-7f75e44d",
+  "competitor": "Bolt",
+  "product": null,
+  "title": "Bolt: See notifications from all your workspaces in one place",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [
+   "Someone invites you to a project or changes your role in a project.",
+   "Someone mentions you in a comment or replies in a thread you're part of.",
+   "Someone comments on a project (if you've selected to get notifications for all comments ).",
+   "Your payment fails.",
+   "You get your monthly token refill after running out of tokens the previous month."
+  ],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: support.bolt.new/release-notes (official, Mon 14 Dec to Sun 20 Dec (week only)). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-14/2026-12-20",
+  "reported_local": "Mon 14 Dec to Sun 20 Dec (week only)",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule",
+   "capabilities": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "bolt:a77a2f2cdbe4829a#see-notifications-from-all-your-workspaces-in-one-place",
+    "source": "support.bolt.new/release-notes",
+    "url": "https://support.bolt.new/release-notes#dec-14-20",
+    "ts_original": "Dec 14 - 20",
+    "ts_utc": "2026-12-14/2026-12-20",
+    "ts_precision": "week-range",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "See notifications from all your workspaces in one place\nYou can now see notifications from across your personal and team workspaces in a notifications panel on the Bolt homepage. You'll get a notification when:\n- Someone invites you to a project or changes your role in a project.\n- Someone mentions "
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-bolt-84c4cebf",
+  "competitor": "Bolt",
+  "product": null,
+  "title": "New homepage sidebar and templates in Bolt",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [
+   "All projects opens the Projects page, with All , Starred , and Shared with you tabs. You can search, filter by status or creator, and sort your projects.",
+   "Published shows only your published projects.",
+   "New project , Search , and Invite let you start a project, jump to a project by name, or invite team members."
+  ],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "high",
+  "status": "this_week",
+  "action": "Add \"New homepage sidebar and templates in Bolt\" to this week's competitor notes.",
+  "why": "One report: support.bolt.new/release-notes (official, Mon 7 Dec to Sun 13 Dec (week only)). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-07/2026-12-13",
+  "reported_local": "Mon 7 Dec to Sun 13 Dec (week only)",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule",
+   "capabilities": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "bolt:e97871e94c46d2b1#new-homepage-sidebar-and-templates-in-bolt",
+    "source": "support.bolt.new/release-notes",
+    "url": "https://support.bolt.new/release-notes#dec-7-13",
+    "ts_original": "Dec 7 - 13",
+    "ts_utc": "2026-12-07/2026-12-13",
+    "ts_precision": "week-range",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "New homepage sidebar and templates in Bolt\nThe left sidebar on the Bolt homepage has been updated:\n- All projects opens the Projects page, with All , Starred , and Shared with you tabs. You can search, filter by status or creator, and sort your projects.\n- Published shows only your published project"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-bolt-f3bfc7c5",
+  "competitor": "Bolt",
+  "product": null,
+  "title": "Delete your account in your Bolt account settings",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: support.bolt.new/release-notes (official, Mon 30 Nov to Sun 6 Dec (week only)). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-11-30/2026-12-06",
+  "reported_local": "Mon 30 Nov to Sun 6 Dec (week only)",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "bolt:92668c7650dbb224#delete-your-account-in-your-bolt-account-settings",
+    "source": "support.bolt.new/release-notes",
+    "url": "https://support.bolt.new/release-notes#nov-30-dec-6",
+    "ts_original": "Nov 30 - Dec 6",
+    "ts_utc": "2026-11-30/2026-12-06",
+    "ts_precision": "week-range",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Delete your account in your Bolt account settings\nYou can now delete your Bolt account in your Bolt, in your account settings. Previously, you deleted your account in your StackBlitz settings at stackblitz.com. Deleting your Bolt account also deletes your StackBlitz account, and you can't undo it.\nB"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-claude-code-39bc3233",
+  "competitor": "Claude Code",
+  "product": "Claude Code",
+  "title": "Claude Code 2.1.347",
+  "summary": null,
+  "event_type": "bugfix_patch",
+  "availability": "beta",
+  "capabilities": [
+   "Added `/eval-builder` (beta on paid Claude plans) to test `/code-review` on your past pull requests and see if a `REVIEW.md` change helps",
+   "Added a prompt in VS Code and background sessions before a conversation continues on a different account or organization than it started on (rolling out)",
+   "Added retries to OpenTelemetry exports over HTTP when the collector can't be reached, and support for IPv6 addresses and `user:password@` in endpoints",
+   "Added search to Claude's Artifact tool, so that it can find your artifacts by title",
+   "Added a warning when removing a plugin marketplace or running `claude plugin prune` can't delete a plugin's saved options or secrets",
+   "Added a warning to `/logout` and `claude auth logout` that names the MCP server logins that could not be revoked",
+   "Fixed Claude being told to carry on with its last task and ask you nothing after `/compact`, or when a compaction runs just before your new prompt",
+   "Fixed Claude Code telling you to run `/login` or sign in when a firewall, proxy or organization policy refuses a request (403)",
+   "Fixed Re-authenticate in `/mcp` signing you out of some servers; to revoke the old token, choose Clear authentication first (anthropics/claude-code#113862)",
+   "Fixed MCP tools missing or out of date for a whole session when an HTTP server's first list of them is cut off, or they change while Claude Code loads them"
+  ],
+  "affected_plans": [
+   "Team",
+   "Enterprise"
+  ],
+  "integrations": [
+   "GitHub"
+  ],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "low",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: github.com/anthropics/claude-code/blob/main/CHANGELOG.md (official, Mon 14 Dec 19:01 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-14T17:01:17Z",
+  "reported_local": "Mon 14 Dec 19:01 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "product": "rule",
+   "event_type": "rule",
+   "availability": "rule",
+   "affected_plans": "rule",
+   "integrations": "rule",
+   "capabilities": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "@anthropic-ai/claude-code@2.1.347",
+    "source": "github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+    "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21347",
+    "ts_original": "2026-12-14T17:01:17.947Z",
+    "ts_utc": "2026-12-14T17:01:17Z",
+    "ts_precision": "exact",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Claude Code 2.1.347\n- Added `/eval-builder` (beta on paid Claude plans) to test `/code-review` on your past pull requests and see if a `REVIEW.md` change helps\n- Added a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press `ctrl+x"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-claude-code-69d612d4",
+  "competitor": "Claude Code",
+  "product": "Claude Code",
+  "title": "Claude Code 2.1.340",
+  "summary": null,
+  "event_type": "bugfix_patch",
+  "availability": "unknown",
+  "capabilities": [
+   "Added `lockedEffortLevel` to managed settings, so admins can lock the effort level for their organization",
+   "Added warnings when a plugin that your organization set up can't be installed, and when `claude -p` can't save its transcript",
+   "Gateway: Added `managed.require_loaded_settings`, which refuses requests from people whose Claude Code hasn't loaded your organization's settings",
+   "Gateway: Added sign-ins, and each request's IP address and user agent, to the audit events",
+   "Gateway: Added startup warnings for four settings that Claude Desktop stops accepting on December 17, 2026, such as `chatTabEnabled`",
+   "Fixed Claude Code crashing in Intel (x64) Linux containers on Macs with Apple silicon",
+   "Fixed messages sometimes missing from a resumed conversation after Claude Code was killed in the middle of a response",
+   "Fixed Claude Code hanging when git doesn't respond, such as when you quit, resume a session or use a worktree",
+   "Fixed pasted text being lost when you paste twice in quick succession, and some garbled non-English characters",
+   "Fixed a message you type at startup being taken as your answer to the question about Remote Control"
+  ],
+  "affected_plans": [
+   "Enterprise"
+  ],
+  "integrations": [
+   "GitHub",
+   "Slack"
+  ],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "low",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: github.com/anthropics/claude-code/blob/main/CHANGELOG.md (official, Tue 8 Dec 22:08 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-08T20:08:00Z",
+  "reported_local": "Tue 8 Dec 22:08 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "product": "rule",
+   "event_type": "rule",
+   "affected_plans": "rule",
+   "integrations": "rule",
+   "capabilities": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "@anthropic-ai/claude-code@2.1.340",
+    "source": "github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+    "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21340",
+    "ts_original": "2026-12-08T20:08:00.173Z",
+    "ts_utc": "2026-12-08T20:08:00Z",
+    "ts_precision": "exact",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Claude Code 2.1.340\n- Added `lockedEffortLevel` to managed settings, so admins can lock the effort level for their organization\n- Added Google sign-in in `/login` for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud creden"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-claude-code-6cb5a3d4",
+  "competitor": "Claude Code",
+  "product": "Claude Code",
+  "title": "Claude Code 2.1.341",
+  "summary": null,
+  "event_type": "bugfix_patch",
+  "availability": "ga",
+  "capabilities": [
+   "Added `customHeadersHelper`, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token",
+   "Fixed sessions starting in auto mode when `\"defaultMode\": \"default\"` is at the top level of your managed or user settings; they now start in manual mode",
+   "Fixed remote MCP servers asking you to sign in again after several sessions used them at once, and your answer to a server's question sometimes being lost",
+   "Fixed images sometimes being dropped from the conversation",
+   "Fixed compaction failing in conversations with many large images, and some turns that read many large files ending with \"Autocompact is thrashing\"",
+   "Fixed scheduled tasks sometimes running in several sessions at once, or not running in a background session that was restarted",
+   "Fixed background sessions sometimes repeating their first prompt or a tool call after a restart",
+   "Fixed auto mode denying some actions on models such as Sonnet 5.5 and Haiku 5.5; its notice about billed safety checks now waits for your answer",
+   "Fixed \"Always allow\" rules being asked for again after you accept a plan in the desktop app or an IDE",
+   "Fixed resumed sessions sometimes missing earlier messages in `claude -p`, and refusing edits to files that hadn't changed"
+  ],
+  "affected_plans": [],
+  "integrations": [
+   "GitHub",
+   "Slack"
+  ],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "low",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: github.com/anthropics/claude-code/blob/main/CHANGELOG.md (official, Wed 9 Dec 20:20 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-09T18:20:46Z",
+  "reported_local": "Wed 9 Dec 20:20 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "product": "rule",
+   "event_type": "rule",
+   "availability": "rule",
+   "integrations": "rule",
+   "capabilities": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "@anthropic-ai/claude-code@2.1.341",
+    "source": "github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+    "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21341",
+    "ts_original": "2026-12-09T18:20:46.534Z",
+    "ts_utc": "2026-12-09T18:20:46Z",
+    "ts_precision": "exact",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Claude Code 2.1.341\n- Added `customHeadersHelper`, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token\n- Fixed sessions starting in auto mode when `\"defaultMode\": \"default\"` is at the top level of your managed or user settings; they now start "
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-claude-code-96f94d57",
+  "competitor": "Claude Code",
+  "product": "Claude Code",
+  "title": "Claude Code 2.1.337",
+  "summary": null,
+  "event_type": "bugfix_patch",
+  "availability": "beta",
+  "capabilities": [
+   "Added `overflowY=\"scroll\"` for a mod's pane, unbound chords in `ui.key`, a spinner for a running `Progress`, and clickable file paths in a mod's Markdown",
+   "Added `/plugin install ` in the terminal: type or paste a `git@`, `https://` or `owner/repo` address to install a plugin and use it right away",
+   "Added picture cards for mods: in the terminal, a `Button` can hold `Box` and `Image` elements as one control",
+   "Added `built_in` to the MCP server details that hooks receive: Claude Desktop sets it on its own servers, some of which run commands or control the computer",
+   "Fixed more cases of Claude and artifact publish prompts calling an artifact private when other people can open it",
+   "Fixed Claude losing the git branch and status after a compaction in folders where `git status` is slow",
+   "Fixed multi-line commands copied from Claude's replies with their left margin not running correctly when pasted in shell mode",
+   "Fixed a long pasted `!` command running twice after pasting it again to expand it",
+   "Fixed a freeze when a long diff with tabs or thousands of small hunks was shown with syntax highlighting off",
+   "Fixed background sessions being restarted with \"Session not responding\" when they were only slow to start"
+  ],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "low",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: github.com/anthropics/claude-code/blob/main/CHANGELOG.md (official, Fri 4 Dec 19:10 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-04T17:10:04Z",
+  "reported_local": "Fri 4 Dec 19:10 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "product": "rule",
+   "event_type": "rule",
+   "availability": "rule",
+   "capabilities": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "@anthropic-ai/claude-code@2.1.337",
+    "source": "github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+    "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21337",
+    "ts_original": "2026-12-04T17:10:04.750Z",
+    "ts_utc": "2026-12-04T17:10:04Z",
+    "ts_precision": "exact",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Claude Code 2.1.337\n- Added `overflowY=\"scroll\"` for a mod's pane, unbound chords in `ui.key`, a spinner for a running `Progress`, and clickable file paths in a mod's Markdown\n- Added `/plugin install ` in the terminal: type or paste a `git@`, `https://` or `owner/repo` address to install a plugin a"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-claude-code-a6c1b070",
+  "competitor": "Claude Code",
+  "product": "Claude Code",
+  "title": "Claude Code 2.1.336",
+  "summary": null,
+  "event_type": "bugfix_patch",
+  "availability": "unknown",
+  "capabilities": [
+   "Added answering an in-process agent teammate's permission prompt from Remote Control",
+   "Added search to the command lists in `/help`, and changed search fields to one line instead of a box",
+   "Added clickable file names and labelled links in Claude Code Desktop's terminal (macOS and Linux)",
+   "Added a `claude plugin validate` warning for a plugin with files in its `bin/` folder, which claude.ai refuses; `--strict` now fails on such a plugin",
+   "Added a line that says when automatic compaction gives up",
+   "Added the time you last opened each artifact to the Artifact tool's list, so Claude can find what you opened recently",
+   "Fixed a freeze when an edit or overwrite changed thousands of lines; very long diffs now show their line counts, and ctrl+o shows the whole diff",
+   "Fixed exiting a worktree session hanging on a blank prompt for up to 10 minutes when git was slow or stuck",
+   "Fixed subagents and `/clear` each waiting 30 seconds before their first request in folders where `git status` is very slow",
+   "Windows: Fixed a script and the programs it ran, such as a running `rm`, going on after a Bash command was stopped"
+  ],
+  "affected_plans": [],
+  "integrations": [
+   "GitHub"
+  ],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "low",
+  "relevance": "high",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: github.com/anthropics/claude-code/blob/main/CHANGELOG.md (official, Thu 3 Dec 20:09 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-03T18:09:26Z",
+  "reported_local": "Thu 3 Dec 20:09 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "product": "rule",
+   "event_type": "rule",
+   "integrations": "rule",
+   "capabilities": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "@anthropic-ai/claude-code@2.1.336",
+    "source": "github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+    "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21336",
+    "ts_original": "2026-12-03T18:09:26.098Z",
+    "ts_utc": "2026-12-03T18:09:26Z",
+    "ts_precision": "exact",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Claude Code 2.1.336\n- Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console\n- Added support for a base URL on Amazon Bedrock, Mantle, Google Cloud's Agent Platform and "
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-claude-code-cdf36455",
+  "competitor": "Claude Code",
+  "product": "Claude Code",
+  "title": "Claude Code 2.1.339",
+  "summary": null,
+  "event_type": "bugfix_patch",
+  "availability": "ga",
+  "capabilities": [
+   "Added Haiku 5.5 to `/model` on Bedrock, Vertex and Foundry",
+   "Added Remote Control, `/background` and `/fork` to Code Mode",
+   "Added View live output to running commands in Remote Control sessions",
+   "Mods: Added messages, tools and a `from` option to `$.model.complete` and `$.model.stream`; `from` continues a conversation from its cached prefix",
+   "Self-hosted runner: Added a startup warning when the host config can't be copied; fix the cause before you next update",
+   "Fixed worktrees being removed although work had just been saved in them, a workflow was running in them, or the session was launched in them",
+   "Fixed Edit rewriting every line ending in files that mix CRLF and LF",
+   "Fixed a partly shown reply disappearing when the connection drops and Claude can't finish it",
+   "Fixed the first message after a pause, or after resuming a session, occasionally being sent twice and counted twice toward usage",
+   "Fixed `/btw` after a break making your next message pay for the whole conversation again; it now follows `promptCacheTtl`, not `subagentPromptCacheTtl`"
+  ],
+  "affected_plans": [],
+  "integrations": [
+   "GitHub"
+  ],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "low",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: github.com/anthropics/claude-code/blob/main/CHANGELOG.md (official, Mon 7 Dec 21:41 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-07T19:41:41Z",
+  "reported_local": "Mon 7 Dec 21:41 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "product": "rule",
+   "event_type": "rule",
+   "availability": "rule",
+   "integrations": "rule",
+   "capabilities": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "@anthropic-ai/claude-code@2.1.339",
+    "source": "github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+    "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21339",
+    "ts_original": "2026-12-07T19:41:41.406Z",
+    "ts_utc": "2026-12-07T19:41:41Z",
+    "ts_precision": "exact",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Claude Code 2.1.339\n- Added Haiku 5.5 to `/model` on Bedrock, Vertex and Foundry\n- Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy\n- Added a \"don't ask again\" choice to "
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-claude-code-da3abafc",
+  "competitor": "Claude Code",
+  "product": "Claude Code",
+  "title": "Claude Code 2.1.346",
+  "summary": null,
+  "event_type": "bugfix_patch",
+  "availability": "unknown",
+  "capabilities": [
+   "Added `sandbox.allowNewRepositories` for macOS: with it on, sandboxed commands can clone or create git repositories inside your project",
+   "Added a warning to `claude plugin uninstall` and `/plugin` when a plugin's saved options or secrets may not have been deleted, with what to do next",
+   "Added `OTEL_LOG_SYSTEM_PROMPTS`, which puts custom and appended system prompts on OpenTelemetry trace spans in terminal and SDK sessions; off by default",
+   "Added `error.type`, request settings and tool names to OpenTelemetry spans. Failed turns now have the status error, so check dashboards and alerts that count it",
+   "Fixed Claude often ignoring your next message after you press Esc on `/compact` or a `!` command, or `/rewind` to a command",
+   "Fixed \"Summarize from here\" in `/rewind` losing part of the conversation when you pick a message that comes before an earlier summary",
+   "Fixed deleting a background session in `claude agents` also deleting a worktree that another session uses, with its uncommitted changes",
+   "Fixed cloud and self-hosted sessions sometimes running an old message again after you press Stop, and Stop not ending a `/loop` that sets its own pace",
+   "Fixed subagents ending early, without a result, after they start a Monitor, and sometimes losing their task when they're resumed",
+   "Fixed commands with a `timeout` over 10 minutes being stopped early in `claude -p`, the Agent SDK and cloud sessions"
+  ],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "low",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: github.com/anthropics/claude-code/blob/main/CHANGELOG.md (official, Fri 11 Dec 20:45 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-11T18:45:41Z",
+  "reported_local": "Fri 11 Dec 20:45 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "product": "rule",
+   "event_type": "rule",
+   "capabilities": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "@anthropic-ai/claude-code@2.1.346",
+    "source": "github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+    "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21346",
+    "ts_original": "2026-12-11T18:45:41.515Z",
+    "ts_utc": "2026-12-11T18:45:41Z",
+    "ts_precision": "exact",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Claude Code 2.1.346\n- Added `sandbox.allowNewRepositories` for macOS: with it on, sandboxed commands can clone or create git repositories inside your project\n- Added a warning to `claude plugin uninstall` and `/plugin` when a plugin's saved options or secrets may not have been deleted, with what to "
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-claude-code-df548847",
+  "competitor": "Claude Code",
+  "product": "Claude Code",
+  "title": "Claude Code 2.1.335",
+  "summary": null,
+  "event_type": "bugfix_patch",
+  "availability": "unknown",
+  "capabilities": [
+   "Added `claude mcp add --web` to add a remote MCP server as a claude.ai connector from your terminal, on paid plans",
+   "Added a way to finish signing in to your organization's gateway through its identity provider from `/login`, over SSH or on Linux with no display",
+   "Linux: Added `/desktop` and `claude --desktop` on Linux desktops",
+   "Added support for mods calling `on()` inside their `session.start` hook, so hooks can be registered based on a fetch or MCP call",
+   "Added `source` and `via` to the `session.stop` mod event, saying who sent the Stop and how it arrived",
+   "Added `requiredByOrganization` to `claude plugin list --json` for plugins your organization requires",
+   "Added an `Interrupt` hook event that fires when a turn is interrupted and says whether a person, another session or the system stopped it",
+   "Added `/access` to view the verification programs your claude.ai account is in, such as the Cyber Verification Program",
+   "Fixed the model button in the Claude mobile apps keeping the old model after `/model` in a cloud session",
+   "Fixed `/schedule` not listing your organization's self-hosted environments, and creating a cloud environment where one of those could be used"
+  ],
+  "affected_plans": [
+   "Pro",
+   "Max"
+  ],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "low",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: github.com/anthropics/claude-code/blob/main/CHANGELOG.md (official, Wed 2 Dec 23:54 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-02T21:54:01Z",
+  "reported_local": "Wed 2 Dec 23:54 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "product": "rule",
+   "event_type": "rule",
+   "affected_plans": "rule",
+   "capabilities": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "@anthropic-ai/claude-code@2.1.335",
+    "source": "github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+    "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21335",
+    "ts_original": "2026-12-02T21:54:01.311Z",
+    "ts_utc": "2026-12-02T21:54:01Z",
+    "ts_precision": "exact",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Claude Code 2.1.335\n- Added `claude mcp add --web` to add a remote MCP server as a claude.ai connector from your terminal, on paid plans\n- Added Tab completion for `/model`, `/effort`, `/mcp`, `/advisor`, `/tui` and `/color` arguments; in these and the `/plugin` and `/config` menus, Enter runs what "
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-claude-code-ea8c780f",
+  "competitor": "Claude Code",
+  "product": "Claude Code",
+  "title": "Claude Code 2.1.345",
+  "summary": null,
+  "event_type": "bugfix_patch",
+  "availability": "beta",
+  "capabilities": [
+   "Added a way to resume workflows that failed or that you stopped: press `p` in `/workflows`. Agents that had finished don't run again",
+   "Added a notice for subscribers that fast mode draws from usage credits: at startup when it's on, and in `/fast`",
+   "Added automatic model switching for messages that safeguards flag as cryptanalysis: Fable 5.2 switches to Fable 5.1, and Opus 5.5 to Opus 5",
+   "Added the managed setting `sandbox.allowManagedExcludedCommandsOnly`: with it, only admins can exclude commands from the sandbox",
+   "Added `model` and `context_window.context_window_size` to what tool, permission and Stop hooks receive",
+   "Added warnings on Bedrock and Vertex when your region settings don't fit your model, or when only some of your model settings have `[1m]`",
+   "Fixed `npm install` on Node.js 18 and 20 installing 2.1.197, a version from June: unless you pin a version, you now get the current one",
+   "Fixed conversations staying stuck on \"Prompt is too long\" when your MCP tools are too large for one request (anthropics/claude-code#102389)",
+   "Fixed an unrelated program sometimes being ended when Claude Code stops a local MCP server, on macOS and Linux",
+   "Fixed `claude plugin install` failing for official plugins on a computer where you had never opened Claude Code"
+  ],
+  "affected_plans": [
+   "Team",
+   "Enterprise"
+  ],
+  "integrations": [
+   "GitHub",
+   "Slack"
+  ],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "low",
+  "relevance": "high",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: github.com/anthropics/claude-code/blob/main/CHANGELOG.md (official, Thu 10 Dec 21:01 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-10T19:01:30Z",
+  "reported_local": "Thu 10 Dec 21:01 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "product": "rule",
+   "event_type": "rule",
+   "availability": "rule",
+   "affected_plans": "rule",
+   "integrations": "rule",
+   "capabilities": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "@anthropic-ai/claude-code@2.1.345",
+    "source": "github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+    "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21345",
+    "ts_original": "2026-12-10T19:01:30.239Z",
+    "ts_utc": "2026-12-10T19:01:30Z",
+    "ts_precision": "exact",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Claude Code 2.1.345\n- Added a way to resume workflows that failed or that you stopped: press `p` in `/workflows`. Agents that had finished don't run again\n- Added Shift-click to select text in fullscreen mode without dragging. Click the start, then Shift-click the end. Works in terminals that pass S"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-claude-code-fe253722",
+  "competitor": "Claude Code",
+  "product": "Claude Code",
+  "title": "Claude Code 2.1.348",
+  "summary": null,
+  "event_type": "bugfix_patch",
+  "availability": "beta",
+  "capabilities": [
+   "Added `attachments` to the input of `UserPromptSubmit` hooks: the images and documents sent with the prompt, with a file path for each image",
+   "Added keys to select text and open links in fullscreen mode: `Shift+Left` at an empty prompt shows a cursor to select from, and `Ctrl+]` opens the link under it",
+   "Added `CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP`: with it set, `claude -p` restores a damaged `~/.claude.json` from its newest good backup instead of exiting",
+   "Added a note field to permission prompts in screen reader mode. Select an option, then press Tab",
+   "Windows: Added a check that refuses an `rm` of your home folder typed directly in a Git Bash command, though not one in a script, `bash -c` or PowerShell",
+   "Fixed some HTTP MCP servers losing their tools after a short network loss (regression in 2.1.347)",
+   "Fixed every message failing on newer models behind a gateway or cloud proxy that refuses a new beta header with a 403 naming it (regression in 2.1.347)",
+   "Fixed Claude restarting a background command, agent, monitor or MCP call that you had stopped, after the app restarts or you reopen the session",
+   "Fixed the usage limit message repeating each time a background command, scheduled task, teammate or other notice woke Claude at the limit",
+   "Fixed messages typed during `/compact` or a `!` command being sent as separate turns, one per message"
+  ],
+  "affected_plans": [],
+  "integrations": [
+   "GitHub",
+   "Slack"
+  ],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "low",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: github.com/anthropics/claude-code/blob/main/CHANGELOG.md (official, Tue 15 Dec 19:10 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-15T17:10:04Z",
+  "reported_local": "Tue 15 Dec 19:10 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "product": "rule",
+   "event_type": "rule",
+   "availability": "rule",
+   "integrations": "rule",
+   "capabilities": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "@anthropic-ai/claude-code@2.1.348",
+    "source": "github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+    "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21348",
+    "ts_original": "2026-12-15T17:10:04.356Z",
+    "ts_utc": "2026-12-15T17:10:04Z",
+    "ts_precision": "exact",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Claude Code 2.1.348\n- Added `attachments` to the input of `UserPromptSubmit` hooks: the images and documents sent with the prompt, with a file path for each image\n- Added keys to select text and open links in fullscreen mode: `Shift+Left` at an empty prompt shows a cursor to select from, and `Ctrl+]"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-codex-0e6012fd",
+  "competitor": "Codex",
+  "product": "Codex CLI",
+  "title": "Codex CLI 0.178.0",
+  "summary": null,
+  "event_type": "model_support",
+  "availability": "preview",
+  "capabilities": [
+   "Choose a custom MCP footer from /statusline in local chats without enabling an experimental setting or restarting Codex.",
+   "/status shows monthly spending for supported providers and gateways. Codex warns you at 70% and 85% of your spending limit.",
+   "codex exec waits for an active goal’s follow-up turns before returning the final answer.",
+   "Reconnecting to Cloud recovers missed replies and keeps your draft editable. Codex holds messages for review when it can’t tell whether they were delivered.",
+   "Linux and macOS sandboxes keep protected workspace metadata read-only when writable folders overlap.",
+   "On Unix, Codex now stops child processes left behind by local MCP servers during shutdown or after startup fails.",
+   "The custom status line guide explains how to check which UI elements a Codex client supports and handle older clients.",
+   "The app-server reference shows how to load images and tool output on demand when reading chat history.",
+   "Linux x86-64 musl builds now run on older CPUs that lack AVX or BMI2.",
+   "#66606 Preserve agent messages during hosted turn handoff @jif-oai"
+  ],
+  "affected_plans": [],
+  "integrations": [
+   "GitHub"
+  ],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: learn.chatgpt.com/docs/changelog (official, Wed 16 Dec 00:19 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-15T22:19:09Z",
+  "reported_local": "Wed 16 Dec 00:19 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "product": "rule",
+   "event_type": "rule",
+   "availability": "rule",
+   "integrations": "rule",
+   "capabilities": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "@openai/codex@0.178.0",
+    "source": "learn.chatgpt.com/docs/changelog",
+    "url": "https://learn.chatgpt.com/docs/changelog#github-release-483942721",
+    "ts_original": "2026-12-15T22:19:09.151Z",
+    "ts_utc": "2026-12-15T22:19:09Z",
+    "ts_precision": "exact",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Codex CLI 0.178.0\npre]:w-full [&>pre]:max-w-full [&>pre]:mb-0 pt-4\">\nNew Features\n- New chats default to GPT-6.3 Astra for eligible consumer and business accounts with no model configured. Choose Try in this thread to switch without changing your saved default.\n- In supported chats, run /goal on its"
+   }
+  ],
+  "related": [
+   {
+    "id": "evt-lovable-6c0217e9",
+    "basis": "both mention gpt 6.3",
+    "title": "Lovable: GPT-6.3 Astra for your app's AI features"
+   },
+   {
+    "id": "evt-replit-55bd115c",
+    "basis": "both mention gpt 6.3",
+    "title": "Replit: Choose GPT-6.3 Astra in Max Mode"
+   }
+  ]
+ },
+ {
+  "id": "evt-codex-2838f233",
+  "competitor": "Codex",
+  "product": "Codex CLI",
+  "title": "Codex CLI 0.174.0",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "beta",
+  "capabilities": [
+   "Choose Auto, Concise, Detailed, or None for reasoning summaries in new chats under Sessions in /config . OpenAI models default to Auto in the terminal.",
+   "/status opens a tabbed report with live usage, rate limits, and the active chat’s confirmed permissions. Copy an individual field or the whole report.",
+   "Interrupting a turn during startup preserves the accepted prompt in history and stops a resumable shell command that was still starting.",
+   "The bundled MCP status line guide shows how to lay out fields and badges and provide a plain-text fallback for older clients.",
+   "The CLI README now illustrates a code change with its inline diff and a side-by-side preview of the benchmark results.",
+   "Remote plugin installs and updates verify the digest and signature of signed archives before extracting files.",
+   "Restoring long chats batches history pages and terminal writes, reducing repeated scrollback redraws.",
+   "The CLI now ships with ripgrep 16.0.0 for file searches.",
+   "#62863 Ask the Responses API to omit the echoed tool catalog @charliemarsh-oai",
+   "#62864 Keep agent concurrency guidance when native tools are disabled @rhan-oai"
+  ],
+  "affected_plans": [],
+  "integrations": [
+   "GitHub"
+  ],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: learn.chatgpt.com/docs/changelog (official, Fri 4 Dec 04:12 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-04T02:12:08Z",
+  "reported_local": "Fri 4 Dec 04:12 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "product": "rule",
+   "event_type": "rule",
+   "availability": "rule",
+   "integrations": "rule",
+   "capabilities": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "@openai/codex@0.174.0",
+    "source": "learn.chatgpt.com/docs/changelog",
+    "url": "https://learn.chatgpt.com/docs/changelog#github-release-468588976",
+    "ts_original": "2026-12-04T02:12:08.941Z",
+    "ts_utc": "2026-12-04T02:12:08Z",
+    "ts_precision": "exact",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Codex CLI 0.174.0\npre]:w-full [&>pre]:max-w-full [&>pre]:mb-0 pt-4\">\nNew Features\n- Start a Cloud chat with codex --cloud , or reopen one with codex resume --cloud . Use --env to choose an environment for a new chat. The terminal also remembers the environment you select for each project.\n- Browse l"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-codex-3d9db53e",
+  "competitor": "Codex",
+  "product": "Codex CLI",
+  "title": "Codex CLI 0.177.0",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [
+   "Search installed ChatGPT plugins with /plugins in Cloud and mention them using autocomplete.",
+   "Switch between conversations, side chats, and Command Center tasks while preserving live output and editor state.",
+   "Use numeric counts such as 3w and 2dd in Vim mode, alongside new P , X , and S bindings.",
+   "View automation review cards and task statuses in Dot conversations.",
+   "Export OpenTelemetry signals through your managed gateway using existing credentials.",
+   "Ensure steering messages sent during automatic compaction reach the next model request.",
+   "Preserve plugin mentions when recalling, editing, and resubmitting prompts.",
+   "Allow five minutes for loading project instructions, preventing premature timeouts on slow environments.",
+   "Prevent hook-controlled shell and patch arguments from leaking into model metadata.",
+   "Preserve sandbox protections for workspace metadata when resuming workers."
+  ],
+  "affected_plans": [],
+  "integrations": [
+   "GitHub"
+  ],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: learn.chatgpt.com/docs/changelog (official, Fri 11 Dec 02:37 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-11T00:37:24Z",
+  "reported_local": "Fri 11 Dec 02:37 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "product": "rule",
+   "event_type": "rule",
+   "integrations": "rule",
+   "capabilities": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "@openai/codex@0.177.0",
+    "source": "learn.chatgpt.com/docs/changelog",
+    "url": "https://learn.chatgpt.com/docs/changelog#github-release-477503919",
+    "ts_original": "2026-12-11T00:37:24.385Z",
+    "ts_utc": "2026-12-11T00:37:24Z",
+    "ts_precision": "exact",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Codex CLI 0.177.0\npre]:w-full [&>pre]:max-w-full [&>pre]:mb-0 pt-4\">\nNew Features\n- Search installed ChatGPT plugins with /plugins in Cloud and mention them using autocomplete.\n- Switch between conversations, side chats, and Command Center tasks while preserving live output and editor state.\n- Use n"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-codex-52875e8f",
+  "competitor": "Codex",
+  "product": "Codex",
+  "title": "Codex: Chat and Work are now in one place",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "ga",
+  "capabilities": [],
+  "affected_plans": [
+   "Plus",
+   "Pro",
+   "Business"
+  ],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: learn.chatgpt.com/docs/changelog (official, Mon 14 Dec (day only)). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-14",
+  "reported_local": "Mon 14 Dec (day only)",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "product": "rule",
+   "event_type": "rule",
+   "availability": "rule",
+   "affected_plans": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "codex:codex-2026-12-14-chat-and-work",
+    "source": "learn.chatgpt.com/docs/changelog",
+    "url": "https://learn.chatgpt.com/docs/changelog#codex-2026-12-14-chat-and-work",
+    "ts_original": "2026-12-14",
+    "ts_utc": "2026-12-14",
+    "ts_precision": "day",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Chat and Work are now in one place\nYou can now ask a question, create a file, and take action on the web in the same ChatGPT conversation. Start on Instant and let ChatGPT switch to higher reasoning for complex tasks, or select the model name in the message box to choose a level yourself.\nThe update"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-codex-55916000",
+  "competitor": "Codex",
+  "product": null,
+  "title": "Codex: Skydive in the ChatGPT desktop app for Mac",
+  "summary": null,
+  "event_type": "other",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: learn.chatgpt.com/docs/changelog (official, Mon 14 Dec (day only)). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-14",
+  "reported_local": "Mon 14 Dec (day only)",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "codex:codex-2026-12-14-skydive",
+    "source": "learn.chatgpt.com/docs/changelog",
+    "url": "https://learn.chatgpt.com/docs/changelog#codex-2026-12-14-skydive",
+    "ts_original": "2026-12-14",
+    "ts_utc": "2026-12-14",
+    "ts_precision": "day",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Skydive in the ChatGPT desktop app for Mac\nUse Skydive to control your Mac by voice or text and steer ChatGPT as it works."
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-codex-5b27c950",
+  "competitor": "Codex",
+  "product": "Codex CLI",
+  "title": "Codex CLI 0.175.0",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [
+   "Run Cloud tasks from scripts with codex exec --cloud , resume existing Cloud threads, and stream results as JSON.",
+   "/diff now shows staged, unstaged, and untracked changes across the entire worktree, even from a subdirectory.",
+   "Set tui.max_conversation_width in config.toml to limit the width of conversations and the prompt box on wide terminals.",
+   "Configure Unicode keyboard shortcuts and explore modifier combinations and action labels in the shortcut guide.",
+   "View rate limits reported by custom model providers in /status .",
+   "Agent Plugins can now declare hooks in plugin.json using the existing hook approval flow.",
+   "Keep the TUI responsive while loading image previews or pasting images from the Windows clipboard in WSL.",
+   "Restore Ctrl+C and Ctrl+D on non-ASCII keyboard layouts in supported terminals.",
+   "Preserve directories supplied with --add-dir when starting local conversations and respect workspace changes made by other clients.",
+   "Keep --approve-for-me from carrying over to later conversations opened with /new or /resume ."
+  ],
+  "affected_plans": [],
+  "integrations": [
+   "GitHub"
+  ],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: learn.chatgpt.com/docs/changelog (official, Wed 9 Dec 04:00 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-09T02:00:04Z",
+  "reported_local": "Wed 9 Dec 04:00 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "product": "rule",
+   "event_type": "rule",
+   "integrations": "rule",
+   "capabilities": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "@openai/codex@0.175.0",
+    "source": "learn.chatgpt.com/docs/changelog",
+    "url": "https://learn.chatgpt.com/docs/changelog#github-release-474571381",
+    "ts_original": "2026-12-09T02:00:04.501Z",
+    "ts_utc": "2026-12-09T02:00:04Z",
+    "ts_precision": "exact",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Codex CLI 0.175.0\npre]:w-full [&>pre]:max-w-full [&>pre]:mb-0 pt-4\">\nNew Features\n- Run Cloud tasks from scripts with codex exec --cloud , resume existing Cloud threads, and stream results as JSON.\n- /diff now shows staged, unstaged, and untracked changes across the entire worktree, even from a subd"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-codex-60ba7866",
+  "competitor": "Codex",
+  "product": "Codex CLI",
+  "title": "Codex CLI 0.177.1",
+  "summary": null,
+  "event_type": "bugfix_patch",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [
+   "GitHub"
+  ],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "low",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: learn.chatgpt.com/docs/changelog (official, Fri 11 Dec 07:58 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-11T05:58:30Z",
+  "reported_local": "Fri 11 Dec 07:58 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "product": "rule",
+   "event_type": "rule",
+   "integrations": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "@openai/codex@0.177.1",
+    "source": "learn.chatgpt.com/docs/changelog",
+    "url": "https://learn.chatgpt.com/docs/changelog#github-release-477730322",
+    "ts_original": "2026-12-11T05:58:30.233Z",
+    "ts_utc": "2026-12-11T05:58:30Z",
+    "ts_precision": "exact",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Codex CLI 0.177.1\npre]:w-full [&>pre]:max-w-full [&>pre]:mb-0 pt-4\">\nChangelog\nFull Changelog: rust-v0.177.0...rust-v0.177.1\nFull release on Github"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-codex-7dd69d88",
+  "competitor": "Codex",
+  "product": null,
+  "title": "Codex: ChatGPT for iOS 1.2026.336",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [
+   "Use Read Aloud on completed replies in Cloud tasks and on paired computers signed in with ChatGPT.",
+   "Share files directly from the file viewer.",
+   "Search for Cloud computers and saved environments in the environment picker.",
+   "Saved chats open sooner, and Cloud transcripts recover missing messages in order after reconnecting.",
+   "Remote chats stay visible while the app reconnects to your computer.",
+   "Retrying a prompt that didn’t send keeps your unsent draft.",
+   "Attach photos to Cloud tasks without a saved environment.",
+   "Change badges on paired hosts count staged, unstaged, and untracked changes in the selected worktree."
+  ],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: learn.chatgpt.com/docs/changelog (official, Thu 10 Dec (day only)). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-10",
+  "reported_local": "Thu 10 Dec (day only)",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule",
+   "capabilities": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "codex:codex-2026-12-10-mobile",
+    "source": "learn.chatgpt.com/docs/changelog",
+    "url": "https://learn.chatgpt.com/docs/changelog#codex-2026-12-10-mobile",
+    "ts_original": "2026-12-10",
+    "ts_utc": "2026-12-10",
+    "ts_precision": "day",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "ChatGPT for iOS 1.2026.336\nNew features\n- Use Read Aloud on completed replies in Cloud tasks and on paired computers signed in with ChatGPT.\n- Share files directly from the file viewer.\n- Search for Cloud computers and saved environments in the environment picker.\nImprovements and bug fixes\n- Saved "
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-codex-86d8df8c",
+  "competitor": "Codex",
+  "product": "Codex",
+  "title": "Codex app 26.1204",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [
+   "In pull request comments, see which lines a reviewer suggests replacing or",
+   "For a file from an SSH project, choose Download a copy in the Open",
+   "When automatic review ends a turn after repeated denials, Codex shows the",
+   "Admins can block local Codex sessions",
+   "Using Find in a PDF preview keeps your chat search intact.",
+   "Pressing the close shortcut twice in quick succession no longer closes the",
+   "If you switch checkouts while confirming Revert or Delete , the app",
+   "When downloads from the same site start at once, the browser applies your",
+   "On Windows, Save As defaults to the original file type when you"
+  ],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: learn.chatgpt.com/docs/changelog (official, Tue 8 Dec (day only)). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-08",
+  "reported_local": "Tue 8 Dec (day only)",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "product": "rule",
+   "event_type": "rule",
+   "capabilities": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "codex:codex-2026-12-08-app",
+    "source": "learn.chatgpt.com/docs/changelog",
+    "url": "https://learn.chatgpt.com/docs/changelog#codex-2026-12-08-app",
+    "ts_original": "2026-12-08",
+    "ts_utc": "2026-12-08",
+    "ts_precision": "day",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Codex app 26.1204\nThis update shipped on December 8 for macOS and Linux. Windows followed in a\nseparate Microsoft Store rollout.\nNew features\n- In pull request comments, see which lines a reviewer suggests replacing or\ndeleting. You can copy the suggested replacement.\n- For a file from an SSH projec"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-codex-bacda61c",
+  "competitor": "Codex",
+  "product": "Codex",
+  "title": "Codex app 26.1201",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [
+   "Turn Spell check on or off in Settings > Appearance > Advanced to",
+   "When approving a browser download, choose Allow for this site to allow",
+   "If a fork still uses an archived chat’s history, the app explains why you",
+   "The integrated terminal keeps your place when you scroll back as new output",
+   "When you restore a worktree, the app shows progress as Git checks out your",
+   "When you fork a chat into a new worktree, Codex no longer copies nested",
+   "When you compare a linked worktree with the default branch, Review",
+   "Fixed an issue that could prevent the Windows app from starting with a"
+  ],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: learn.chatgpt.com/docs/changelog (official, Fri 4 Dec (day only)). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-04",
+  "reported_local": "Fri 4 Dec (day only)",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "product": "rule",
+   "event_type": "rule",
+   "capabilities": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "codex:codex-2026-12-04-app",
+    "source": "learn.chatgpt.com/docs/changelog",
+    "url": "https://learn.chatgpt.com/docs/changelog#codex-2026-12-04-app",
+    "ts_original": "2026-12-04",
+    "ts_utc": "2026-12-04",
+    "ts_precision": "day",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Codex app 26.1201\nNew features\n- Turn Spell check on or off in Settings > Appearance > Advanced to\ncontrol whether the app underlines misspelled words in your drafts.\n- When approving a browser download, choose Allow for this site to allow\nfuture downloads from that site in all chats. If you choose "
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-codex-bebc5783",
+  "competitor": "Codex",
+  "product": "Codex CLI",
+  "title": "Codex CLI 0.176.1",
+  "summary": null,
+  "event_type": "bugfix_patch",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [
+   "GitHub"
+  ],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "low",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: learn.chatgpt.com/docs/changelog (official, Fri 11 Dec 06:51 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-11T04:51:01Z",
+  "reported_local": "Fri 11 Dec 06:51 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "product": "rule",
+   "event_type": "rule",
+   "integrations": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "@openai/codex@0.176.1",
+    "source": "learn.chatgpt.com/docs/changelog",
+    "url": "https://learn.chatgpt.com/docs/changelog#github-release-477686533",
+    "ts_original": "2026-12-11T04:51:01.721Z",
+    "ts_utc": "2026-12-11T04:51:01Z",
+    "ts_precision": "exact",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Codex CLI 0.176.1\npre]:w-full [&>pre]:max-w-full [&>pre]:mb-0 pt-4\">\nChangelog\nFull Changelog: rust-v0.176.0...rust-v0.176.1\nFull release on Github"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-codex-d0709e96",
+  "competitor": "Codex",
+  "product": "Codex CLI",
+  "title": "Codex CLI 0.177.3",
+  "summary": null,
+  "event_type": "bugfix_patch",
+  "availability": "unknown",
+  "capabilities": [
+   "GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI.",
+   "Hide unsupported Persistent reasoning options on Bedrock and Vertex AI, and Fast mode on Vertex AI."
+  ],
+  "affected_plans": [],
+  "integrations": [
+   "GitHub"
+  ],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "low",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: learn.chatgpt.com/docs/changelog (official, Sat 12 Dec 01:31 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-11T23:31:13Z",
+  "reported_local": "Sat 12 Dec 01:31 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "product": "rule",
+   "event_type": "rule",
+   "integrations": "rule",
+   "capabilities": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "@openai/codex@0.177.3",
+    "source": "learn.chatgpt.com/docs/changelog",
+    "url": "https://learn.chatgpt.com/docs/changelog#github-release-478976751",
+    "ts_original": "2026-12-11T23:31:13.381Z",
+    "ts_utc": "2026-12-11T23:31:13Z",
+    "ts_precision": "exact",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Codex CLI 0.177.3\npre]:w-full [&>pre]:max-w-full [&>pre]:mb-0 pt-4\">\nNew Features\n- GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI.\nBug Fixes\n- Hide unsupported Persistent reasoning options on Bedrock and Vertex AI, and Fast mode"
+   }
+  ],
+  "related": [
+   {
+    "id": "evt-lovable-6c0217e9",
+    "basis": "both mention gpt 6.3",
+    "title": "Lovable: GPT-6.3 Astra for your app's AI features"
+   },
+   {
+    "id": "evt-replit-55bd115c",
+    "basis": "both mention gpt 6.3",
+    "title": "Replit: Choose GPT-6.3 Astra in Max Mode"
+   }
+  ]
+ },
+ {
+  "id": "evt-codex-d5eeff61",
+  "competitor": "Codex",
+  "product": "Codex",
+  "title": "Codex app 26.1209",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [
+   "Choose Collapse all projects from the Projects menu in the sidebar",
+   "In Code Review , open Sidebar display options and turn on",
+   "To see test file changes without expanding each diff, turn off Collapse",
+   "In a ChatGPT draft, select text and paste a URL to turn the selection into",
+   "If you leave a new comment unfinished under Summary > Activity , your",
+   "When you browse a site in the app and the site reports unsaved changes,",
+   "Fixed copy and paste shortcuts in the integrated terminal on Windows",
+   "If a steering message fails to send or stalls, it reappears in the message",
+   "Codex warns you if a worktree checkout may be incomplete and keeps the",
+   "On Windows, the app waits for Codex to restart before reporting that"
+  ],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: learn.chatgpt.com/docs/changelog (official, Thu 10 Dec (day only)). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-10",
+  "reported_local": "Thu 10 Dec (day only)",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "product": "rule",
+   "event_type": "rule",
+   "capabilities": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "codex:codex-2026-12-10-app",
+    "source": "learn.chatgpt.com/docs/changelog",
+    "url": "https://learn.chatgpt.com/docs/changelog#codex-2026-12-10-app",
+    "ts_original": "2026-12-10",
+    "ts_utc": "2026-12-10",
+    "ts_precision": "day",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Codex app 26.1209\nNew features\n- Choose Collapse all projects from the Projects menu in the sidebar\nto hide the chats under each project and keep the project names visible.\n- In Code Review , open Sidebar display options and turn on\nRecents to revisit pull requests you’ve opened.\n- To see test file "
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-codex-dfbf3c7c",
+  "competitor": "Codex",
+  "product": "Codex",
+  "title": "Retiring GPT-5.6 Sol and Terra in Codex",
+  "summary": null,
+  "event_type": "model_support",
+  "availability": "unknown",
+  "capabilities": [
+   "GPT-5.6 Sol → GPT-6.2 Sol",
+   "GPT-5.6 Terra → GPT-6.1 Terra"
+  ],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: learn.chatgpt.com/docs/changelog (official, Wed 2 Dec (day only)). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-02",
+  "reported_local": "Wed 2 Dec (day only)",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "product": "rule",
+   "event_type": "rule",
+   "capabilities": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "codex:codex-2026-12-02-gpt-56-retirement",
+    "source": "learn.chatgpt.com/docs/changelog",
+    "url": "https://learn.chatgpt.com/docs/changelog#codex-2026-12-02-gpt-56-retirement",
+    "ts_original": "2026-12-02",
+    "ts_utc": "2026-12-02",
+    "ts_precision": "day",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Retiring GPT-5.6 Sol and Terra in Codex\nOn December 2, 2026, Codex removed\nGPT-5.6 Sol and GPT-5.6 Terra\nfrom the model picker for most users.\nYou can keep working in your existing threads. Starting December 23, Codex\nwill automatically switch models the next time you send a message in an\naffected t"
+   }
+  ],
+  "related": [
+   {
+    "id": "evt-lovable-6c0217e9",
+    "basis": "both mention gpt 6.2",
+    "title": "Lovable: GPT-6.3 Astra for your app's AI features"
+   }
+  ]
+ },
+ {
+  "id": "evt-codex-e74f5ced",
+  "competitor": "Codex",
+  "product": "Codex CLI",
+  "title": "Codex CLI 0.177.4",
+  "summary": null,
+  "event_type": "bugfix_patch",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [
+   "GitHub"
+  ],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "low",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: learn.chatgpt.com/docs/changelog (official, Sun 13 Dec 00:05 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-12T22:05:14Z",
+  "reported_local": "Sun 13 Dec 00:05 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "product": "rule",
+   "event_type": "rule",
+   "integrations": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "@openai/codex@0.177.4",
+    "source": "learn.chatgpt.com/docs/changelog",
+    "url": "https://learn.chatgpt.com/docs/changelog#github-release-479869332",
+    "ts_original": "2026-12-12T22:05:14.056Z",
+    "ts_utc": "2026-12-12T22:05:14Z",
+    "ts_precision": "exact",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Codex CLI 0.177.4\npre]:w-full [&>pre]:max-w-full [&>pre]:mb-0 pt-4\">\nChangelog\nFull Changelog: rust-v0.177.3...rust-v0.177.4\nFull release on Github"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-0322e00b",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Keep Snowflake connected with key-pair authentication",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "high",
+  "status": "this_week",
+  "action": "Add \"Lovable: Keep Snowflake connected with key-pair authentication\" to this week's competitor notes.",
+  "why": "One report: docs.lovable.dev/changelog (official, Fri 4 Dec 23:26 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-04T21:26:22Z",
+  "reported_local": "Fri 4 Dec 23:26 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:3b86fac01776a983#keep-snowflake-connected-with-key-pair-authentication",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-4-2026",
+    "ts_original": "Fri, 04 Dec 2026 21:26:22 GMT",
+    "ts_utc": "2026-12-04T21:26:22Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Keep Snowflake connected with key-pair authentication\nThe Snowflake connector now supports key-pair authentication , where Lovable connects as a Snowflake service user with a private key you create. The connection needs no browser sign-in, and the key does not expire, so you do not have to connect a"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-04ce7a9a",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Workspace admins and owners get notifications when a project owner leaves",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Fri 4 Dec 18:17 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-04T16:17:25Z",
+  "reported_local": "Fri 4 Dec 18:17 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:c86f1972222b8bbd#workspace-admins-and-owners-get-notifications-when-a-project-owner-leaves",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-3-2026",
+    "ts_original": "Fri, 04 Dec 2026 16:17:25 GMT",
+    "ts_utc": "2026-12-04T16:17:25Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Workspace admins and owners get notifications when a project owner leaves\nWhen a member who owns Restricted projects leaves or is removed from the workspace, notifications for those projects , such as security scan emails, now go to workspace admins and owners. This continues until a workspace owner"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-0c44faab",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Fewer duplicate notifications across the desktop and mobile apps",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Tue 15 Dec 12:15 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-15T10:15:44Z",
+  "reported_local": "Tue 15 Dec 12:15 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:9fb6afc1434ca481#fewer-duplicate-notifications-across-the-desktop-and-mobile-apps",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-14-2026",
+    "ts_original": "Tue, 15 Dec 2026 10:15:44 GMT",
+    "ts_utc": "2026-12-15T10:15:44Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Fewer duplicate notifications across the desktop and mobile apps\nWhen you use the Lovable desktop app, Lovable now waits until you step away from your computer to notify you on your phone about finished work or errors. If you read Lovable's reply before you step away, you get no phone notification. "
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-107cb993",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Redesigned, faster Lovable mobile app on iOS",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Tue 15 Dec 12:15 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-15T10:15:44Z",
+  "reported_local": "Tue 15 Dec 12:15 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:9fb6afc1434ca481#redesigned-faster-lovable-mobile-app-on-ios",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-14-2026",
+    "ts_original": "Tue, 15 Dec 2026 10:15:44 GMT",
+    "ts_utc": "2026-12-15T10:15:44Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Redesigned, faster Lovable mobile app on iOS\nThe Lovable mobile app on iOS opens faster and has a redesigned dashboard with the prompt box, your projects, and the menu. Update the app from the App Store to get it."
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-10afe665",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Share a remix link for your project",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Wed 2 Dec 12:28 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-02T10:28:14Z",
+  "reported_local": "Wed 2 Dec 12:28 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:9ab690e3f450e5d9#share-a-remix-link-for-your-project",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#nov-28-2026",
+    "ts_original": "Wed, 02 Dec 2026 10:28:14 GMT",
+    "ts_utc": "2026-12-02T10:28:14Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Share a remix link for your project\nWhen you enable Public remixing for a project, Lovable now shows a remix link to copy and share. People who open it go straight to making their own copy of your project, without the app preview. People who are not logged in to Lovable log in first. Public remixing"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-1197e4ce",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Add members from the organization's Workspaces page",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [
+   "Enterprise"
+  ],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Wed 2 Dec 12:28 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-02T10:28:14Z",
+  "reported_local": "Wed 2 Dec 12:28 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule",
+   "affected_plans": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:9ab690e3f450e5d9#add-members-from-the-organization-s-workspaces-page",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#nov-28-2026",
+    "ts_original": "Wed, 02 Dec 2026 10:28:14 GMT",
+    "ts_utc": "2026-12-02T10:28:14Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Add members from the organization's Workspaces page\nOn Enterprise plans, org admins can now invite people to a workspace from the organization's Workspaces page. Open the actions menu on the workspace's row and select Add members . Org admins can also add themselves this way to join a workspace they"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-14c6469a",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Connect your app to Confidence API",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Fri 11 Dec 14:13 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-11T12:13:05Z",
+  "reported_local": "Fri 11 Dec 14:13 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:50aee32fb1dd2062#connect-your-app-to-confidence-api",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-9-2026",
+    "ts_original": "Fri, 11 Dec 2026 12:13:05 GMT",
+    "ts_utc": "2026-12-11T12:13:05Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Connect your app to Confidence API\nYou can now connect your Lovable app to Confidence API , Spotify's product for feature flags and A/B tests. Your app can list flags, A/B tests, rollouts, and metrics from one Confidence workspace, and read a test's statistics. Confidence API fits release dashboards"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-150364d1",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Approve the cost before Lovable creates images, video, or audio",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Tue 15 Dec 16:27 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-15T14:27:31Z",
+  "reported_local": "Tue 15 Dec 16:27 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:8ada3becebe2e5d2#approve-the-cost-before-lovable-creates-images-video-or-audio",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-15-2026",
+    "ts_original": "Tue, 15 Dec 2026 14:27:31 GMT",
+    "ts_utc": "2026-12-15T14:27:31Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Approve the cost before Lovable creates images, video, or audio\nLovable now asks before it creates media when a request for images, video, or audio would use 5 build credits or more, or its cost is hard to estimate. Lovable tells you what it will make and the estimated credits, then waits for your a"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-23cfb6c8",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Gemini 4 Neon, Carbon, and Hydrogen for your app's AI features",
+  "summary": null,
+  "event_type": "model_support",
+  "availability": "unknown",
+  "capabilities": [
+   "Gemini 4 Carbon ( google/gemini-4-carbon ) for deep work on complex coding, finance, legal, and science tasks. It comes at a premium price.",
+   "Gemini 4 Hydrogen ( google/gemini-4-hydrogen ) for everyday coding and multi-step tasks, at lower cost than the other Gemini 4 models."
+  ],
+  "affected_plans": [],
+  "integrations": [
+   "Neon"
+  ],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "high",
+  "status": "this_week",
+  "action": "Add \"Lovable: Gemini 4 Neon, Carbon, and Hydrogen for your app's AI features\" to this week's competitor notes.",
+  "why": "One report: docs.lovable.dev/changelog (official, Wed 2 Dec 12:28 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-02T10:28:14Z",
+  "reported_local": "Wed 2 Dec 12:28 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule",
+   "integrations": "rule",
+   "capabilities": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:9ab690e3f450e5d9#gemini-4-neon-carbon-and-hydrogen-for-your-app-s-ai-features",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#nov-28-2026",
+    "ts_original": "Wed, 02 Dec 2026 10:28:14 GMT",
+    "ts_utc": "2026-12-02T10:28:14Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Gemini 4 Neon, Carbon, and Hydrogen for your app's AI features\nYour app's AI features can now use three new Google models:\n- Gemini 4 Neon ( google/gemini-4-neon ) for complex coding, multi-step reasoning, and tasks that combine text, images, audio, and video. It comes at a premium price.\n- Gemini 4"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-2548583d",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Connect your app to Kustom",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Wed 2 Dec 12:28 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-02T10:28:14Z",
+  "reported_local": "Wed 2 Dec 12:28 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:70f3b27635e28a10#connect-your-app-to-kustom",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-1-2026",
+    "ts_original": "Wed, 02 Dec 2026 10:28:14 GMT",
+    "ts_utc": "2026-12-02T10:28:14Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Connect your app to Kustom\nYou can now connect your Lovable app to Kustom , formerly Klarna Checkout. Your app can send customers to a hosted payment page, collect the amount approved at checkout, issue refunds, cancel orders, and read payouts. It fits checkout pages for existing orders, refund tool"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-25eae2d0",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Add existing Lovable users to organization workspaces",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [
+   "Enterprise"
+  ],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Wed 2 Dec 12:28 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-02T10:28:14Z",
+  "reported_local": "Wed 2 Dec 12:28 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule",
+   "affected_plans": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:238ac205a8c62111#add-existing-lovable-users-to-organization-workspaces",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#nov-30-2026",
+    "ts_original": "Wed, 02 Dec 2026 10:28:14 GMT",
+    "ts_utc": "2026-12-02T10:28:14Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Add existing Lovable users to organization workspaces\nOn Enterprise plans, org admins can now add people who already have Lovable accounts to a workspace in the organization, without waiting for them to log in. Each person needs an email on one of the organization's verified domains. On the organiza"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-3489304d",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Schedule app emails",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Fri 11 Dec 14:13 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-11T12:13:05Z",
+  "reported_local": "Fri 11 Dec 14:13 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:ae0ce145bdaa4dea#schedule-app-emails",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-10-2026",
+    "ts_original": "Fri, 11 Dec 2026 12:13:05 GMT",
+    "ts_utc": "2026-12-11T12:13:05Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Schedule app emails\nYour app can now schedule an app email up to 30 days ahead, such as a reminder the day before a booking. Your app can also cancel a scheduled email until it is sent. Ask Lovable to add scheduling to the emails your app sends to its users. App emails are available on paid plans."
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-35cbec9b",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Sign in with Apple uses your own Apple credentials",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Mon 7 Dec 22:24 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-07T20:24:03Z",
+  "reported_local": "Mon 7 Dec 22:24 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:6553542453150094#sign-in-with-apple-uses-your-own-apple-credentials",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-7-2026",
+    "ts_original": "Mon, 07 Dec 2026 20:24:03 GMT",
+    "ts_utc": "2026-12-07T20:24:03Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Sign in with Apple uses your own Apple credentials\nNew Sign in with Apple setups now use credentials from your own Apple Developer account. A guided setup in More → Users → Settings → Apple walks you through the Services ID and the key, and you upload the key again every 6 months. Projects already o"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-36461f81",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Gemini 3.8 Flash TTS and Flash-Lite TTS for text to speech in your app",
+  "summary": null,
+  "event_type": "model_support",
+  "availability": "unknown",
+  "capabilities": [
+   "Gemini 3.8 Flash TTS ( google/gemini-3.8-flash-tts ) for dialogue between several speakers, with direction for how each line is spoken.",
+   "Gemini 3.8 Flash-Lite TTS ( google/gemini-3.8-flash-lite-tts ), which uses the same voices, faster and at a lower cost."
+  ],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Tue 15 Dec 08:45 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-15T06:45:55Z",
+  "reported_local": "Tue 15 Dec 08:45 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule",
+   "capabilities": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:eda366738805a671#gemini-3-8-flash-tts-and-flash-lite-tts-for-text-to-speech-in-your-app",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-13-2026",
+    "ts_original": "Tue, 15 Dec 2026 06:45:55 GMT",
+    "ts_utc": "2026-12-15T06:45:55Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Gemini 3.8 Flash TTS and Flash-Lite TTS for text to speech in your app\nYour app's text-to-speech features can now use two new Google speech models:\n- Gemini 3.8 Flash TTS ( google/gemini-3.8-flash-tts ) for dialogue between several speakers, with direction for how each line is spoken.\n- Gemini 3.8 F"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-3f1c5a60",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: On Enterprise plans, workspace admins and owners can now notify project owners from the Action center and ask them to review a Credit usage…",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [
+   "Enterprise"
+  ],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Fri 11 Dec 14:13 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-11T12:13:05Z",
+  "reported_local": "Fri 11 Dec 14:13 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule",
+   "affected_plans": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:50aee32fb1dd2062#notify-project-owners-from-the-action-center",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-9-2026",
+    "ts_original": "Fri, 11 Dec 2026 12:13:05 GMT",
+    "ts_utc": "2026-12-11T12:13:05Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "On Enterprise plans, workspace admins and owners can now notify project owners from the Action center and ask them to review a Credit usage or Inactive projects finding. Notify the owner of one project or several at once, with an optional message. Each owner receives one in-app notification and one "
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-447c077d",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Gemini Omni 1.2 Flash for video in your app",
+  "summary": null,
+  "event_type": "model_support",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Tue 15 Dec 12:15 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-15T10:15:44Z",
+  "reported_local": "Tue 15 Dec 12:15 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:9fb6afc1434ca481#gemini-omni-1-2-flash-for-video-in-your-app",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-14-2026",
+    "ts_original": "Tue, 15 Dec 2026 10:15:44 GMT",
+    "ts_utc": "2026-12-15T10:15:44Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Gemini Omni 1.2 Flash for video in your app\nYour app's video features can now use Google's Gemini Omni 1.2 Flash ( google/gemini-omni-1.2-flash ), the new default video model. It makes clips of up to 15 seconds, and reference videos can guide the movement in a new clip. Apps already built on Gemini "
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-49d208be",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: You can now set a monthly credit limit on an automation you created",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Wed 2 Dec 19:31 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-02T17:31:13Z",
+  "reported_local": "Wed 2 Dec 19:31 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:7dbbf448fd4826c6#set-a-monthly-credit-limit-on-an-automation",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-2-2026",
+    "ts_original": "Wed, 02 Dec 2026 17:31:13 GMT",
+    "ts_utc": "2026-12-02T17:31:13Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "You can now set a monthly credit limit on an automation you created. The automation's row on the Automations page shows how many credits it has used this month. When the automation reaches its limit, Lovable skips its runs until the next month starts or you raise or remove the limit. The automation "
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-4e4d20ea",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: See which vulnerable packages affect your app",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Wed 2 Dec 19:31 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-02T17:31:13Z",
+  "reported_local": "Wed 2 Dec 19:31 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:7dbbf448fd4826c6#see-which-vulnerable-packages-affect-your-app",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-2-2026",
+    "ts_original": "Wed, 02 Dec 2026 17:31:13 GMT",
+    "ts_utc": "2026-12-02T17:31:13Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "See which vulnerable packages affect your app\nThe Dependencies page in the Security view now shows which package vulnerabilities can affect your app. The To review tab lists the packages you need to check. A package whose vulnerable code isn't in your app appears under No review needed instead, and "
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-576303c5",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Build an app from Google Sheets, Docs, or Slides",
+  "summary": null,
+  "event_type": "integration",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [
+   "Google Sheets"
+  ],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Fri 4 Dec 18:17 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-04T16:17:25Z",
+  "reported_local": "Fri 4 Dec 18:17 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule",
+   "integrations": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:c86f1972222b8bbd#build-an-app-from-google-sheets-docs-or-slides",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-3-2026",
+    "ts_original": "Fri, 04 Dec 2026 16:17:25 GMT",
+    "ts_utc": "2026-12-04T16:17:25Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Build an app from Google Sheets, Docs, or Slides\nYou can now build a Lovable app from the Google Sheets, Docs, or Slides file you are working in with the Lovable add-on for Google Workspace . Install it from the Google Workspace Marketplace, then describe what you want to build in the add-on's sideb"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-591741f9",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Nano Banana 3 for your app's AI features",
+  "summary": null,
+  "event_type": "model_support",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Fri 11 Dec 14:13 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-11T12:13:05Z",
+  "reported_local": "Fri 11 Dec 14:13 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:50aee32fb1dd2062#nano-banana-3-for-your-app-s-ai-features",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-9-2026",
+    "ts_original": "Fri, 11 Dec 2026 12:13:05 GMT",
+    "ts_utc": "2026-12-11T12:13:05Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Nano Banana 3 for your app's AI features\nYour app's AI features can now use Nano Banana 3 ( google/gemini-nano-banana-3 ), Google's model for generating and editing images up to 8K. Nano Banana 3 can also produce an image with a transparent background at 1K or 2K, and limit an edit to a selected are"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-593131b5",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Redesigned, faster Lovable mobile app on Android",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Fri 11 Dec 14:13 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-11T12:13:05Z",
+  "reported_local": "Fri 11 Dec 14:13 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:50aee32fb1dd2062#redesigned-faster-lovable-mobile-app-on-android",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-9-2026",
+    "ts_original": "Fri, 11 Dec 2026 12:13:05 GMT",
+    "ts_utc": "2026-12-11T12:13:05Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Redesigned, faster Lovable mobile app on Android\nThe Lovable mobile app on Android opens faster and has a redesigned dashboard with the prompt box, your projects, and the menu. Update the app from Google Play to get it."
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-6c0217e9",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: GPT-6.3 Astra for your app's AI features",
+  "summary": null,
+  "event_type": "model_support",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Fri 11 Dec 16:44 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-11T14:44:18Z",
+  "reported_local": "Fri 11 Dec 16:44 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:e34786f4b0c2b11d#gpt-6-3-astra-for-your-app-s-ai-features",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-11-2026",
+    "ts_original": "Fri, 11 Dec 2026 14:44:18 GMT",
+    "ts_utc": "2026-12-11T14:44:18Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "GPT-6.3 Astra for your app's AI features\nYour app's AI features can now use GPT-6.3 Astra ( openai/gpt-6.3-astra ), an OpenAI model for complex coding, visual design, and research. GPT-6.3 Astra accepts text and images, responds with text, and supports fast mode for faster answers at a premium price"
+   }
+  ],
+  "related": [
+   {
+    "id": "evt-codex-d0709e96",
+    "basis": "both mention gpt 6.3",
+    "title": "Codex CLI 0.177.3"
+   },
+   {
+    "id": "evt-codex-0e6012fd",
+    "basis": "both mention gpt 6.3",
+    "title": "Codex CLI 0.178.0"
+   },
+   {
+    "id": "evt-replit-55bd115c",
+    "basis": "both mention gpt 6.3",
+    "title": "Replit: Choose GPT-6.3 Astra in Max Mode"
+   },
+   {
+    "id": "evt-codex-dfbf3c7c",
+    "basis": "both mention gpt 6.2",
+    "title": "Retiring GPT-5.6 Sol and Terra in Codex"
+   }
+  ]
+ },
+ {
+  "id": "evt-lovable-6e7b3265",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Link connectors from a project's Connectors view",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Wed 2 Dec 12:28 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-02T10:28:14Z",
+  "reported_local": "Wed 2 Dec 12:28 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:238ac205a8c62111#link-connectors-from-a-project-s-connectors-view",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#nov-30-2026",
+    "ts_original": "Wed, 02 Dec 2026 10:28:14 GMT",
+    "ts_utc": "2026-12-02T10:28:14Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Link connectors from a project's Connectors view\nIf you can edit a project, you can now link a connection to it from the project's Connectors view, without writing a prompt. Select a connector, then link one of your connections, or create a new one and Lovable links it to the project. Linking a conn"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-78394ea0",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable runs long commands in the background",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Wed 2 Dec 12:28 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-02T10:28:14Z",
+  "reported_local": "Wed 2 Dec 12:28 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:238ac205a8c62111#lovable-runs-long-commands-in-the-background",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#nov-30-2026",
+    "ts_original": "Wed, 02 Dec 2026 10:28:14 GMT",
+    "ts_utc": "2026-12-02T10:28:14Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Lovable runs long commands in the background\nLovable can now run long commands in the background , such as rendering a video, processing data, or running tests. Lovable finishes its reply while a command runs, and continues with the result in a new reply when the command ends. A background command c"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-7ae82993",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Let Lovable browse websites for you",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Fri 11 Dec 16:44 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-11T14:44:18Z",
+  "reported_local": "Fri 11 Dec 16:44 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:e34786f4b0c2b11d#let-lovable-browse-websites-for-you",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-11-2026",
+    "ts_original": "Fri, 11 Dec 2026 14:44:18 GMT",
+    "ts_utc": "2026-12-11T14:44:18Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Let Lovable browse websites for you\nLovable can now browse websites for you , signed in to your own accounts, for example to check an order on a supplier's portal or read a dashboard behind a login. Ask in any conversation with Lovable that only you can read.\nLovable works in a cloud browser it runs"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-7f6a40e4",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Attach files to app emails",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Fri 11 Dec 14:13 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-11T12:13:05Z",
+  "reported_local": "Fri 11 Dec 14:13 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:50aee32fb1dd2062#attach-files-to-app-emails",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-9-2026",
+    "ts_original": "Fri, 11 Dec 2026 12:13:05 GMT",
+    "ts_utc": "2026-12-11T12:13:05Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Attach files to app emails\nYou can now ask Lovable to attach files to the app emails your app sends, such as a signed contract or a PDF receipt. Each email can include up to 10 files and 15 MB in total. App emails are available on paid plans."
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-8713c674",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Preview files from more tools in Chats",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [
+   "Figma",
+   "Notion"
+  ],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Wed 2 Dec 19:31 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-02T17:31:13Z",
+  "reported_local": "Wed 2 Dec 19:31 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule",
+   "integrations": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:7dbbf448fd4826c6#preview-files-from-more-tools-in-chats",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-2-2026",
+    "ts_original": "Wed, 02 Dec 2026 17:31:13 GMT",
+    "ts_utc": "2026-12-02T17:31:13Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Preview files from more tools in Chats\nChats now shows previews of linked files from more tools beside the conversation. Besides Google Docs, Sheets, and Slides, you can preview files from tools such as Notion, Figma, Miro, and Microsoft Word, Excel, and PowerPoint. Each file opens in the tool's own"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-89c363e3",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Do marketing work from your AI client",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [
+   "Make images, videos, music, and voiceovers.",
+   "Plan, launch, and manage Google Ads and Meta ad campaigns.",
+   "Improve how your website appears in Google and in AI search.",
+   "Set up and manage your Google Business Profile."
+  ],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Tue 15 Dec 08:45 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-15T06:45:55Z",
+  "reported_local": "Tue 15 Dec 08:45 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule",
+   "capabilities": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:eda366738805a671#do-marketing-work-from-your-ai-client",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-13-2026",
+    "ts_original": "Tue, 15 Dec 2026 06:45:55 GMT",
+    "ts_utc": "2026-12-15T06:45:55Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Do marketing work from your AI client\nAI clients that support skills from MCP servers can now do marketing work through the Lovable MCP server. You can ask your client to:\n- Make images, videos, music, and voiceovers.\n- Plan, launch, and manage Google Ads and Meta ad campaigns.\n- Improve how your we"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-8a4e0861",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Nested chats in the Chats sidebar",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Wed 2 Dec 12:28 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-02T10:28:14Z",
+  "reported_local": "Wed 2 Dec 12:28 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:238ac205a8c62111#nested-chats-in-the-chats-sidebar",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#nov-30-2026",
+    "ts_original": "Wed, 02 Dec 2026 10:28:14 GMT",
+    "ts_utc": "2026-12-02T10:28:14Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Nested chats in the Chats sidebar\nIn the Chats sidebar, a chat that Lovable starts from another chat now appears nested under the chat it came from . Select the arrow after a chat's name to hide or show its nested chats. A nested chat shows the name of the chat it came from before its title, with a "
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-9823ee9b",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Ask Lovable to archive the chat you're in",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Wed 2 Dec 12:28 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-02T10:28:14Z",
+  "reported_local": "Wed 2 Dec 12:28 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:238ac205a8c62111#ask-lovable-to-archive-the-chat-you-re-in",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#nov-30-2026",
+    "ts_original": "Wed, 02 Dec 2026 10:28:14 GMT",
+    "ts_utc": "2026-12-02T10:28:14Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Ask Lovable to archive the chat you're in\nIn Chats, you can now ask Lovable to archive the chat you are in , immediately or as the last step of a task. Lovable archives a chat only when you ask it to."
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-9c1d884f",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Use App levels to group apps by the protection they need",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "beta",
+  "capabilities": [],
+  "affected_plans": [
+   "Enterprise"
+  ],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Tue 15 Dec 16:27 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-15T14:27:31Z",
+  "reported_local": "Tue 15 Dec 16:27 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule",
+   "availability": "rule",
+   "affected_plans": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:8ada3becebe2e5d2#use-app-levels-to-group-apps-by-the-protection-they-need",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-15-2026",
+    "ts_original": "Tue, 15 Dec 2026 14:27:31 GMT",
+    "ts_utc": "2026-12-15T14:27:31Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Use App levels to group apps by the protection they need\nOn Enterprise plans, App levels sort every app in your workspace into a level, such as Self-service, Admin supported, or Governed. Lovable places each app based on facts such as who can open it and whether it has sensitive data, and moves it t"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-9c53108a",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Set approvals for chat connector tools by group",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Wed 2 Dec 12:28 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-02T10:28:14Z",
+  "reported_local": "Wed 2 Dec 12:28 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:238ac205a8c62111#set-approvals-for-chat-connector-tools-by-group",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#nov-30-2026",
+    "ts_original": "Wed, 02 Dec 2026 10:28:14 GMT",
+    "ts_utc": "2026-12-02T10:28:14Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Set approvals for chat connector tools by group\nWhen you open a chat connection in Connectors , its tools are now grouped by what they do , under Read-only tools and Write/delete tools . Set one approval for a whole group, such as Ask each time for every tool that changes or deletes data. Expand a g"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-9fccb444",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Connect your app to Microsoft Dataverse",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Fri 4 Dec 23:26 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-04T21:26:22Z",
+  "reported_local": "Fri 4 Dec 23:26 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:3b86fac01776a983#connect-your-app-to-microsoft-dataverse",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-4-2026",
+    "ts_original": "Fri, 04 Dec 2026 21:26:22 GMT",
+    "ts_utc": "2026-12-04T21:26:22Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Connect your app to Microsoft Dataverse\nYou can now connect your Lovable app to Microsoft Dataverse , the data platform behind Dynamics 365 and Power Platform. Your app can read and manage accounts, contacts, cases, and your organization's custom tables. It fits sales dashboards, case management too"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-a076d817",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable MCP now works with Perplexity",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Tue 15 Dec 08:45 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-15T06:45:55Z",
+  "reported_local": "Tue 15 Dec 08:45 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:eda366738805a671#lovable-mcp-now-works-with-perplexity",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-13-2026",
+    "ts_original": "Tue, 15 Dec 2026 06:45:55 GMT",
+    "ts_utc": "2026-12-15T06:45:55Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Lovable MCP now works with Perplexity\nThe Lovable MCP server now works with Perplexity. Connect Lovable in Perplexity and sign in with your Lovable account to build and manage your Lovable apps from Perplexity."
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-a10a9b11",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Redesigned More menu",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Fri 4 Dec 18:17 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-04T16:17:25Z",
+  "reported_local": "Fri 4 Dec 18:17 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:c86f1972222b8bbd#redesigned-more-menu",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-3-2026",
+    "ts_original": "Fri, 04 Dec 2026 16:17:25 GMT",
+    "ts_utc": "2026-12-04T16:17:25Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Redesigned More menu\nThe More menu in the project toolbar now lists Secrets as its own row, below Storage . Git , Code , and Logs are grouped under Developer , and Instructions and Memory are grouped under Settings ."
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-a40acf53",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable replies in your language more reliably",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Wed 2 Dec 12:28 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-02T10:28:14Z",
+  "reported_local": "Wed 2 Dec 12:28 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:9ab690e3f450e5d9#lovable-replies-in-your-language-more-reliably",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#nov-28-2026",
+    "ts_original": "Wed, 02 Dec 2026 10:28:14 GMT",
+    "ts_utc": "2026-12-02T10:28:14Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Lovable replies in your language more reliably\nLovable now replies in the language you write in far more often, so you don't need to translate a reply or ask again."
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-aad37ebb",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Connector suggestion cards in the project chat",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Tue 15 Dec 12:15 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-15T10:15:44Z",
+  "reported_local": "Tue 15 Dec 12:15 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:9fb6afc1434ca481#connector-suggestion-cards-in-the-project-chat",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-14-2026",
+    "ts_original": "Tue, 15 Dec 2026 10:15:44 GMT",
+    "ts_utc": "2026-12-15T10:15:44Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Connector suggestion cards in the project chat\nThe project chat now shows connector suggestions as Chats does: a card with up to 3 connectors, each with a one-line reason and a Connect button. Lovable suggests connectors when you ask which tools would help, or when a tool would help with your task."
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-b44310c2",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Choose Organization as the default audience for new apps",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [
+   "Enterprise"
+  ],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Wed 2 Dec 12:28 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-02T10:28:14Z",
+  "reported_local": "Wed 2 Dec 12:28 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule",
+   "affected_plans": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:238ac205a8c62111#choose-organization-as-the-default-audience-for-new-apps",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#nov-30-2026",
+    "ts_original": "Wed, 02 Dec 2026 10:28:14 GMT",
+    "ts_utc": "2026-12-02T10:28:14Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Choose Organization as the default audience for new apps\nOn Enterprise plans, workspace admins and owners in an organization can now set default published app access to Organization . With Organization , a project published for the first time is open to logged-in members of any workspace in your org"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-b551a43f",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Redesigned workspace settings",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [
+   "Privacy & security , Identity , and API keys & OAuth are also under Admin .",
+   "Groups is now a tab in People ."
+  ],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Tue 15 Dec 08:45 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-15T06:45:55Z",
+  "reported_local": "Tue 15 Dec 08:45 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule",
+   "capabilities": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:eda366738805a671#redesigned-workspace-settings",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-13-2026",
+    "ts_original": "Tue, 15 Dec 2026 06:45:55 GMT",
+    "ts_utc": "2026-12-15T06:45:55Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Redesigned workspace settings\nThe workspace settings sidebar now groups related settings:\n- App permissions , under Admin , has default access for new projects and published apps, app login methods, and publishing rules. Workspace admins and owners manage them there.\n- Privacy & security , Identity "
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-b766e560",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Share a custom MCP server with your workspace",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "high",
+  "status": "this_week",
+  "action": "Add \"Lovable: Share a custom MCP server with your workspace\" to this week's competitor notes.",
+  "why": "One report: docs.lovable.dev/changelog (official, Mon 7 Dec 22:24 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-07T20:24:03Z",
+  "reported_local": "Mon 7 Dec 22:24 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:6553542453150094#share-a-custom-mcp-server-with-your-workspace",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-7-2026",
+    "ts_original": "Mon, 07 Dec 2026 20:24:03 GMT",
+    "ts_utc": "2026-12-07T20:24:03Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Share a custom MCP server with your workspace\nWhen you add a custom MCP server by URL, you can now share its setup with your workspace . Other members find the server in Connectors and connect it with their own access. Lovable shares the server name, URL, authentication method, and your description "
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-b8cd077f",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Block bot sign-ups and sign-ins with CAPTCHA",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Mon 7 Dec 22:24 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-07T20:24:03Z",
+  "reported_local": "Mon 7 Dec 22:24 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:6553542453150094#block-bot-sign-ups-and-sign-ins-with-captcha",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-7-2026",
+    "ts_original": "Mon, 07 Dec 2026 20:24:03 GMT",
+    "ts_utc": "2026-12-07T20:24:03Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Block bot sign-ups and sign-ins with CAPTCHA\nApps on the built-in backend can now use CAPTCHA from hCaptcha or Cloudflare Turnstile to stop bots. Ask Lovable to add the check to your app's sign-up, sign-in, and password reset forms. Publish your app, then enable the CAPTCHA setting with your provide"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-ba6a695a",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Remove large and deleted files from Git history",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Wed 2 Dec 19:31 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-02T17:31:13Z",
+  "reported_local": "Wed 2 Dec 19:31 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:7dbbf448fd4826c6#remove-large-and-deleted-files-from-git-history",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-2-2026",
+    "ts_original": "Wed, 02 Dec 2026 17:31:13 GMT",
+    "ts_utc": "2026-12-02T17:31:13Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Remove large and deleted files from Git history\nProject owners can now remove files from the project's Git history in the project's Git settings. You can remove files over 100 MB that stop a sync, and files you already deleted from the project. You cannot undo the cleanup, and it doesn't use credits"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-bee8ad27",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Let your app's users connect their own Cal.com account",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Wed 2 Dec 12:28 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-02T10:28:14Z",
+  "reported_local": "Wed 2 Dec 12:28 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:70f3b27635e28a10#let-your-app-s-users-connect-their-own-cal-com-account",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-1-2026",
+    "ts_original": "Wed, 02 Dec 2026 10:28:14 GMT",
+    "ts_utc": "2026-12-02T10:28:14Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Let your app's users connect their own Cal.com account\nThe Cal.com connector , for appointment scheduling, now supports per-user access . Each person who uses your published app connects their own Cal.com account, so the app reads their availability and manages their bookings, acting on their behalf"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-c1c6b29c",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Published app link for projects you can't open",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Fri 11 Dec 11:29 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-11T09:29:26Z",
+  "reported_local": "Fri 11 Dec 11:29 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:c7ff944710bcf81c#published-app-link-for-projects-you-can-t-open",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-8-2026",
+    "ts_original": "Fri, 11 Dec 2026 09:29:26 GMT",
+    "ts_utc": "2026-12-11T09:29:26Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Published app link for projects you can't open\nIf a project uses connections or clients you can't access , Lovable shows you a list of them instead of opening the project. For a published project, Lovable now also shows a link to the published app. You can visit the app if it's open to you, for exam"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-c4bbfc33",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Start a chat from your iPhone's Lock Screen",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [
+   "As a widget on the Lock Screen.",
+   "On iOS 18 and later, as a control in Control Center, on the Lock Screen, or on the Action button.",
+   "As an action in the Shortcuts app."
+  ],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Tue 15 Dec 12:15 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-15T10:15:44Z",
+  "reported_local": "Tue 15 Dec 12:15 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule",
+   "capabilities": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:9fb6afc1434ca481#start-a-chat-from-your-iphone-s-lock-screen",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-14-2026",
+    "ts_original": "Tue, 15 Dec 2026 10:15:44 GMT",
+    "ts_utc": "2026-12-15T10:15:44Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Start a chat from your iPhone's Lock Screen\nThe Lovable mobile app on iPhone now lets you start a chat without looking for the app first. Add New chat from Lovable to one of these places:\n- As a widget on the Lock Screen.\n- On iOS 18 and later, as a control in Control Center, on the Lock Screen, or "
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-c5b20159",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Choose 2X-Large and 4X-Large database sizes",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "high",
+  "status": "this_week",
+  "action": "Add \"Lovable: Choose 2X-Large and 4X-Large database sizes\" to this week's competitor notes.",
+  "why": "One report: docs.lovable.dev/changelog (official, Fri 4 Dec 23:26 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-04T21:26:22Z",
+  "reported_local": "Fri 4 Dec 23:26 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:3b86fac01776a983#choose-2x-large-and-4x-large-database-sizes",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-4-2026",
+    "ts_original": "Fri, 04 Dec 2026 21:26:22 GMT",
+    "ts_utc": "2026-12-04T21:26:22Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Choose 2X-Large and 4X-Large database sizes\nOn paid plans, you can now choose 2X-Large or 4X-Large as your database size , above X-Large . Larger sizes handle more users and traffic, and cost more credits per hour while your app runs. The Manage instance dialog shows an estimated monthly cost for ea"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-c85899b4",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Stopping Lovable also stops background commands and subagents",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Wed 2 Dec 12:28 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-02T10:28:14Z",
+  "reported_local": "Wed 2 Dec 12:28 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:238ac205a8c62111#stopping-lovable-also-stops-background-commands-and-subagents",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#nov-30-2026",
+    "ts_original": "Wed, 02 Dec 2026 10:28:14 GMT",
+    "ts_utc": "2026-12-02T10:28:14Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Stopping Lovable also stops background commands and subagents\nWhen you stop Lovable , Lovable now also stops its background commands and subagents . Lovable does not continue with their results in a new reply."
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-ca31b044",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Share error details with support",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Tue 15 Dec 12:15 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-15T10:15:44Z",
+  "reported_local": "Tue 15 Dec 12:15 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:9fb6afc1434ca481#share-error-details-with-support",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-14-2026",
+    "ts_original": "Tue, 15 Dec 2026 10:15:44 GMT",
+    "ts_utc": "2026-12-15T10:15:44Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Share error details with support\nSome error messages in Lovable now show a Copy error details button. It copies a reference ID that lets the support team find the error, ready to include in your support request . Support requests you send from Lovable also include the reference IDs of your recent er"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-d3329f77",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable checks in before your credits run out",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [
+   "Pro",
+   "Business"
+  ],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Wed 2 Dec 19:31 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-02T17:31:13Z",
+  "reported_local": "Wed 2 Dec 19:31 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule",
+   "affected_plans": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:7dbbf448fd4826c6#lovable-checks-in-before-your-credits-run-out",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-2-2026",
+    "ts_original": "Wed, 02 Dec 2026 17:31:13 GMT",
+    "ts_utc": "2026-12-02T17:31:13Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Lovable checks in before your credits run out\nOn Pro and Business plans, Lovable now pauses a Build mode message to check in when your workspace's credits may run out before the next monthly refill. Choose Keep working to continue, or Finish up to have Lovable finish the work in progress and stop."
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-dad4ed49",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: See how your app performs for visitors",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Fri 11 Dec 14:13 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-11T12:13:05Z",
+  "reported_local": "Fri 11 Dec 14:13 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:50aee32fb1dd2062#see-how-your-app-performs-for-visitors",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-9-2026",
+    "ts_original": "Fri, 11 Dec 2026 12:13:05 GMT",
+    "ts_utc": "2026-12-11T12:13:05Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "See how your app performs for visitors\nThe Performance card in Analytics shows how your published app performs for real visitors. The card covers how fast the app loads, how quickly it responds to clicks and taps, and how much its layout shifts unexpectedly. When a metric is not rated good, you can "
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-e11d8586",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Seedream 5.5 image model for your app's AI features",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Fri 11 Dec 16:44 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-11T14:44:18Z",
+  "reported_local": "Fri 11 Dec 16:44 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:e34786f4b0c2b11d#seedream-5-5-image-model-for-your-app-s-ai-features",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-11-2026",
+    "ts_original": "Fri, 11 Dec 2026 14:44:18 GMT",
+    "ts_utc": "2026-12-11T14:44:18Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Seedream 5.5 image model for your app's AI features\nYour app's AI features can now use Seedream 5.5 ( bytedance/seedream-5.5 ), a ByteDance image model that is faster and lower priced than Seedream 5 Pro. Use it to generate and edit product shots, ads, and posters from a text prompt and up to 10 ref"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-eb59bdcd",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Reconnect a project to its original GitHub repository",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [
+   "GitHub"
+  ],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Wed 2 Dec 12:28 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-02T10:28:14Z",
+  "reported_local": "Wed 2 Dec 12:28 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule",
+   "integrations": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:9ab690e3f450e5d9#reconnect-a-project-to-its-original-github-repository",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#nov-28-2026",
+    "ts_original": "Wed, 02 Dec 2026 10:28:14 GMT",
+    "ts_utc": "2026-12-02T10:28:14Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Reconnect a project to its original GitHub repository\nIf a project stops syncing because it's linked to the wrong GitHub repository, Lovable now offers to reconnect the project to its original repository . The option appears in the project's GitHub settings. Lovable checks that the original reposito"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-f51c1f85",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "On Pro, Business, and Enterprise plans, workspace admins and owners can now ask Lovable to add, change, or delete DNS records on a domain…",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [
+   "Pro",
+   "Business",
+   "Enterprise"
+  ],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Fri 4 Dec 18:17 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-04T16:17:25Z",
+  "reported_local": "Fri 4 Dec 18:17 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule",
+   "affected_plans": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:c86f1972222b8bbd#ask-lovable-to-add-change-or-delete-dns-records",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-3-2026",
+    "ts_original": "Fri, 04 Dec 2026 16:17:25 GMT",
+    "ts_utc": "2026-12-04T16:17:25Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "On Pro, Business, and Enterprise plans, workspace admins and owners can now ask Lovable to add, change, or delete DNS records on a domain bought through or transferred to Lovable. Ask in the project chat or in Chats, for example for the record that verifies your domain with Google Search Console or "
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-facf76f5",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Redesigned connection settings",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Wed 2 Dec 19:31 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-02T17:31:13Z",
+  "reported_local": "Wed 2 Dec 19:31 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:7dbbf448fd4826c6#redesigned-connection-settings",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-2-2026",
+    "ts_original": "Wed, 02 Dec 2026 17:31:13 GMT",
+    "ts_utc": "2026-12-02T17:31:13Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Redesigned connection settings\nIn Connectors , the settings of each app + chat connection and app user client now appear as rows with a short summary. For example, the Who can use it row shows who has access, and the Projects row shows how many projects use the connection or client. To rename one, e"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-fd6cfba6",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Let your app's users connect their own Looker account",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Fri 4 Dec 23:26 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-04T21:26:22Z",
+  "reported_local": "Fri 4 Dec 23:26 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:3b86fac01776a983#let-your-app-s-users-connect-their-own-looker-account",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-4-2026",
+    "ts_original": "Fri, 04 Dec 2026 21:26:22 GMT",
+    "ts_utc": "2026-12-04T21:26:22Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Let your app's users connect their own Looker account\nThe Looker connector now supports per-user access . Each person who uses your published app connects their own Looker account, so the app shows each person only the data their Looker permissions allow. This is different from a standard Looker con"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-ff49ffdd",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: On Enterprise plans, you can now publish an app to some workspaces in your organization instead of the whole organization",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [
+   "Enterprise"
+  ],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Fri 11 Dec 14:13 IL). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-11T12:13:05Z",
+  "reported_local": "Fri 11 Dec 14:13 IL",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule",
+   "affected_plans": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "lovable:ae0ce145bdaa4dea#publish-an-app-to-some-workspaces-in-your-organization",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-10-2026",
+    "ts_original": "Fri, 11 Dec 2026 12:13:05 GMT",
+    "ts_utc": "2026-12-11T12:13:05Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "On Enterprise plans, you can now publish an app to some workspaces in your organization instead of the whole organization. In the publish dialog, choose Custom and search for each workspace by name. When you publish your changes, members of the added workspaces can open the app after they log in to "
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-replit-09448cfa",
+  "competitor": "Replit",
+  "product": null,
+  "title": "Replit: Connect Microsoft 365 context with Work IQ",
+  "summary": null,
+  "event_type": "availability_change",
+  "availability": "ga",
+  "capabilities": [],
+  "affected_plans": [
+   "Enterprise"
+  ],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.replit.com/updates/2026/12/11/changelog (official, Fri 11 Dec (day only)). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-11",
+  "reported_local": "Fri 11 Dec (day only)",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule",
+   "availability": "rule",
+   "affected_plans": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "replit:2026-12-11#connect-microsoft-365-context-with-work-iq",
+    "source": "docs.replit.com/updates/2026/12/11/changelog",
+    "url": "https://docs.replit.com/updates/2026/12/11/changelog#connect-microsoft-365-context-with-work-iq",
+    "ts_original": "2026-12-11",
+    "ts_utc": "2026-12-11",
+    "ts_precision": "day",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Connect Microsoft 365 context with Work IQ\nMicrosoft Work IQ is now generally available on paid and Enterprise plans. Connect Work IQ from Integrations and sign in with your Microsoft work account. Replit can then use your Microsoft 365 meetings, mail, chats, and files in any chat, within your exist"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-replit-2de62d31",
+  "competitor": "Replit",
+  "product": null,
+  "title": "Replit: Select from more models",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.replit.com/updates/2026/12/11/changelog (official, Fri 11 Dec (day only)). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-11",
+  "reported_local": "Fri 11 Dec (day only)",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "replit:2026-12-11#select-from-more-models",
+    "source": "docs.replit.com/updates/2026/12/11/changelog",
+    "url": "https://docs.replit.com/updates/2026/12/11/changelog#select-from-more-models",
+    "ts_original": "2026-12-11",
+    "ts_utc": "2026-12-11",
+    "ts_precision": "day",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Select from more models\nWe expanded the Replit Model selector to more than 30 models across Power and Max, including Fast and Ultrafast variants from OpenAI, Anthropic, Google, Meta, and more. Models are grouped into featured defaults and an expandable More models list, so you can stay on recommende"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-replit-55bd115c",
+  "competitor": "Replit",
+  "product": null,
+  "title": "Replit: Choose GPT-6.3 Astra in Max Mode",
+  "summary": null,
+  "event_type": "model_support",
+  "availability": "ga",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.replit.com/updates/2026/12/11/changelog (official, Fri 11 Dec (day only)). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-11",
+  "reported_local": "Fri 11 Dec (day only)",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule",
+   "availability": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "replit:2026-12-11#choose-gpt-6-3-astra-in-max-mode",
+    "source": "docs.replit.com/updates/2026/12/11/changelog",
+    "url": "https://docs.replit.com/updates/2026/12/11/changelog#choose-gpt-6-3-astra-in-max-mode",
+    "ts_original": "2026-12-11",
+    "ts_utc": "2026-12-11",
+    "ts_precision": "day",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Choose GPT-6.3 Astra in Max Mode\nGPT-6.3 Astra is now available in Max Mode. Builders on Core and Pro can choose it from the Model selector.\nLearn more in Choose a model."
+   }
+  ],
+  "related": [
+   {
+    "id": "evt-codex-d0709e96",
+    "basis": "both mention gpt 6.3",
+    "title": "Codex CLI 0.177.3"
+   },
+   {
+    "id": "evt-codex-0e6012fd",
+    "basis": "both mention gpt 6.3",
+    "title": "Codex CLI 0.178.0"
+   },
+   {
+    "id": "evt-lovable-6c0217e9",
+    "basis": "both mention gpt 6.3",
+    "title": "Lovable: GPT-6.3 Astra for your app's AI features"
+   }
+  ]
+ },
+ {
+  "id": "evt-replit-56c737a6",
+  "competitor": "Replit",
+  "product": null,
+  "title": "Replit: Track file uploads in audit logs",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.replit.com/updates/2026/12/04/changelog (official, Fri 4 Dec (day only)). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-04",
+  "reported_local": "Fri 4 Dec (day only)",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "replit:2026-12-04#track-file-uploads-in-audit-logs",
+    "source": "docs.replit.com/updates/2026/12/04/changelog",
+    "url": "https://docs.replit.com/updates/2026/12/04/changelog#track-file-uploads-in-audit-logs",
+    "ts_original": "2026-12-04",
+    "ts_utc": "2026-12-04",
+    "ts_precision": "day",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Track file uploads in audit logs\nEnterprise audit logs now record file uploads to chats and projects. You can see who uploaded each file, its associated project, and metadata such as the file name and type.\nOnly account admins can view audit logs.\nLearn more about audit logs, or see the audit log sc"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-replit-6fb168a3",
+  "competitor": "Replit",
+  "product": null,
+  "title": "Replit: Get automatic project descriptions",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.replit.com/updates/2026/12/11/changelog (official, Fri 11 Dec (day only)). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-11",
+  "reported_local": "Fri 11 Dec (day only)",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "replit:2026-12-11#get-automatic-project-descriptions",
+    "source": "docs.replit.com/updates/2026/12/11/changelog",
+    "url": "https://docs.replit.com/updates/2026/12/11/changelog#get-automatic-project-descriptions",
+    "ts_original": "2026-12-11",
+    "ts_utc": "2026-12-11",
+    "ts_precision": "day",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Get automatic project descriptions\nReplit now generates a project description automatically once a project has enough chat context. Existing projects have been backfilled, and any description you write manually takes precedence.\nEnterprise account admins can also query project descriptions through t"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-replit-7e095014",
+  "competitor": "Replit",
+  "product": null,
+  "title": "Replit: Collapse tool runs in Projects",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.replit.com/updates/2026/12/11/changelog (official, Fri 11 Dec (day only)). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-11",
+  "reported_local": "Fri 11 Dec (day only)",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "replit:2026-12-11#collapse-tool-runs-in-projects",
+    "source": "docs.replit.com/updates/2026/12/11/changelog",
+    "url": "https://docs.replit.com/updates/2026/12/11/changelog#collapse-tool-runs-in-projects",
+    "ts_original": "2026-12-11",
+    "ts_utc": "2026-12-11",
+    "ts_precision": "day",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Collapse tool runs in Projects\nReplit tool activity in Projects now groups into collapsible runs like in Chats, with Auto defaulting to Balanced. Adjust the detail level from the project title menu (Feed detail), Settings > Personalization, or by pressing Ctrl+O (all platforms)."
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-replit-c042a5b2",
+  "competitor": "Replit",
+  "product": null,
+  "title": "Replit: Attach files faster with a keyboard shortcut",
+  "summary": null,
+  "event_type": "other",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.replit.com/updates/2026/12/11/changelog (official, Fri 11 Dec (day only)). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-11",
+  "reported_local": "Fri 11 Dec (day only)",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "replit:2026-12-11#attach-files-faster-with-a-keyboard-shortcut",
+    "source": "docs.replit.com/updates/2026/12/11/changelog",
+    "url": "https://docs.replit.com/updates/2026/12/11/changelog#attach-files-faster-with-a-keyboard-shortcut",
+    "ts_original": "2026-12-11",
+    "ts_utc": "2026-12-11",
+    "ts_precision": "day",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Attach files faster with a keyboard shortcut\nPress Cmd+O (Mac) or Ctrl+O (Windows and Linux) to upload files in composers across Replit. The shortcut respects Enterprise attachment restrictions."
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-replit-cb2b4f0f",
+  "competitor": "Replit",
+  "product": null,
+  "title": "Move your Anything app to Replit",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "high",
+  "status": "this_week",
+  "action": "Add \"Move your Anything app to Replit\" to this week's competitor notes.",
+  "why": "One report: docs.replit.com/updates/2026/12/11/changelog (official, Fri 11 Dec (day only)). First collected 2026-12-16T17:08:19Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-11",
+  "reported_local": "Fri 11 Dec (day only)",
+  "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
+  "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "evidence": [
+   {
+    "id": "replit:2026-12-11#move-your-anything-app-to-replit",
+    "source": "docs.replit.com/updates/2026/12/11/changelog",
+    "url": "https://docs.replit.com/updates/2026/12/11/changelog#move-your-anything-app-to-replit",
+    "ts_original": "2026-12-11",
+    "ts_utc": "2026-12-11",
+    "ts_precision": "day",
+    "collected_at": "2026-12-16T17:08:19Z",
+    "flags": [],
+    "tier": "official",
+    "independent": true,
+    "quote": "Move your Anything app to Replit\nYou can now import an existing Anything project into Replit. Export your project as a .zip archive, select Anything on the Import page, and upload the file. Replit chat helps install dependencies and reconnect your setup.\nAnything hosting ends on January 4, 2027, so "
+   }
+  ],
+  "related": []
+ }
+]
