@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-16T21:29:25.962169+00:00",
+ "generated_at": "2026-12-16T21:37:50.562524+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261216T212925962491Z",
+  "id": "live-20261216T213750562753Z",
   "trigger": "manual",
   "mode": "live",
   "decisions": "rules-only",
-  "started_at": "2026-12-16T21:29:25.962491+00:00",
-  "finished_at": "2026-12-16T21:29:28.685259+00:00",
+  "started_at": "2026-12-16T21:37:50.562753+00:00",
+  "finished_at": "2026-12-16T21:37:52.761465+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -16,7 +16,7 @@
     "signals": 12
    },
    "Codex": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 15
    },
    "Lovable": {
@@ -47,10 +47,9 @@
    "events_by_status": {}
   },
   "cost_usd": 0.0,
-  "errors": [],
-  "delivered_to": "https://github.com/ruvicohen/brightloop-launch-brief/tree/data (web/digest.md for Noa, result.json)"
+  "errors": []
  },
- "last_success_at": "2026-12-16T21:29:28.685259+00:00",
+ "last_success_at": "2026-12-16T21:37:52.761465+00:00",
  "inbox": [
   "evt-bolt-2bba801e",
   "evt-bolt-638d03eb",
