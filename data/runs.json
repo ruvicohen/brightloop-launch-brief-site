@@ -1,5 +1,91 @@
 [
  {
+  "id": "live-20261217T075834784157Z",
+  "trigger": "manual",
+  "mode": "live",
+  "decisions": "rules-only",
+  "started_at": "2026-12-17T07:58:34.784157+00:00",
+  "finished_at": "2026-12-17T07:58:44.740555+00:00",
+  "outcome": "ok",
+  "sources": {
+   "Claude Code": {
+    "status": "unchanged",
+    "signals": 12
+   },
+   "Codex": {
+    "status": "changed",
+    "signals": 14
+   },
+   "Lovable": {
+    "status": "unchanged",
+    "signals": 35
+   },
+   "Bolt": {
+    "status": "unchanged",
+    "signals": 6
+   },
+   "Replit": {
+    "status": "unchanged",
+    "signals": 8
+   },
+   "v0": {
+    "status": "unchanged",
+    "signals": 0
+   },
+   "Lovable blog": {
+    "status": "unchanged",
+    "signals": 5
+   },
+   "Replit blog": {
+    "status": "changed",
+    "signals": 3
+   },
+   "OpenAI news": {
+    "status": "changed",
+    "signals": 0
+   },
+   "Vercel blog": {
+    "status": "changed",
+    "signals": 0
+   },
+   "TestingCatalog": {
+    "status": "unchanged",
+    "signals": 5
+   },
+   "Hacker News": {
+    "status": "changed",
+    "signals": 6
+   },
+   "TechCrunch": {
+    "status": "changed",
+    "signals": 0
+   },
+   "TechCrunch by competitor": {
+    "status": "changed",
+    "signals": 1
+   },
+   "The Verge": {
+    "status": "unchanged",
+    "signals": 0
+   },
+   "The Decoder": {
+    "status": "unchanged",
+    "signals": 1
+   }
+  },
+  "counts": {
+   "signals": 86,
+   "items": 0,
+   "skipped": 86,
+   "events_by_status": {
+    "routine": 1,
+    "rumour": 1
+   }
+  },
+  "cost_usd": 0.0,
+  "errors": []
+ },
+ {
   "id": "live-20261217T023039897183Z",
   "trigger": "manual",
   "mode": "live",

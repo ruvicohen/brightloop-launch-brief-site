@@ -1,5 +1,110 @@
 [
  {
+  "id": "evt-codex-d67437f0",
+  "competitor": "Codex",
+  "product": "Codex",
+  "title": "Understanding ChatGPT and Codex shared usage limits",
+  "summary": null,
+  "event_type": "other",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.15,
+  "impact": "unverified",
+  "relevance": "low",
+  "status": "rumour",
+  "action": "Do not use \"Understanding ChatGPT and Codex shared usage limits\": nobody reliable has confirmed it.",
+  "why": "One report: news.ycombinator.com/item?id=50930753 (anonymous, Thu 17 Dec 06:32 IL). No official source among them. First collected 2026-12-17T07:58:34Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-17T04:32:48Z",
+  "reported_local": "Thu 17 Dec 06:32 IL",
+  "first_seen_at": "2026-12-17T07:58:34.783774+00:00",
+  "last_updated_at": "2026-12-17T07:58:34.783774+00:00",
+  "field_sources": {
+   "product": "rule",
+   "event_type": "rule"
+  },
+  "skip_reason": "unverified rumour from news.ycombinator.com/item?id=50930753; no official confirmation",
+  "rules": "59169cc32e98",
+  "evidence": [
+   {
+    "id": "hn:50930753#codex",
+    "source": "news.ycombinator.com/item?id=50930753",
+    "url": "https://news.ycombinator.com/item?id=50930753",
+    "ts_original": "2026-12-17T04:32:48Z",
+    "ts_utc": "2026-12-17T04:32:48Z",
+    "ts_precision": "exact",
+    "collected_at": "2026-12-17T07:58:34Z",
+    "flags": [],
+    "tier": "anonymous",
+    "origin_key": "official:codex",
+    "independent": true,
+    "quote": "Understanding ChatGPT and Codex shared usage limits\nhttps://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits"
+   }
+  ],
+  "lead": {
+   "order": "unofficial_only",
+   "unofficial_at": null,
+   "unofficial_source": null,
+   "official_at": null,
+   "minutes_before_official": null
+  },
+  "related": []
+ },
+ {
+  "id": "evt-replit-4f28fadd",
+  "competitor": "Replit",
+  "product": null,
+  "title": "Replit Cloud Agents now keep your apps safe with OpenAI Daybreak Trusted Access",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "low",
+  "relevance": "high",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: replit.com/blog/openai-daybreak-early-access (official, Thu 17 Dec 18:00 IL). First collected 2026-12-17T07:58:34Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-17T16:00:00Z",
+  "reported_local": "Thu 17 Dec 18:00 IL",
+  "first_seen_at": "2026-12-17T07:58:34.783774+00:00",
+  "last_updated_at": "2026-12-17T07:58:34.783774+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": "lower priority: high relevance, and this week's list has no room for it",
+  "rules": "59169cc32e98",
+  "evidence": [
+   {
+    "id": "blog:openai-daybreak-early-access",
+    "source": "replit.com/blog/openai-daybreak-early-access",
+    "url": "https://replit.com/blog/openai-daybreak-early-access",
+    "ts_original": "2026-12-17T16:00:00+00:00",
+    "ts_utc": "2026-12-17T16:00:00Z",
+    "ts_precision": "exact",
+    "collected_at": "2026-12-17T07:58:34Z",
+    "flags": [],
+    "tier": "official",
+    "origin_key": "official:replit",
+    "independent": true,
+    "quote": "Replit Cloud Agents now keep your apps safe with OpenAI Daybreak Trusted Access\nIn October, critical vulnerabilities surfaced across software that much of the internet depends on. AI is making flaws faster to find and faster to exploit, and every company now faces the same two questions about its ow"
+   }
+  ],
+  "lead": {
+   "order": "official_only",
+   "unofficial_at": null,
+   "unofficial_source": null,
+   "official_at": "2026-12-17T16:00:00Z",
+   "minutes_before_official": null
+  },
+  "related": []
+ },
+ {
   "id": "evt-claude-code-1a34b7bb",
   "competitor": "Claude Code",
   "product": "Claude Code",
@@ -16,7 +121,7 @@
   "relevance": "low",
   "status": "unconfirmed",
   "action": "Check the Claude Code changelog (https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md) for \"Claude Code: Testers say Anthropic is routing Fable 5.2 to Fable Next\" before using it. Do not post about it yet.",
-  "why": "One report: www.testingcatalog.com/testers-say-anthropic-is-routing-fable-5-2-to-fable-next/ (third party, Wed 16 Dec 12:16 IL). No official source among them. First collected 2026-12-17T02:30:39Z. Compared with the other reports in this input by text and time rules.",
+  "why": "One report: www.testingcatalog.com/testers-say-anthropic-is-routing-fable-5-2-to-fable-next/ (third party, Wed 16 Dec 12:16 IL). No official source among them. First collected 2026-12-17T02:30:39Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-16T10:16:32Z",
   "reported_local": "Wed 16 Dec 12:16 IL",
   "first_seen_at": "2026-12-17T02:30:39.896726+00:00",
@@ -26,7 +131,7 @@
    "event_type": "rule"
   },
   "skip_reason": null,
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "press:6b219c743cf959000164f841#claude-code",
@@ -69,7 +174,7 @@
   "relevance": "medium",
   "status": "rumour",
   "action": "Do not use \"Claude Code v2.1.347 adds /eval-builder and blocks destructive rm on home dirs\": nobody reliable has confirmed it.",
-  "why": "One report: news.ycombinator.com/item?id=50900561 (anonymous, Tue 15 Dec 05:27 IL). No official source among them. First collected 2026-12-17T02:30:39Z. Compared with the other reports in this input by text and time rules.",
+  "why": "One report: news.ycombinator.com/item?id=50900561 (anonymous, Tue 15 Dec 05:27 IL). No official source among them. First collected 2026-12-17T02:30:39Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-15T03:27:20Z",
   "reported_local": "Tue 15 Dec 05:27 IL",
   "first_seen_at": "2026-12-17T02:30:39.896726+00:00",
@@ -79,7 +184,7 @@
    "event_type": "rule"
   },
   "skip_reason": "unverified rumour from news.ycombinator.com/item?id=50900561; no official confirmation",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "hn:50900561#claude-code",
@@ -122,7 +227,7 @@
   "relevance": "medium",
   "status": "rumour",
   "action": "Do not use \"Claude Code bug causing reduced usage limits\": nobody reliable has confirmed it.",
-  "why": "One report: news.ycombinator.com/item?id=50917553 (anonymous, Wed 16 Dec 12:35 IL). No official source among them. First collected 2026-12-17T02:30:39Z. Compared with the other reports in this input by text and time rules.",
+  "why": "One report: news.ycombinator.com/item?id=50917553 (anonymous, Wed 16 Dec 12:35 IL). No official source among them. First collected 2026-12-17T02:30:39Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-16T10:35:44Z",
   "reported_local": "Wed 16 Dec 12:35 IL",
   "first_seen_at": "2026-12-17T02:30:39.896726+00:00",
@@ -132,7 +237,7 @@
    "event_type": "rule"
   },
   "skip_reason": "unverified rumour from news.ycombinator.com/item?id=50917553; no official confirmation",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "hn:50917553#claude-code",
@@ -188,7 +293,7 @@
   "relevance": "medium",
   "status": "routine",
   "action": "No action needed.",
-  "why": "One report: learn.chatgpt.com/docs/changelog (official, Wed 16 Dec 00:19 IL). First collected 2026-12-17T02:30:39Z. This adds to an event you were told about or that was stored earlier. Compared with the other reports in this input by text and time rules.",
+  "why": "One report: learn.chatgpt.com/docs/changelog (official, Wed 16 Dec 00:19 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-15T22:19:09Z",
   "reported_local": "Wed 16 Dec 00:19 IL",
   "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
@@ -201,7 +306,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "@openai/codex@0.178.0",
@@ -268,7 +373,7 @@
   "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
-  "why": "One report: learn.chatgpt.com/docs/changelog (official, Fri 4 Dec 04:12 IL). First collected 2026-12-17T02:30:39Z. This adds to an event you were told about or that was stored earlier. Compared with the other reports in this input by text and time rules.",
+  "why": "One report: learn.chatgpt.com/docs/changelog (official, Fri 4 Dec 04:12 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-04T02:12:08Z",
   "reported_local": "Fri 4 Dec 04:12 IL",
   "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
@@ -281,7 +386,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "@openai/codex@0.174.0",
@@ -324,7 +429,7 @@
   "relevance": "high",
   "status": "routine",
   "action": "No action needed.",
-  "why": "One report: the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/ (press, Tue 15 Dec 21:27 IL). No official source among them. First collected 2026-12-17T02:30:39Z. Compared with the other reports in this input by text and time rules.",
+  "why": "One report: the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/ (press, Tue 15 Dec 21:27 IL). No official source among them. First collected 2026-12-17T02:30:39Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-15T19:27:47Z",
   "reported_local": "Tue 15 Dec 21:27 IL",
   "first_seen_at": "2026-12-17T02:30:39.896726+00:00",
@@ -334,7 +439,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: high relevance, and this week's list has no room for it",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "press:https://the-decoder.com/?p=44232#codex",
@@ -377,7 +482,7 @@
   "relevance": "low",
   "status": "rumour",
   "action": "Do not use \"ChatGPT: Chat, Work and Codex now share usage limits\": nobody reliable has confirmed it.",
-  "why": "One report: news.ycombinator.com/item?id=50906936 (anonymous, Tue 15 Dec 18:30 IL). No official source among them. First collected 2026-12-17T02:30:39Z. Compared with the other reports in this input by text and time rules.",
+  "why": "One report: news.ycombinator.com/item?id=50906936 (anonymous, Tue 15 Dec 18:30 IL). No official source among them. First collected 2026-12-17T02:30:39Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-15T16:30:49Z",
   "reported_local": "Tue 15 Dec 18:30 IL",
   "first_seen_at": "2026-12-17T02:30:39.896726+00:00",
@@ -387,7 +492,7 @@
    "event_type": "rule"
   },
   "skip_reason": "unverified rumour from news.ycombinator.com/item?id=50906936; no official confirmation",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "hn:50906936#codex",
@@ -443,7 +548,7 @@
   "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
-  "why": "One report: learn.chatgpt.com/docs/changelog (official, Fri 11 Dec 02:37 IL). First collected 2026-12-17T02:30:39Z. This adds to an event you were told about or that was stored earlier. Compared with the other reports in this input by text and time rules.",
+  "why": "One report: learn.chatgpt.com/docs/changelog (official, Fri 11 Dec 02:37 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-11T00:37:24Z",
   "reported_local": "Fri 11 Dec 02:37 IL",
   "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
@@ -455,7 +560,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "@openai/codex@0.177.0",
@@ -511,7 +616,7 @@
   "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
-  "why": "One report: learn.chatgpt.com/docs/changelog (official, Wed 9 Dec 04:00 IL). First collected 2026-12-17T02:30:39Z. This adds to an event you were told about or that was stored earlier. Compared with the other reports in this input by text and time rules.",
+  "why": "One report: learn.chatgpt.com/docs/changelog (official, Wed 9 Dec 04:00 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-09T02:00:04Z",
   "reported_local": "Wed 9 Dec 04:00 IL",
   "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
@@ -523,7 +628,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "@openai/codex@0.175.0",
@@ -568,7 +673,7 @@
   "relevance": "medium",
   "status": "routine",
   "action": "No action needed.",
-  "why": "One report: learn.chatgpt.com/docs/changelog (official, Fri 11 Dec 07:58 IL). First collected 2026-12-17T02:30:39Z. This adds to an event you were told about or that was stored earlier. Compared with the other reports in this input by text and time rules.",
+  "why": "One report: learn.chatgpt.com/docs/changelog (official, Fri 11 Dec 07:58 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-11T05:58:30Z",
   "reported_local": "Fri 11 Dec 07:58 IL",
   "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
@@ -579,7 +684,7 @@
    "integrations": "rule"
   },
   "skip_reason": "small release: bugfix_patch, medium relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "@openai/codex@0.177.1",
@@ -624,7 +729,7 @@
   "relevance": "medium",
   "status": "routine",
   "action": "No action needed.",
-  "why": "One report: learn.chatgpt.com/docs/changelog (official, Fri 11 Dec 06:51 IL). First collected 2026-12-17T02:30:39Z. This adds to an event you were told about or that was stored earlier. Compared with the other reports in this input by text and time rules.",
+  "why": "One report: learn.chatgpt.com/docs/changelog (official, Fri 11 Dec 06:51 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-11T04:51:01Z",
   "reported_local": "Fri 11 Dec 06:51 IL",
   "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
@@ -635,7 +740,7 @@
    "integrations": "rule"
   },
   "skip_reason": "small release: bugfix_patch, medium relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "@openai/codex@0.176.1",
@@ -678,7 +783,7 @@
   "relevance": "medium",
   "status": "unconfirmed",
   "action": "Check the Codex changelog (https://learn.chatgpt.com/docs/changelog) for \"Codex: OpenAI prepares model preview waitlist under Trusted Access\" before using it. Do not post about it yet.",
-  "why": "One report: www.testingcatalog.com/openai-prepares-model-preview-waitlist-under-trusted-access/ (third party, Thu 17 Dec 02:00 IL). No official source among them. First collected 2026-12-17T02:30:39Z. Compared with the other reports in this input by text and time rules.",
+  "why": "One report: www.testingcatalog.com/openai-prepares-model-preview-waitlist-under-trusted-access/ (third party, Thu 17 Dec 02:00 IL). No official source among them. First collected 2026-12-17T02:30:39Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-17T00:00:33Z",
   "reported_local": "Thu 17 Dec 02:00 IL",
   "first_seen_at": "2026-12-17T02:30:39.896726+00:00",
@@ -689,7 +794,7 @@
    "availability": "rule"
   },
   "skip_reason": null,
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "press:6b22e9fd2229e7000187121e#codex",
@@ -737,7 +842,7 @@
   "relevance": "medium",
   "status": "routine",
   "action": "No action needed.",
-  "why": "One report: learn.chatgpt.com/docs/changelog (official, Sat 12 Dec 01:31 IL). First collected 2026-12-17T02:30:39Z. This adds to an event you were told about or that was stored earlier. Compared with the other reports in this input by text and time rules.",
+  "why": "One report: learn.chatgpt.com/docs/changelog (official, Sat 12 Dec 01:31 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-11T23:31:13Z",
   "reported_local": "Sat 12 Dec 01:31 IL",
   "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
@@ -749,7 +854,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: bugfix_patch, medium relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "@openai/codex@0.177.3",
@@ -805,7 +910,7 @@
   "relevance": "medium",
   "status": "routine",
   "action": "No action needed.",
-  "why": "One report: learn.chatgpt.com/docs/changelog (official, Sun 13 Dec 00:05 IL). First collected 2026-12-17T02:30:39Z. This adds to an event you were told about or that was stored earlier. Compared with the other reports in this input by text and time rules.",
+  "why": "One report: learn.chatgpt.com/docs/changelog (official, Sun 13 Dec 00:05 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-12T22:05:14Z",
   "reported_local": "Sun 13 Dec 00:05 IL",
   "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
@@ -816,7 +921,7 @@
    "integrations": "rule"
   },
   "skip_reason": "small release: bugfix_patch, medium relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "@openai/codex@0.177.4",
@@ -859,7 +964,7 @@
   "relevance": "high",
   "status": "routine",
   "action": "No action needed.",
-  "why": "One report: lovable.dev/blog/first-tender-offer (official, Wed 16 Dec 12:00 IL). First collected 2026-12-17T02:30:39Z. Compared with the other reports in this input by text and time rules.",
+  "why": "One report: lovable.dev/blog/first-tender-offer (official, Wed 16 Dec 12:00 IL). First collected 2026-12-17T02:30:39Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-16T10:00:00Z",
   "reported_local": "Wed 16 Dec 12:00 IL",
   "first_seen_at": "2026-12-17T02:30:39.896726+00:00",
@@ -868,7 +973,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: high relevance, and this week's list has no room for it",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "blog:https://lovable.dev/blog/first-tender-offer",
@@ -911,7 +1016,7 @@
   "relevance": "high",
   "status": "routine",
   "action": "No action needed.",
-  "why": "One report: replit.com/blog/cloud-agents-code-review (official, Wed 16 Dec 19:00 IL). First collected 2026-12-17T02:30:39Z. Compared with the other reports in this input by text and time rules.",
+  "why": "One report: replit.com/blog/cloud-agents-code-review (official, Wed 16 Dec 19:00 IL). First collected 2026-12-17T02:30:39Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-16T17:00:00Z",
   "reported_local": "Wed 16 Dec 19:00 IL",
   "first_seen_at": "2026-12-17T02:30:39.896726+00:00",
@@ -921,7 +1026,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: high relevance, and this week's list has no room for it",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "blog:cloud-agents-code-review",
@@ -964,7 +1069,7 @@
   "relevance": "high",
   "status": "rumour",
   "action": "Do not use \"Cline Is Joining Replit\": nobody reliable has confirmed it.",
-  "why": "One report: news.ycombinator.com/item?id=50922907 (anonymous, Wed 16 Dec 19:38 IL). No official source among them. First collected 2026-12-17T02:30:39Z. Compared with the other reports in this input by text and time rules.",
+  "why": "One report: news.ycombinator.com/item?id=50922907 (anonymous, Wed 16 Dec 19:38 IL). No official source among them. First collected 2026-12-17T02:30:39Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-16T17:38:51Z",
   "reported_local": "Wed 16 Dec 19:38 IL",
   "first_seen_at": "2026-12-17T02:30:39.896726+00:00",
@@ -973,7 +1078,7 @@
    "event_type": "rule"
   },
   "skip_reason": "unverified rumour from news.ycombinator.com/item?id=50922907; no official confirmation",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "hn:50922907#replit",
@@ -1029,7 +1134,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: bugfix_patch, low relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "@anthropic-ai/claude-code@2.1.351",
@@ -1098,7 +1203,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: bugfix_patch, medium relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "@anthropic-ai/claude-code@2.1.349",
@@ -1154,7 +1259,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: bugfix_patch, low relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "@anthropic-ai/claude-code@2.1.350",
@@ -1207,7 +1312,7 @@
    "event_type": "rule"
   },
   "skip_reason": null,
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "bolt:a77a2f2cdbe4829a#bolt-database-tables-are-now-private-by-default",
@@ -1263,7 +1368,7 @@
    "capabilities": "rule"
   },
   "skip_reason": null,
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "bolt:92668c7650dbb224#bolt-forge-research-preview-has-ended",
@@ -1315,7 +1420,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "bolt:92668c7650dbb224#follow-up-prompts",
@@ -1374,7 +1479,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "bolt:a77a2f2cdbe4829a#see-notifications-from-all-your-workspaces-in-one-place",
@@ -1431,7 +1536,7 @@
    "capabilities": "rule"
   },
   "skip_reason": null,
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "bolt:e97871e94c46d2b1#new-homepage-sidebar-and-templates-in-bolt",
@@ -1483,7 +1588,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "bolt:92668c7650dbb224#delete-your-account-in-your-bolt-account-settings",
@@ -1556,7 +1661,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: bugfix_patch, low relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "@anthropic-ai/claude-code@2.1.347",
@@ -1628,7 +1733,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: bugfix_patch, medium relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "@anthropic-ai/claude-code@2.1.340",
@@ -1698,7 +1803,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: bugfix_patch, medium relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "@anthropic-ai/claude-code@2.1.341",
@@ -1764,7 +1869,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: bugfix_patch, low relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "@anthropic-ai/claude-code@2.1.337",
@@ -1832,7 +1937,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: bugfix_patch, high relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "@anthropic-ai/claude-code@2.1.336",
@@ -1901,7 +2006,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: bugfix_patch, medium relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "@anthropic-ai/claude-code@2.1.339",
@@ -1966,7 +2071,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: bugfix_patch, low relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "@anthropic-ai/claude-code@2.1.346",
@@ -2035,7 +2140,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: bugfix_patch, medium relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "@anthropic-ai/claude-code@2.1.335",
@@ -2109,7 +2214,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: bugfix_patch, high relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "@anthropic-ai/claude-code@2.1.345",
@@ -2179,7 +2284,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: bugfix_patch, low relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "@anthropic-ai/claude-code@2.1.348",
@@ -2238,7 +2343,7 @@
    "affected_plans": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "codex:codex-2026-12-14-chat-and-work",
@@ -2290,7 +2395,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: low relevance, and this week's list has no room for it",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "codex:codex-2026-12-14-skydive",
@@ -2352,7 +2457,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "codex:codex-2026-12-10-mobile",
@@ -2416,7 +2521,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "codex:codex-2026-12-08-app",
@@ -2479,7 +2584,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "codex:codex-2026-12-04-app",
@@ -2544,7 +2649,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "codex:codex-2026-12-10-app",
@@ -2601,7 +2706,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "codex:codex-2026-12-02-gpt-56-retirement",
@@ -2659,7 +2764,7 @@
    "event_type": "rule"
   },
   "skip_reason": null,
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:3b86fac01776a983#keep-snowflake-connected-with-key-pair-authentication",
@@ -2711,7 +2816,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:c86f1972222b8bbd#workspace-admins-and-owners-get-notifications-when-a-project-owner-leaves",
@@ -2763,7 +2868,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:9fb6afc1434ca481#fewer-duplicate-notifications-across-the-desktop-and-mobile-apps",
@@ -2815,7 +2920,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: high relevance, and this week's list has no room for it",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:9fb6afc1434ca481#redesigned-faster-lovable-mobile-app-on-ios",
@@ -2867,7 +2972,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:9ab690e3f450e5d9#share-a-remix-link-for-your-project",
@@ -2922,7 +3027,7 @@
    "affected_plans": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:9ab690e3f450e5d9#add-members-from-the-organization-s-workspaces-page",
@@ -2974,7 +3079,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:50aee32fb1dd2062#connect-your-app-to-confidence-api",
@@ -3026,7 +3131,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:8ada3becebe2e5d2#approve-the-cost-before-lovable-creates-images-video-or-audio",
@@ -3085,7 +3190,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "lower priority: high relevance, and this week's list has no room for it",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:9ab690e3f450e5d9#gemini-4-neon-carbon-and-hydrogen-for-your-app-s-ai-features",
@@ -3137,7 +3242,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: integration, low relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:70f3b27635e28a10#connect-your-app-to-kustom",
@@ -3192,7 +3297,7 @@
    "affected_plans": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:238ac205a8c62111#add-existing-lovable-users-to-organization-workspaces",
@@ -3244,7 +3349,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:ae0ce145bdaa4dea#schedule-app-emails",
@@ -3296,7 +3401,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:6553542453150094#sign-in-with-apple-uses-your-own-apple-credentials",
@@ -3352,7 +3457,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:eda366738805a671#gemini-3-8-flash-tts-and-flash-lite-tts-for-text-to-speech-in-your-app",
@@ -3407,7 +3512,7 @@
    "affected_plans": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:50aee32fb1dd2062#notify-project-owners-from-the-action-center",
@@ -3459,7 +3564,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:9fb6afc1434ca481#gemini-omni-1-2-flash-for-video-in-your-app",
@@ -3511,7 +3616,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:7dbbf448fd4826c6#set-a-monthly-credit-limit-on-an-automation",
@@ -3563,7 +3668,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:7dbbf448fd4826c6#see-which-vulnerable-packages-affect-your-app",
@@ -3618,7 +3723,7 @@
    "integrations": "rule"
   },
   "skip_reason": "small release: integration, low relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:c86f1972222b8bbd#build-an-app-from-google-sheets-docs-or-slides",
@@ -3670,7 +3775,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:50aee32fb1dd2062#nano-banana-3-for-your-app-s-ai-features",
@@ -3722,7 +3827,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: high relevance, and this week's list has no room for it",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:50aee32fb1dd2062#redesigned-faster-lovable-mobile-app-on-android",
@@ -3774,7 +3879,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:e34786f4b0c2b11d#gpt-6-3-astra-for-your-app-s-ai-features",
@@ -3847,7 +3952,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:238ac205a8c62111#link-connectors-from-a-project-s-connectors-view",
@@ -3899,7 +4004,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:238ac205a8c62111#lovable-runs-long-commands-in-the-background",
@@ -3951,7 +4056,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:e34786f4b0c2b11d#let-lovable-browse-websites-for-you",
@@ -4003,7 +4108,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:50aee32fb1dd2062#attach-files-to-app-emails",
@@ -4059,7 +4164,7 @@
    "integrations": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:7dbbf448fd4826c6#preview-files-from-more-tools-in-chats",
@@ -4117,7 +4222,7 @@
    "capabilities": "rule"
   },
   "skip_reason": null,
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:eda366738805a671#do-marketing-work-from-your-ai-client",
@@ -4169,7 +4274,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:238ac205a8c62111#nested-chats-in-the-chats-sidebar",
@@ -4221,7 +4326,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:238ac205a8c62111#ask-lovable-to-archive-the-chat-you-re-in",
@@ -4277,7 +4382,7 @@
    "affected_plans": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:8ada3becebe2e5d2#use-app-levels-to-group-apps-by-the-protection-they-need",
@@ -4329,7 +4434,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:238ac205a8c62111#set-approvals-for-chat-connector-tools-by-group",
@@ -4381,7 +4486,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: integration, low relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:3b86fac01776a983#connect-your-app-to-microsoft-dataverse",
@@ -4433,7 +4538,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:eda366738805a671#lovable-mcp-now-works-with-perplexity",
@@ -4485,7 +4590,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:c86f1972222b8bbd#redesigned-more-menu",
@@ -4537,7 +4642,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:9ab690e3f450e5d9#lovable-replies-in-your-language-more-reliably",
@@ -4589,7 +4694,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:9fb6afc1434ca481#connector-suggestion-cards-in-the-project-chat",
@@ -4644,7 +4749,7 @@
    "affected_plans": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:238ac205a8c62111#choose-organization-as-the-default-audience-for-new-apps",
@@ -4700,7 +4805,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:eda366738805a671#redesigned-workspace-settings",
@@ -4752,7 +4857,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: high relevance, and this week's list has no room for it",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:6553542453150094#share-a-custom-mcp-server-with-your-workspace",
@@ -4804,7 +4909,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:6553542453150094#block-bot-sign-ups-and-sign-ins-with-captcha",
@@ -4856,7 +4961,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:7dbbf448fd4826c6#remove-large-and-deleted-files-from-git-history",
@@ -4908,7 +5013,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:70f3b27635e28a10#let-your-app-s-users-connect-their-own-cal-com-account",
@@ -4960,7 +5065,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:c7ff944710bcf81c#published-app-link-for-projects-you-can-t-open",
@@ -5017,7 +5122,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:9fb6afc1434ca481#start-a-chat-from-your-iphone-s-lock-screen",
@@ -5069,7 +5174,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: high relevance, and this week's list has no room for it",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:3b86fac01776a983#choose-2x-large-and-4x-large-database-sizes",
@@ -5121,7 +5226,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:238ac205a8c62111#stopping-lovable-also-stops-background-commands-and-subagents",
@@ -5173,7 +5278,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:9fb6afc1434ca481#share-error-details-with-support",
@@ -5229,7 +5334,7 @@
    "affected_plans": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:7dbbf448fd4826c6#lovable-checks-in-before-your-credits-run-out",
@@ -5281,7 +5386,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:50aee32fb1dd2062#see-how-your-app-performs-for-visitors",
@@ -5333,7 +5438,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:e34786f4b0c2b11d#seedream-5-5-image-model-for-your-app-s-ai-features",
@@ -5388,7 +5493,7 @@
    "integrations": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:9ab690e3f450e5d9#reconnect-a-project-to-its-original-github-repository",
@@ -5445,7 +5550,7 @@
    "affected_plans": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:c86f1972222b8bbd#ask-lovable-to-add-change-or-delete-dns-records",
@@ -5497,7 +5602,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:7dbbf448fd4826c6#redesigned-connection-settings",
@@ -5549,7 +5654,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:3b86fac01776a983#let-your-app-s-users-connect-their-own-looker-account",
@@ -5604,7 +5709,7 @@
    "affected_plans": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "lovable:ae0ce145bdaa4dea#publish-an-app-to-some-workspaces-in-your-organization",
@@ -5660,7 +5765,7 @@
    "affected_plans": "rule"
   },
   "skip_reason": null,
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "replit:2026-12-11#connect-microsoft-365-context-with-work-iq",
@@ -5712,7 +5817,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "replit:2026-12-11#select-from-more-models",
@@ -5765,7 +5870,7 @@
    "availability": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "replit:2026-12-11#choose-gpt-6-3-astra-in-max-mode",
@@ -5833,7 +5938,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "replit:2026-12-04#track-file-uploads-in-audit-logs",
@@ -5885,7 +5990,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "replit:2026-12-11#get-automatic-project-descriptions",
@@ -5937,7 +6042,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "replit:2026-12-11#collapse-tool-runs-in-projects",
@@ -5989,7 +6094,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "replit:2026-12-11#attach-files-faster-with-a-keyboard-shortcut",
@@ -6041,7 +6146,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: high relevance, and this week's list has no room for it",
-  "rules": "6b4a5723954d",
+  "rules": "59169cc32e98",
   "evidence": [
    {
     "id": "replit:2026-12-11#move-your-anything-app-to-replit",

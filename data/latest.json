@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-17T02:30:39.896726+00:00",
+ "generated_at": "2026-12-17T07:58:34.783774+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261217T023039897183Z",
+  "id": "live-20261217T075834784157Z",
   "trigger": "manual",
   "mode": "live",
   "decisions": "rules-only",
-  "started_at": "2026-12-17T02:30:39.897183+00:00",
-  "finished_at": "2026-12-17T02:31:03.907477+00:00",
+  "started_at": "2026-12-17T07:58:34.784157+00:00",
+  "finished_at": "2026-12-17T07:58:44.740555+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -32,16 +32,16 @@
     "signals": 8
    },
    "v0": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 0
    },
    "Lovable blog": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 5
    },
    "Replit blog": {
     "status": "changed",
-    "signals": 2
+    "signals": 3
    },
    "OpenAI news": {
     "status": "changed",
@@ -52,12 +52,12 @@
     "signals": 0
    },
    "TestingCatalog": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 5
    },
    "Hacker News": {
     "status": "changed",
-    "signals": 5
+    "signals": 6
    },
    "TechCrunch": {
     "status": "changed",
@@ -68,28 +68,27 @@
     "signals": 1
    },
    "The Verge": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 0
    },
    "The Decoder": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 1
    }
   },
   "counts": {
-   "signals": 84,
-   "items": 2,
-   "skipped": 82,
+   "signals": 86,
+   "items": 0,
+   "skipped": 86,
    "events_by_status": {
-    "routine": 11,
-    "rumour": 4,
-    "unconfirmed": 2
+    "routine": 1,
+    "rumour": 1
    }
   },
   "cost_usd": 0.0,
   "errors": []
  },
- "last_success_at": "2026-12-17T02:31:03.907477+00:00",
+ "last_success_at": "2026-12-17T07:58:44.740555+00:00",
  "inbox": [
   "evt-claude-code-1a34b7bb",
   "evt-codex-ccc05fdc",
@@ -101,14 +100,14 @@
   "evt-replit-09448cfa"
  ],
  "filtered": {
-  "rumour": 4,
-  "routine": 95
+  "rumour": 5,
+  "routine": 96
  },
  "smaller_updates": {
   "Lovable": 54,
   "Codex": 14,
   "Claude Code": 13,
-  "Replit": 7,
+  "Replit": 8,
   "Bolt": 3
  }
 }
