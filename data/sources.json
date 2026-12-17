@@ -2,15 +2,15 @@
  {
   "name": "Claude Code",
   "status": "unchanged",
-  "last_success_at": "2026-12-16T21:37:52.761465+00:00",
+  "last_success_at": "2026-12-17T02:31:03.907477+00:00",
   "last_failure_at": null,
   "last_error": null,
   "check_url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
  },
  {
   "name": "Codex",
-  "status": "unchanged",
-  "last_success_at": "2026-12-16T21:37:52.761465+00:00",
+  "status": "changed",
+  "last_success_at": "2026-12-17T02:31:03.907477+00:00",
   "last_failure_at": null,
   "last_error": null,
   "check_url": "https://learn.chatgpt.com/docs/changelog"
@@ -18,7 +18,7 @@
  {
   "name": "Lovable",
   "status": "unchanged",
-  "last_success_at": "2026-12-16T21:37:52.761465+00:00",
+  "last_success_at": "2026-12-17T02:31:03.907477+00:00",
   "last_failure_at": null,
   "last_error": null,
   "check_url": "https://docs.lovable.dev/changelog"
@@ -26,7 +26,7 @@
  {
   "name": "Bolt",
   "status": "unchanged",
-  "last_success_at": "2026-12-16T21:37:52.761465+00:00",
+  "last_success_at": "2026-12-17T02:31:03.907477+00:00",
   "last_failure_at": null,
   "last_error": null,
   "check_url": "https://support.bolt.new/release-notes"
@@ -34,23 +34,95 @@
  {
   "name": "Replit",
   "status": "unchanged",
-  "last_success_at": "2026-12-16T21:37:52.761465+00:00",
+  "last_success_at": "2026-12-17T02:31:03.907477+00:00",
   "last_failure_at": null,
   "last_error": null,
   "check_url": "https://docs.replit.com/updates"
  },
  {
   "name": "v0",
-  "status": "unchanged",
-  "last_success_at": "2026-12-16T21:37:52.761465+00:00",
+  "status": "changed",
+  "last_success_at": "2026-12-17T02:31:03.907477+00:00",
   "last_failure_at": null,
   "last_error": null,
   "check_url": "https://v0.app/changelog"
  },
  {
+  "name": "Lovable blog",
+  "status": "changed",
+  "last_success_at": "2026-12-17T02:31:03.907477+00:00",
+  "last_failure_at": null,
+  "last_error": null,
+  "check_url": null
+ },
+ {
+  "name": "Replit blog",
+  "status": "changed",
+  "last_success_at": "2026-12-17T02:31:03.907477+00:00",
+  "last_failure_at": null,
+  "last_error": null,
+  "check_url": null
+ },
+ {
+  "name": "OpenAI news",
+  "status": "changed",
+  "last_success_at": "2026-12-17T02:31:03.907477+00:00",
+  "last_failure_at": null,
+  "last_error": null,
+  "check_url": null
+ },
+ {
+  "name": "Vercel blog",
+  "status": "changed",
+  "last_success_at": "2026-12-17T02:31:03.907477+00:00",
+  "last_failure_at": null,
+  "last_error": null,
+  "check_url": null
+ },
+ {
+  "name": "TestingCatalog",
+  "status": "changed",
+  "last_success_at": "2026-12-17T02:31:03.907477+00:00",
+  "last_failure_at": null,
+  "last_error": null,
+  "check_url": null
+ },
+ {
+  "name": "Hacker News",
+  "status": "changed",
+  "last_success_at": "2026-12-17T02:31:03.907477+00:00",
+  "last_failure_at": null,
+  "last_error": null,
+  "check_url": null
+ },
+ {
   "name": "TechCrunch",
   "status": "changed",
-  "last_success_at": "2026-12-16T21:37:52.761465+00:00",
+  "last_success_at": "2026-12-17T02:31:03.907477+00:00",
+  "last_failure_at": null,
+  "last_error": null,
+  "check_url": null
+ },
+ {
+  "name": "TechCrunch by competitor",
+  "status": "changed",
+  "last_success_at": "2026-12-17T02:31:03.907477+00:00",
+  "last_failure_at": null,
+  "last_error": null,
+  "check_url": null
+ },
+ {
+  "name": "The Verge",
+  "status": "changed",
+  "last_success_at": "2026-12-17T02:31:03.907477+00:00",
+  "last_failure_at": null,
+  "last_error": null,
+  "check_url": null
+ },
+ {
+  "name": "The Decoder",
+  "status": "changed",
+  "last_success_at": "2026-12-17T02:31:03.907477+00:00",
   "last_failure_at": null,
   "last_error": null,
   "check_url": null

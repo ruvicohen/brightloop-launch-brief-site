@@ -1,5 +1,141 @@
 [
  {
+  "id": "live-20261217T023039897183Z",
+  "trigger": "manual",
+  "mode": "live",
+  "decisions": "rules-only",
+  "started_at": "2026-12-17T02:30:39.897183+00:00",
+  "finished_at": "2026-12-17T02:31:03.907477+00:00",
+  "outcome": "ok",
+  "sources": {
+   "Claude Code": {
+    "status": "unchanged",
+    "signals": 12
+   },
+   "Codex": {
+    "status": "changed",
+    "signals": 14
+   },
+   "Lovable": {
+    "status": "unchanged",
+    "signals": 35
+   },
+   "Bolt": {
+    "status": "unchanged",
+    "signals": 6
+   },
+   "Replit": {
+    "status": "unchanged",
+    "signals": 8
+   },
+   "v0": {
+    "status": "changed",
+    "signals": 0
+   },
+   "Lovable blog": {
+    "status": "changed",
+    "signals": 5
+   },
+   "Replit blog": {
+    "status": "changed",
+    "signals": 2
+   },
+   "OpenAI news": {
+    "status": "changed",
+    "signals": 0
+   },
+   "Vercel blog": {
+    "status": "changed",
+    "signals": 0
+   },
+   "TestingCatalog": {
+    "status": "changed",
+    "signals": 5
+   },
+   "Hacker News": {
+    "status": "changed",
+    "signals": 5
+   },
+   "TechCrunch": {
+    "status": "changed",
+    "signals": 0
+   },
+   "TechCrunch by competitor": {
+    "status": "changed",
+    "signals": 1
+   },
+   "The Verge": {
+    "status": "changed",
+    "signals": 0
+   },
+   "The Decoder": {
+    "status": "changed",
+    "signals": 1
+   }
+  },
+  "counts": {
+   "signals": 84,
+   "items": 2,
+   "skipped": 82,
+   "events_by_status": {
+    "routine": 11,
+    "rumour": 4,
+    "unconfirmed": 2
+   }
+  },
+  "cost_usd": 0.0,
+  "errors": []
+ },
+ {
+  "id": "live-20261217T015438587012Z",
+  "trigger": "schedule",
+  "mode": "live",
+  "decisions": "rules-only",
+  "started_at": "2026-12-17T01:54:38.587012+00:00",
+  "finished_at": "2026-12-17T01:54:41.550089+00:00",
+  "outcome": "ok",
+  "sources": {
+   "Claude Code": {
+    "status": "changed",
+    "signals": 12
+   },
+   "Codex": {
+    "status": "changed",
+    "signals": 14
+   },
+   "Lovable": {
+    "status": "unchanged",
+    "signals": 35
+   },
+   "Bolt": {
+    "status": "unchanged",
+    "signals": 6
+   },
+   "Replit": {
+    "status": "unchanged",
+    "signals": 8
+   },
+   "v0": {
+    "status": "changed",
+    "signals": 0
+   },
+   "TechCrunch": {
+    "status": "changed",
+    "signals": 0
+   }
+  },
+  "counts": {
+   "signals": 75,
+   "items": 0,
+   "skipped": 75,
+   "events_by_status": {
+    "routine": 1
+   }
+  },
+  "cost_usd": 0.0,
+  "errors": []
+ },
+ {
   "id": "live-20261216T213750562753Z",
   "trigger": "manual",
   "mode": "live",

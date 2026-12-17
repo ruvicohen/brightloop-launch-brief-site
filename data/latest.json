@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-16T21:37:50.562524+00:00",
+ "generated_at": "2026-12-17T02:30:39.896726+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261216T213750562753Z",
+  "id": "live-20261217T023039897183Z",
   "trigger": "manual",
   "mode": "live",
   "decisions": "rules-only",
-  "started_at": "2026-12-16T21:37:50.562753+00:00",
-  "finished_at": "2026-12-16T21:37:52.761465+00:00",
+  "started_at": "2026-12-17T02:30:39.897183+00:00",
+  "finished_at": "2026-12-17T02:31:03.907477+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -16,12 +16,12 @@
     "signals": 12
    },
    "Codex": {
-    "status": "unchanged",
-    "signals": 15
+    "status": "changed",
+    "signals": 14
    },
    "Lovable": {
     "status": "unchanged",
-    "signals": 56
+    "signals": 35
    },
    "Bolt": {
     "status": "unchanged",
@@ -32,35 +32,83 @@
     "signals": 8
    },
    "v0": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0
+   },
+   "Lovable blog": {
+    "status": "changed",
+    "signals": 5
+   },
+   "Replit blog": {
+    "status": "changed",
+    "signals": 2
+   },
+   "OpenAI news": {
+    "status": "changed",
+    "signals": 0
+   },
+   "Vercel blog": {
+    "status": "changed",
+    "signals": 0
+   },
+   "TestingCatalog": {
+    "status": "changed",
+    "signals": 5
+   },
+   "Hacker News": {
+    "status": "changed",
+    "signals": 5
    },
    "TechCrunch": {
     "status": "changed",
     "signals": 0
+   },
+   "TechCrunch by competitor": {
+    "status": "changed",
+    "signals": 1
+   },
+   "The Verge": {
+    "status": "changed",
+    "signals": 0
+   },
+   "The Decoder": {
+    "status": "changed",
+    "signals": 1
    }
   },
   "counts": {
-   "signals": 97,
-   "items": 0,
-   "skipped": 97,
-   "events_by_status": {}
+   "signals": 84,
+   "items": 2,
+   "skipped": 82,
+   "events_by_status": {
+    "routine": 11,
+    "rumour": 4,
+    "unconfirmed": 2
+   }
   },
   "cost_usd": 0.0,
   "errors": []
  },
- "last_success_at": "2026-12-16T21:37:52.761465+00:00",
+ "last_success_at": "2026-12-17T02:31:03.907477+00:00",
  "inbox": [
+  "evt-claude-code-1a34b7bb",
+  "evt-codex-ccc05fdc",
   "evt-bolt-2bba801e",
   "evt-bolt-638d03eb",
   "evt-bolt-84c4cebf",
   "evt-lovable-0322e00b",
-  "evt-lovable-23cfb6c8",
-  "evt-lovable-b766e560",
-  "evt-lovable-c5b20159",
-  "evt-replit-cb2b4f0f"
+  "evt-lovable-89c363e3",
+  "evt-replit-09448cfa"
  ],
  "filtered": {
-  "routine": 89
+  "rumour": 4,
+  "routine": 95
+ },
+ "smaller_updates": {
+  "Lovable": 54,
+  "Codex": 14,
+  "Claude Code": 13,
+  "Replit": 7,
+  "Bolt": 3
  }
 }
