@@ -27,10 +27,10 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
-  "why": "One report: github.com/anthropics/claude-code/blob/main/CHANGELOG.md (official, Thu 17 Dec 17:32 IL). First collected 2026-12-17T19:22:21Z. Compared with the other reports in this input by text and time rules.",
+  "why": "One report: github.com/anthropics/claude-code/blob/main/CHANGELOG.md (official, Thu 17 Dec 17:32 IL). First collected 2026-12-17T19:22:21Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-17T15:32:57Z",
   "reported_local": "Thu 17 Dec 17:32 IL",
   "first_seen_at": "2026-12-17T19:22:21.273505+00:00",
@@ -41,8 +41,9 @@
    "integrations": "rule",
    "capabilities": "rule"
   },
-  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "small release: feature, low relevance",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "@anthropic-ai/claude-code@2.1.352",
@@ -70,10 +71,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "mcp"
-  ]
+  "related": []
  },
  {
   "id": "evt-lovable-c033edde",
@@ -88,21 +86,21 @@
   "integrations": [],
   "target_audience": null,
   "confidence": 0.7,
-  "impact": "high",
+  "impact": "low",
   "relevance": "medium",
-  "status": "act_now",
-  "action": "Read the source for \"Lovable now lets you vibe-code native iOS and Android apps\", then decide today whether Brightloop should respond.",
-  "why": "One report: techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/ (press, Thu 17 Dec 20:09 IL). No official source among them. First collected 2026-12-17T18:22:20Z. Compared with the other reports in this input by text and time rules.",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/ (press, Thu 17 Dec 20:09 IL). No official source among them. First collected 2026-12-17T18:22:20Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-17T18:09:35Z",
   "reported_local": "Thu 17 Dec 20:09 IL",
   "first_seen_at": "2026-12-17T18:22:20.594230+00:00",
   "last_updated_at": "2026-12-17T18:22:20.594230+00:00",
   "field_sources": {
-   "event_type": "rule",
-   "impact": "llm"
+   "event_type": "rule"
   },
-  "skip_reason": null,
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
+  "rules": "6f32f501ba70",
+  "topic": "app",
   "evidence": [
    {
     "id": "press:https://techcrunch.com/?p=3200528#lovable",
@@ -129,15 +127,8 @@
   },
   "release_stage": null,
   "date_note": null,
-  "interpretation": [
-   "impact"
-  ],
-  "related": [],
-  "touches": [
-   "mobile",
-   "ios",
-   "android"
-  ]
+  "interpretation": [],
+  "related": []
  },
  {
   "id": "evt-lovable-00198783",
@@ -156,16 +147,18 @@
   "relevance": "medium",
   "status": "routine",
   "action": "No action needed.",
-  "why": "One report: docs.lovable.dev/changelog (official, Thu 17 Dec 18:08 IL). First collected 2026-12-17T16:22:21Z. Compared with the other reports in this input by text and time rules.",
+  "why": "One report: docs.lovable.dev/changelog (official, Thu 17 Dec 18:08 IL). First collected 2026-12-17T16:22:21Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-17T16:08:27Z",
   "reported_local": "Thu 17 Dec 18:08 IL",
   "first_seen_at": "2026-12-17T16:22:21.748427+00:00",
   "last_updated_at": "2026-12-17T16:22:21.748427+00:00",
   "field_sources": {
-   "event_type": "rule"
+   "event_type": "rule",
+   "relevance": "llm"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": "agent",
   "evidence": [
    {
     "id": "lovable:3e92cb3c0668bb44#extended-retention-models-are-enabled-in-enterprise-workspaces",
@@ -192,12 +185,10 @@
   },
   "release_stage": null,
   "date_note": null,
-  "interpretation": [],
-  "related": [],
-  "touches": [
-   "models",
-   "enterprise"
-  ]
+  "interpretation": [
+   "relevance"
+  ],
+  "related": []
  },
  {
   "id": "evt-codex-d67437f0",
@@ -213,7 +204,7 @@
   "target_audience": null,
   "confidence": 0.15,
   "impact": "unverified",
-  "relevance": "low",
+  "relevance": "medium",
   "status": "rumour",
   "action": "Do not use \"Understanding ChatGPT and Codex shared usage limits\": nobody reliable has confirmed it.",
   "why": "One report: news.ycombinator.com/item?id=50930753 (anonymous, Thu 17 Dec 06:32 IL). No official source among them. First collected 2026-12-17T07:58:34Z. Compared with stored events and this run's reports by text and time rules.",
@@ -226,7 +217,8 @@
    "event_type": "rule"
   },
   "skip_reason": "unverified rumour from news.ycombinator.com/item?id=50930753; no official confirmation",
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": "pricing",
   "evidence": [
    {
     "id": "hn:50930753#codex",
@@ -254,8 +246,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": []
+  "related": []
  },
  {
   "id": "evt-replit-4f28fadd",
@@ -283,7 +274,8 @@
    "event_type": "rule"
   },
   "skip_reason": null,
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": "agent",
   "evidence": [
    {
     "id": "blog:openai-daybreak-early-access",
@@ -313,10 +305,7 @@
   "release_stage": null,
   "date_note": "One report gives a time later than the moment we read it, so its date may be wrong.",
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "agents"
-  ]
+  "related": []
  },
  {
   "id": "evt-claude-code-1a34b7bb",
@@ -332,7 +321,7 @@
   "target_audience": null,
   "confidence": 0.4,
   "impact": "unverified",
-  "relevance": "low",
+  "relevance": "medium",
   "status": "unconfirmed",
   "action": "Check the Claude Code changelog (https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md) for \"Claude Code: Testers say Anthropic is routing Fable 5.2 to Fable Next\" before using it. Do not post about it yet.",
   "why": "One report: www.testingcatalog.com/testers-say-anthropic-is-routing-fable-5-2-to-fable-next/ (third party, Wed 16 Dec 12:16 IL). No official source among them. First collected 2026-12-17T02:30:39Z. Compared with stored events and this run's reports by text and time rules.",
@@ -345,7 +334,8 @@
    "event_type": "rule"
   },
   "skip_reason": null,
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": "agent",
   "evidence": [
    {
     "id": "press:6b219c743cf959000164f841#claude-code",
@@ -373,8 +363,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": []
+  "related": []
  },
  {
   "id": "evt-claude-code-814400db",
@@ -390,7 +379,7 @@
   "target_audience": null,
   "confidence": 0.15,
   "impact": "unverified",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "rumour",
   "action": "Do not use \"Claude Code v2.1.347 adds /eval-builder and blocks destructive rm on home dirs\": nobody reliable has confirmed it.",
   "why": "One report: news.ycombinator.com/item?id=50900561 (anonymous, Tue 15 Dec 05:27 IL). No official source among them. First collected 2026-12-17T02:30:39Z. Compared with stored events and this run's reports by text and time rules.",
@@ -403,7 +392,8 @@
    "event_type": "rule"
   },
   "skip_reason": "unverified rumour from news.ycombinator.com/item?id=50900561; no official confirmation",
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "hn:50900561#claude-code",
@@ -431,10 +421,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "github"
-  ]
+  "related": []
  },
  {
   "id": "evt-claude-code-e9018669",
@@ -463,7 +450,8 @@
    "event_type": "rule"
   },
   "skip_reason": "unverified rumour from news.ycombinator.com/item?id=50917553; no official confirmation",
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": "pricing",
   "evidence": [
    {
     "id": "hn:50917553#claude-code",
@@ -491,10 +479,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "github"
-  ]
+  "related": []
  },
  {
   "id": "evt-codex-0e6012fd",
@@ -522,10 +507,10 @@
   ],
   "target_audience": null,
   "confidence": 0.9,
-  "impact": "low",
-  "relevance": "medium",
-  "status": "routine",
-  "action": "No action needed.",
+  "impact": "high",
+  "relevance": "high",
+  "status": "act_now",
+  "action": "Read the source for \"Codex CLI 0.178.0: New chats default to GPT-6.3 Astra for eligible consumer and business accounts with no model configured\", then decide today whether Brightloop should respond.",
   "why": "One report: learn.chatgpt.com/docs/changelog (official, Wed 16 Dec 00:19 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-15T22:19:09Z",
   "reported_local": "Wed 16 Dec 00:19 IL",
@@ -535,10 +520,13 @@
    "product": "rule",
    "event_type": "rule",
    "integrations": "rule",
-   "capabilities": "rule"
+   "capabilities": "rule",
+   "impact": "llm",
+   "relevance": "llm"
   },
-  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": null,
+  "rules": "6f32f501ba70",
+  "topic": "agent",
   "evidence": [
    {
     "id": "@openai/codex@0.178.0",
@@ -565,7 +553,10 @@
   },
   "release_stage": null,
   "date_note": null,
-  "interpretation": [],
+  "interpretation": [
+   "impact",
+   "relevance"
+  ],
   "related": [
    {
     "id": "evt-lovable-6c0217e9",
@@ -577,9 +568,6 @@
     "basis": "both mention gpt 6.3",
     "title": "Replit: Choose GPT-6.3 Astra in Max Mode"
    }
-  ],
-  "touches": [
-   "model"
   ]
  },
  {
@@ -624,7 +612,8 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "@openai/codex@0.174.0",
@@ -652,8 +641,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": []
+  "related": []
  },
  {
   "id": "evt-codex-2aea78b8",
@@ -669,7 +657,7 @@
   "target_audience": null,
   "confidence": 0.7,
   "impact": "medium",
-  "relevance": "high",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/ (press, Tue 15 Dec 21:27 IL). No official source among them. First collected 2026-12-17T02:30:39Z. Compared with stored events and this run's reports by text and time rules.",
@@ -681,8 +669,9 @@
    "product": "rule",
    "event_type": "rule"
   },
-  "skip_reason": "lower priority: high relevance, and this week's list has no room for it",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "an article in which the rules found no launch, price or availability change",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "press:https://the-decoder.com/?p=44232#codex",
@@ -710,10 +699,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "agents"
-  ]
+  "related": []
  },
  {
   "id": "evt-codex-3a1935a2",
@@ -729,7 +715,7 @@
   "target_audience": null,
   "confidence": 0.15,
   "impact": "unverified",
-  "relevance": "low",
+  "relevance": "medium",
   "status": "rumour",
   "action": "Do not use \"ChatGPT: Chat, Work and Codex now share usage limits\": nobody reliable has confirmed it.",
   "why": "One report: news.ycombinator.com/item?id=50906936 (anonymous, Tue 15 Dec 18:30 IL). No official source among them. First collected 2026-12-17T02:30:39Z. Compared with stored events and this run's reports by text and time rules.",
@@ -742,7 +728,8 @@
    "event_type": "rule"
   },
   "skip_reason": "unverified rumour from news.ycombinator.com/item?id=50906936; no official confirmation",
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": "pricing",
   "evidence": [
    {
     "id": "hn:50906936#codex",
@@ -770,8 +757,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": []
+  "related": []
  },
  {
   "id": "evt-codex-3d9db53e",
@@ -815,7 +801,8 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "@openai/codex@0.177.0",
@@ -843,8 +830,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": []
+  "related": []
  },
  {
   "id": "evt-codex-5b27c950",
@@ -888,7 +874,8 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "@openai/codex@0.175.0",
@@ -916,8 +903,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": []
+  "related": []
  },
  {
   "id": "evt-codex-60ba7866",
@@ -935,7 +921,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: learn.chatgpt.com/docs/changelog (official, Fri 11 Dec 07:58 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -948,8 +934,9 @@
    "event_type": "rule",
    "integrations": "rule"
   },
-  "skip_reason": "small release: bugfix_patch, medium relevance",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "small release: bugfix_patch, low relevance",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "@openai/codex@0.177.1",
@@ -977,10 +964,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "github"
-  ]
+  "related": []
  },
  {
   "id": "evt-codex-bebc5783",
@@ -998,7 +982,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: learn.chatgpt.com/docs/changelog (official, Fri 11 Dec 06:51 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -1011,8 +995,9 @@
    "event_type": "rule",
    "integrations": "rule"
   },
-  "skip_reason": "small release: bugfix_patch, medium relevance",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "small release: bugfix_patch, low relevance",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "@openai/codex@0.176.1",
@@ -1040,10 +1025,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "github"
-  ]
+  "related": []
  },
  {
   "id": "evt-codex-ccc05fdc",
@@ -1073,7 +1055,8 @@
    "availability": "rule"
   },
   "skip_reason": null,
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": "availability",
   "evidence": [
    {
     "id": "press:6b22e9fd2229e7000187121e#codex",
@@ -1101,10 +1084,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "model"
-  ]
+  "related": []
  },
  {
   "id": "evt-codex-d0709e96",
@@ -1124,10 +1104,10 @@
   ],
   "target_audience": null,
   "confidence": 0.9,
-  "impact": "low",
-  "relevance": "medium",
-  "status": "routine",
-  "action": "No action needed.",
+  "impact": "high",
+  "relevance": "high",
+  "status": "this_week",
+  "action": "Add \"Codex CLI 0.177.3: GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI\" to this week's competitor notes.",
   "why": "One report: learn.chatgpt.com/docs/changelog (official, Sat 12 Dec 01:31 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-11T23:31:13Z",
   "reported_local": "Sat 12 Dec 01:31 IL",
@@ -1139,8 +1119,9 @@
    "integrations": "rule",
    "capabilities": "rule"
   },
-  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": null,
+  "rules": "6f32f501ba70",
+  "topic": "availability",
   "evidence": [
    {
     "id": "@openai/codex@0.177.3",
@@ -1179,9 +1160,6 @@
     "basis": "both mention gpt 6.3",
     "title": "Replit: Choose GPT-6.3 Astra in Max Mode"
    }
-  ],
-  "touches": [
-   "model"
   ]
  },
  {
@@ -1200,7 +1178,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: learn.chatgpt.com/docs/changelog (official, Sun 13 Dec 00:05 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -1213,8 +1191,9 @@
    "event_type": "rule",
    "integrations": "rule"
   },
-  "skip_reason": "small release: bugfix_patch, medium relevance",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "small release: bugfix_patch, low relevance",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "@openai/codex@0.177.4",
@@ -1242,10 +1221,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "github"
-  ]
+  "related": []
  },
  {
   "id": "evt-lovable-2d165564",
@@ -1261,7 +1237,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "medium",
-  "relevance": "high",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: lovable.dev/blog/first-tender-offer (official, Wed 16 Dec 12:00 IL). First collected 2026-12-17T02:30:39Z. Compared with stored events and this run's reports by text and time rules.",
@@ -1272,8 +1248,9 @@
   "field_sources": {
    "event_type": "rule"
   },
-  "skip_reason": "lower priority: high relevance, and this week's list has no room for it",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "lower priority: low relevance, and this week's list has no room for it",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "blog:https://lovable.dev/blog/first-tender-offer",
@@ -1301,10 +1278,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "price"
-  ]
+  "related": []
  },
  {
   "id": "evt-replit-d450dbdf",
@@ -1320,7 +1294,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "medium",
-  "relevance": "high",
+  "relevance": "medium",
   "status": "this_week",
   "action": "Add \"Replit Cloud Agents can now review pull requests\" to this week's competitor notes.",
   "why": "One report: replit.com/blog/cloud-agents-code-review (official, Wed 16 Dec 19:00 IL). First collected 2026-12-17T02:30:39Z. Compared with stored events and this run's reports by text and time rules.",
@@ -1333,7 +1307,8 @@
    "event_type": "rule"
   },
   "skip_reason": null,
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": "agent",
   "evidence": [
    {
     "id": "blog:cloud-agents-code-review",
@@ -1361,11 +1336,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "agents",
-   "database"
-  ]
+  "related": []
  },
  {
   "id": "evt-replit-e0966d1b",
@@ -1381,7 +1352,7 @@
   "target_audience": null,
   "confidence": 0.15,
   "impact": "unverified",
-  "relevance": "high",
+  "relevance": "medium",
   "status": "rumour",
   "action": "Do not use \"Cline Is Joining Replit\": nobody reliable has confirmed it.",
   "why": "One report: news.ycombinator.com/item?id=50922907 (anonymous, Wed 16 Dec 19:38 IL). No official source among them. First collected 2026-12-17T02:30:39Z. Compared with stored events and this run's reports by text and time rules.",
@@ -1393,7 +1364,8 @@
    "event_type": "rule"
   },
   "skip_reason": "unverified rumour from news.ycombinator.com/item?id=50922907; no official confirmation",
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": "availability",
   "evidence": [
    {
     "id": "hn:50922907#replit",
@@ -1421,8 +1393,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": []
+  "related": []
  },
  {
   "id": "evt-claude-code-43701fb2",
@@ -1454,7 +1425,8 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: bugfix_patch, low relevance",
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "@anthropic-ai/claude-code@2.1.351",
@@ -1482,8 +1454,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": []
+  "related": []
  },
  {
   "id": "evt-claude-code-65213349",
@@ -1512,7 +1483,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "2 reports merged: github.com/anthropics/claude-code/blob/main/CHANGELOG.md (official, Wed 16 Dec 17:17 IL); news.ycombinator.com/item?id=50941680 (anonymous, Thu 17 Dec 22:01 IL). They come from 1 independent origin; copies add no weight. First collected 2026-12-16T21:08:58Z. Compared with stored events and this run's reports by text and time rules.",
@@ -1525,10 +1496,12 @@
    "event_type": "rule",
    "availability": "rule",
    "integrations": "rule",
-   "capabilities": "rule"
+   "capabilities": "rule",
+   "relevance": "llm"
   },
-  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "small release: feature, low relevance",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "@anthropic-ai/claude-code@2.1.349",
@@ -1570,13 +1543,10 @@
   },
   "release_stage": "gated_beta",
   "date_note": null,
-  "interpretation": [],
-  "related": [],
-  "touches": [
-   "mcp",
-   "github",
-   "api"
-  ]
+  "interpretation": [
+   "relevance"
+  ],
+  "related": []
  },
  {
   "id": "evt-claude-code-a5de697c",
@@ -1608,7 +1578,8 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: bugfix_patch, low relevance",
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "@anthropic-ai/claude-code@2.1.350",
@@ -1636,8 +1607,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": []
+  "related": []
  },
  {
   "id": "evt-bolt-2bba801e",
@@ -1653,7 +1623,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "medium",
-  "relevance": "high",
+  "relevance": "medium",
   "status": "this_week",
   "action": "Add \"Bolt database tables are now private by default\" to this week's competitor notes.",
   "why": "One report: support.bolt.new/release-notes (official, Mon 14 Dec to Sun 20 Dec (week only)). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -1666,7 +1636,8 @@
    "event_type": "rule"
   },
   "skip_reason": null,
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": "backend",
   "evidence": [
    {
     "id": "bolt:a77a2f2cdbe4829a#bolt-database-tables-are-now-private-by-default",
@@ -1694,10 +1665,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "database"
-  ]
+  "related": []
  },
  {
   "id": "evt-bolt-638d03eb",
@@ -1715,7 +1683,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "medium",
-  "relevance": "high",
+  "relevance": "medium",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: support.bolt.new/release-notes (official, Mon 30 Nov to Sun 6 Dec (week only)). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -1729,7 +1697,8 @@
    "capabilities": "rule"
   },
   "skip_reason": "older than 7 days",
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": "availability",
   "evidence": [
    {
     "id": "bolt:92668c7650dbb224#bolt-forge-research-preview-has-ended",
@@ -1757,10 +1726,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "agent"
-  ]
+  "related": []
  },
  {
   "id": "evt-bolt-6d671380",
@@ -1776,7 +1742,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "low",
+  "relevance": "medium",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: support.bolt.new/release-notes (official, Mon 30 Nov to Sun 6 Dec (week only)). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -1787,8 +1753,9 @@
   "field_sources": {
    "event_type": "rule"
   },
-  "skip_reason": "small release: feature, low relevance",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "older than 7 days",
+  "rules": "6f32f501ba70",
+  "topic": "app",
   "evidence": [
    {
     "id": "bolt:92668c7650dbb224#follow-up-prompts",
@@ -1816,8 +1783,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": []
+  "related": []
  },
  {
   "id": "evt-bolt-7f75e44d",
@@ -1852,7 +1818,8 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "bolt:a77a2f2cdbe4829a#see-notifications-from-all-your-workspaces-in-one-place",
@@ -1880,8 +1847,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": []
+  "related": []
  },
  {
   "id": "evt-bolt-84c4cebf",
@@ -1901,7 +1867,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "high",
+  "relevance": "medium",
   "status": "this_week",
   "action": "Add \"New homepage sidebar and templates in Bolt\" to this week's competitor notes.",
   "why": "One report: support.bolt.new/release-notes (official, Mon 7 Dec to Sun 13 Dec (week only)). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -1914,7 +1880,8 @@
    "capabilities": "rule"
   },
   "skip_reason": null,
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": "app",
   "evidence": [
    {
     "id": "bolt:e97871e94c46d2b1#new-homepage-sidebar-and-templates-in-bolt",
@@ -1942,10 +1909,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "templates"
-  ]
+  "related": []
  },
  {
   "id": "evt-bolt-f3bfc7c5",
@@ -1973,7 +1937,8 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "bolt:92668c7650dbb224#delete-your-account-in-your-bolt-account-settings",
@@ -2001,8 +1966,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": []
+  "related": []
  },
  {
   "id": "evt-claude-code-39bc3233",
@@ -2051,7 +2015,8 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "@anthropic-ai/claude-code@2.1.347",
@@ -2079,8 +2044,7 @@
   "release_stage": "gated_beta",
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": []
+  "related": []
  },
  {
   "id": "evt-claude-code-69d612d4",
@@ -2112,7 +2076,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: github.com/anthropics/claude-code/blob/main/CHANGELOG.md (official, Tue 8 Dec 22:08 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -2127,8 +2091,9 @@
    "integrations": "rule",
    "capabilities": "rule"
   },
-  "skip_reason": "older than 7 days",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "small release: feature, low relevance",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "@anthropic-ai/claude-code@2.1.340",
@@ -2156,10 +2121,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "enterprise"
-  ]
+  "related": []
  },
  {
   "id": "evt-claude-code-6cb5a3d4",
@@ -2189,7 +2151,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: github.com/anthropics/claude-code/blob/main/CHANGELOG.md (official, Wed 9 Dec 20:20 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -2203,8 +2165,9 @@
    "integrations": "rule",
    "capabilities": "rule"
   },
-  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "small release: feature, low relevance",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "@anthropic-ai/claude-code@2.1.341",
@@ -2232,10 +2195,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "model"
-  ]
+  "related": []
  },
  {
   "id": "evt-claude-code-96f94d57",
@@ -2276,7 +2236,8 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "@anthropic-ai/claude-code@2.1.337",
@@ -2304,8 +2265,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": []
+  "related": []
  },
  {
   "id": "evt-claude-code-a6c1b070",
@@ -2334,7 +2294,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "high",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: github.com/anthropics/claude-code/blob/main/CHANGELOG.md (official, Thu 3 Dec 20:09 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -2348,8 +2308,9 @@
    "integrations": "rule",
    "capabilities": "rule"
   },
-  "skip_reason": "older than 7 days",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "small release: feature, low relevance",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "@anthropic-ai/claude-code@2.1.336",
@@ -2377,10 +2338,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "agent"
-  ]
+  "related": []
  },
  {
   "id": "evt-claude-code-cdf36455",
@@ -2409,7 +2367,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: github.com/anthropics/claude-code/blob/main/CHANGELOG.md (official, Mon 7 Dec 21:41 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -2423,8 +2381,9 @@
    "integrations": "rule",
    "capabilities": "rule"
   },
-  "skip_reason": "older than 7 days",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "small release: model_support, low relevance",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "@anthropic-ai/claude-code@2.1.339",
@@ -2452,10 +2411,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "model"
-  ]
+  "related": []
  },
  {
   "id": "evt-claude-code-da3abafc",
@@ -2496,7 +2452,8 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "@anthropic-ai/claude-code@2.1.346",
@@ -2524,8 +2481,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": []
+  "related": []
  },
  {
   "id": "evt-claude-code-df548847",
@@ -2555,7 +2511,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: github.com/anthropics/claude-code/blob/main/CHANGELOG.md (official, Wed 2 Dec 23:54 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -2569,8 +2525,9 @@
    "affected_plans": "rule",
    "capabilities": "rule"
   },
-  "skip_reason": "older than 7 days",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "small release: feature, low relevance",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "@anthropic-ai/claude-code@2.1.335",
@@ -2598,12 +2555,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "connector",
-   "mcp",
-   "model"
-  ]
+  "related": []
  },
  {
   "id": "evt-claude-code-ea8c780f",
@@ -2636,7 +2588,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "high",
+  "relevance": "medium",
   "status": "this_week",
   "action": "Add \"Claude Code 2.1.345: Added a way to resume workflows that failed or that you stopped: press `p` in `/workflows`\" to this week's competitor notes.",
   "why": "One report: github.com/anthropics/claude-code/blob/main/CHANGELOG.md (official, Thu 10 Dec 21:01 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -2652,7 +2604,8 @@
    "capabilities": "rule"
   },
   "skip_reason": null,
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": "agent",
   "evidence": [
    {
     "id": "@anthropic-ai/claude-code@2.1.345",
@@ -2680,10 +2633,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "agents"
-  ]
+  "related": []
  },
  {
   "id": "evt-claude-code-fe253722",
@@ -2728,7 +2678,8 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "@anthropic-ai/claude-code@2.1.348",
@@ -2756,8 +2707,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": []
+  "related": []
  },
  {
   "id": "evt-codex-52875e8f",
@@ -2777,7 +2727,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: learn.chatgpt.com/docs/changelog (official, Mon 14 Dec (day only)). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -2791,8 +2741,9 @@
    "availability": "rule",
    "affected_plans": "rule"
   },
-  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "small release: feature, low relevance",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "codex:codex-2026-12-14-chat-and-work",
@@ -2820,10 +2771,7 @@
   "release_stage": "shipped",
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "model"
-  ]
+  "related": []
  },
  {
   "id": "evt-codex-55916000",
@@ -2851,7 +2799,8 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "codex:codex-2026-12-14-skydive",
@@ -2879,8 +2828,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": []
+  "related": []
  },
  {
   "id": "evt-codex-7dd69d88",
@@ -2905,7 +2853,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: learn.chatgpt.com/docs/changelog (official, Thu 10 Dec (day only)). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -2917,8 +2865,9 @@
    "event_type": "rule",
    "capabilities": "rule"
   },
-  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "small release: feature, low relevance",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "codex:codex-2026-12-10-mobile",
@@ -2946,10 +2895,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "ios"
-  ]
+  "related": []
  },
  {
   "id": "evt-codex-86d8df8c",
@@ -2989,7 +2935,8 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: bugfix_patch, low relevance",
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "codex:codex-2026-12-08-app",
@@ -3017,8 +2964,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": []
+  "related": []
  },
  {
   "id": "evt-codex-bacda61c",
@@ -3057,7 +3003,8 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "codex:codex-2026-12-04-app",
@@ -3085,8 +3032,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": []
+  "related": []
  },
  {
   "id": "evt-codex-d5eeff61",
@@ -3127,7 +3073,8 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "codex:codex-2026-12-10-app",
@@ -3155,8 +3102,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": []
+  "related": []
  },
  {
   "id": "evt-codex-dfbf3c7c",
@@ -3189,7 +3135,8 @@
    "capabilities": "rule"
   },
   "skip_reason": "older than 7 days",
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": "availability",
   "evidence": [
    {
     "id": "codex:codex-2026-12-02-gpt-56-retirement",
@@ -3223,9 +3170,6 @@
     "basis": "both mention gpt 6.2",
     "title": "Lovable: GPT-6.3 Astra for your app's AI features"
    }
-  ],
-  "touches": [
-   "models"
   ]
  },
  {
@@ -3242,7 +3186,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "high",
+  "relevance": "medium",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Fri 4 Dec 23:26 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -3254,7 +3198,8 @@
    "event_type": "rule"
   },
   "skip_reason": "older than 7 days",
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": "backend",
   "evidence": [
    {
     "id": "lovable:3b86fac01776a983#keep-snowflake-connected-with-key-pair-authentication",
@@ -3282,10 +3227,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "authentication"
-  ]
+  "related": []
  },
  {
   "id": "evt-lovable-04ce7a9a",
@@ -3301,7 +3243,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Fri 4 Dec 18:17 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -3312,8 +3254,9 @@
   "field_sources": {
    "event_type": "rule"
   },
-  "skip_reason": "older than 7 days",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "small release: feature, low relevance",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "lovable:c86f1972222b8bbd#workspace-admins-and-owners-get-notifications-when-a-project-owner-leaves",
@@ -3341,10 +3284,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "security"
-  ]
+  "related": []
  },
  {
   "id": "evt-lovable-0c44faab",
@@ -3360,7 +3300,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Tue 15 Dec 12:15 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -3371,8 +3311,9 @@
   "field_sources": {
    "event_type": "rule"
   },
-  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "small release: feature, low relevance",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "lovable:9fb6afc1434ca481#fewer-duplicate-notifications-across-the-desktop-and-mobile-apps",
@@ -3400,10 +3341,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "mobile"
-  ]
+  "related": []
  },
  {
   "id": "evt-lovable-107cb993",
@@ -3419,9 +3357,9 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "high",
-  "status": "this_week",
-  "action": "Add \"Redesigned, faster Lovable mobile app on iOS\" to this week's competitor notes.",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Tue 15 Dec 12:15 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-15T10:15:44Z",
   "reported_local": "Tue 15 Dec 12:15 IL",
@@ -3430,8 +3368,9 @@
   "field_sources": {
    "event_type": "rule"
   },
-  "skip_reason": null,
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
+  "rules": "6f32f501ba70",
+  "topic": "app",
   "evidence": [
    {
     "id": "lovable:9fb6afc1434ca481#redesigned-faster-lovable-mobile-app-on-ios",
@@ -3459,10 +3398,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "app store"
-  ]
+  "related": []
  },
  {
   "id": "evt-lovable-10afe665",
@@ -3490,7 +3426,8 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "lovable:9ab690e3f450e5d9#share-a-remix-link-for-your-project",
@@ -3518,8 +3455,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": []
+  "related": []
  },
  {
   "id": "evt-lovable-1197e4ce",
@@ -3537,7 +3473,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Wed 2 Dec 12:28 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -3549,8 +3485,9 @@
    "event_type": "rule",
    "affected_plans": "rule"
   },
-  "skip_reason": "older than 7 days",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "small release: feature, low relevance",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "lovable:9ab690e3f450e5d9#add-members-from-the-organization-s-workspaces-page",
@@ -3578,10 +3515,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "enterprise"
-  ]
+  "related": []
  },
  {
   "id": "evt-lovable-14c6469a",
@@ -3609,7 +3543,8 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": "backend",
   "evidence": [
    {
     "id": "lovable:50aee32fb1dd2062#connect-your-app-to-confidence-api",
@@ -3637,10 +3572,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "api"
-  ]
+  "related": []
  },
  {
   "id": "evt-lovable-150364d1",
@@ -3668,7 +3600,8 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "lovable:8ada3becebe2e5d2#approve-the-cost-before-lovable-creates-images-video-or-audio",
@@ -3696,8 +3629,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": []
+  "related": []
  },
  {
   "id": "evt-lovable-23cfb6c8",
@@ -3718,7 +3650,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "high",
+  "relevance": "medium",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Wed 2 Dec 12:28 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -3732,7 +3664,8 @@
    "capabilities": "rule"
   },
   "skip_reason": "older than 7 days",
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": "backend",
   "evidence": [
    {
     "id": "lovable:9ab690e3f450e5d9#gemini-4-neon-carbon-and-hydrogen-for-your-app-s-ai-features",
@@ -3760,10 +3693,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "price"
-  ]
+  "related": []
  },
  {
   "id": "evt-lovable-2548583d",
@@ -3779,7 +3709,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "low",
+  "relevance": "medium",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Wed 2 Dec 12:28 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -3790,8 +3720,9 @@
   "field_sources": {
    "event_type": "rule"
   },
-  "skip_reason": "small release: integration, low relevance",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "older than 7 days",
+  "rules": "6f32f501ba70",
+  "topic": "backend",
   "evidence": [
    {
     "id": "lovable:70f3b27635e28a10#connect-your-app-to-kustom",
@@ -3819,8 +3750,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": []
+  "related": []
  },
  {
   "id": "evt-lovable-25eae2d0",
@@ -3838,7 +3768,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Wed 2 Dec 12:28 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -3850,8 +3780,9 @@
    "event_type": "rule",
    "affected_plans": "rule"
   },
-  "skip_reason": "older than 7 days",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "small release: feature, low relevance",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "lovable:238ac205a8c62111#add-existing-lovable-users-to-organization-workspaces",
@@ -3879,10 +3810,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "enterprise"
-  ]
+  "related": []
  },
  {
   "id": "evt-lovable-3489304d",
@@ -3898,7 +3826,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "low",
+  "relevance": "medium",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Fri 11 Dec 14:13 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -3909,8 +3837,9 @@
   "field_sources": {
    "event_type": "rule"
   },
-  "skip_reason": "small release: feature, low relevance",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
+  "rules": "6f32f501ba70",
+  "topic": "backend",
   "evidence": [
    {
     "id": "lovable:ae0ce145bdaa4dea#schedule-app-emails",
@@ -3938,8 +3867,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": []
+  "related": []
  },
  {
   "id": "evt-lovable-35cbec9b",
@@ -3955,7 +3883,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "low",
+  "relevance": "medium",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Mon 7 Dec 22:24 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -3966,8 +3894,9 @@
   "field_sources": {
    "event_type": "rule"
   },
-  "skip_reason": "small release: feature, low relevance",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "older than 7 days",
+  "rules": "6f32f501ba70",
+  "topic": "backend",
   "evidence": [
    {
     "id": "lovable:6553542453150094#sign-in-with-apple-uses-your-own-apple-credentials",
@@ -3995,8 +3924,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": []
+  "related": []
  },
  {
   "id": "evt-lovable-36461f81",
@@ -4028,7 +3956,8 @@
    "capabilities": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": "backend",
   "evidence": [
    {
     "id": "lovable:eda366738805a671#gemini-3-8-flash-tts-and-flash-lite-tts-for-text-to-speech-in-your-app",
@@ -4056,10 +3985,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "models"
-  ]
+  "related": []
  },
  {
   "id": "evt-lovable-3f1c5a60",
@@ -4077,7 +4003,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Fri 11 Dec 14:13 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -4089,8 +4015,9 @@
    "event_type": "rule",
    "affected_plans": "rule"
   },
-  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "small release: feature, low relevance",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "lovable:50aee32fb1dd2062#notify-project-owners-from-the-action-center",
@@ -4118,10 +4045,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "enterprise"
-  ]
+  "related": []
  },
  {
   "id": "evt-lovable-447c077d",
@@ -4149,7 +4073,8 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": "backend",
   "evidence": [
    {
     "id": "lovable:9fb6afc1434ca481#gemini-omni-1-2-flash-for-video-in-your-app",
@@ -4177,10 +4102,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "model"
-  ]
+  "related": []
  },
  {
   "id": "evt-lovable-49d208be",
@@ -4196,7 +4118,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "low",
+  "relevance": "medium",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Wed 2 Dec 19:31 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -4207,8 +4129,9 @@
   "field_sources": {
    "event_type": "rule"
   },
-  "skip_reason": "small release: feature, low relevance",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "older than 7 days",
+  "rules": "6f32f501ba70",
+  "topic": "pricing",
   "evidence": [
    {
     "id": "lovable:7dbbf448fd4826c6#set-a-monthly-credit-limit-on-an-automation",
@@ -4236,8 +4159,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": []
+  "related": []
  },
  {
   "id": "evt-lovable-4e4d20ea",
@@ -4253,7 +4175,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Wed 2 Dec 19:31 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -4264,8 +4186,9 @@
   "field_sources": {
    "event_type": "rule"
   },
-  "skip_reason": "older than 7 days",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "small release: feature, low relevance",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "lovable:7dbbf448fd4826c6#see-which-vulnerable-packages-affect-your-app",
@@ -4293,10 +4216,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "security"
-  ]
+  "related": []
  },
  {
   "id": "evt-lovable-576303c5",
@@ -4314,7 +4234,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "low",
+  "relevance": "medium",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Fri 4 Dec 18:17 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -4326,8 +4246,9 @@
    "event_type": "rule",
    "integrations": "rule"
   },
-  "skip_reason": "small release: integration, low relevance",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "older than 7 days",
+  "rules": "6f32f501ba70",
+  "topic": "app",
   "evidence": [
    {
     "id": "lovable:c86f1972222b8bbd#build-an-app-from-google-sheets-docs-or-slides",
@@ -4355,8 +4276,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": []
+  "related": []
  },
  {
   "id": "evt-lovable-591741f9",
@@ -4384,7 +4304,8 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": "backend",
   "evidence": [
    {
     "id": "lovable:50aee32fb1dd2062#nano-banana-3-for-your-app-s-ai-features",
@@ -4412,10 +4333,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "model"
-  ]
+  "related": []
  },
  {
   "id": "evt-lovable-593131b5",
@@ -4431,7 +4349,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "high",
+  "relevance": "medium",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Fri 11 Dec 14:13 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -4442,8 +4360,9 @@
   "field_sources": {
    "event_type": "rule"
   },
-  "skip_reason": "lower priority: high relevance, and this week's list has no room for it",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
+  "rules": "6f32f501ba70",
+  "topic": "app",
   "evidence": [
    {
     "id": "lovable:50aee32fb1dd2062#redesigned-faster-lovable-mobile-app-on-android",
@@ -4471,10 +4390,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "google play"
-  ]
+  "related": []
  },
  {
   "id": "evt-lovable-6c0217e9",
@@ -4502,7 +4418,8 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": "backend",
   "evidence": [
    {
     "id": "lovable:e34786f4b0c2b11d#gpt-6-3-astra-for-your-app-s-ai-features",
@@ -4551,9 +4468,6 @@
     "basis": "both mention gpt 6.2",
     "title": "Retiring GPT-5.6 Sol and Terra in Codex"
    }
-  ],
-  "touches": [
-   "model"
   ]
  },
  {
@@ -4570,7 +4484,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Wed 2 Dec 12:28 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -4581,8 +4495,9 @@
   "field_sources": {
    "event_type": "rule"
   },
-  "skip_reason": "older than 7 days",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "small release: integration, low relevance",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "lovable:238ac205a8c62111#link-connectors-from-a-project-s-connectors-view",
@@ -4610,10 +4525,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "connectors"
-  ]
+  "related": []
  },
  {
   "id": "evt-lovable-78394ea0",
@@ -4629,7 +4541,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "low",
+  "relevance": "medium",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Wed 2 Dec 12:28 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -4640,8 +4552,9 @@
   "field_sources": {
    "event_type": "rule"
   },
-  "skip_reason": "small release: feature, low relevance",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "older than 7 days",
+  "rules": "6f32f501ba70",
+  "topic": "agent",
   "evidence": [
    {
     "id": "lovable:238ac205a8c62111#lovable-runs-long-commands-in-the-background",
@@ -4669,8 +4582,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": []
+  "related": []
  },
  {
   "id": "evt-lovable-7ae82993",
@@ -4686,7 +4598,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "low",
+  "relevance": "medium",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Fri 11 Dec 16:44 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -4697,8 +4609,9 @@
   "field_sources": {
    "event_type": "rule"
   },
-  "skip_reason": "small release: feature, low relevance",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
+  "rules": "6f32f501ba70",
+  "topic": "app",
   "evidence": [
    {
     "id": "lovable:e34786f4b0c2b11d#let-lovable-browse-websites-for-you",
@@ -4726,8 +4639,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": []
+  "related": []
  },
  {
   "id": "evt-lovable-7f6a40e4",
@@ -4743,7 +4655,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "low",
+  "relevance": "medium",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Fri 11 Dec 14:13 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -4754,8 +4666,9 @@
   "field_sources": {
    "event_type": "rule"
   },
-  "skip_reason": "small release: feature, low relevance",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
+  "rules": "6f32f501ba70",
+  "topic": "backend",
   "evidence": [
    {
     "id": "lovable:50aee32fb1dd2062#attach-files-to-app-emails",
@@ -4783,8 +4696,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": []
+  "related": []
  },
  {
   "id": "evt-lovable-8713c674",
@@ -4803,7 +4715,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Wed 2 Dec 19:31 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -4815,8 +4727,9 @@
    "event_type": "rule",
    "integrations": "rule"
   },
-  "skip_reason": "older than 7 days",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "small release: feature, low relevance",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "lovable:7dbbf448fd4826c6#preview-files-from-more-tools-in-chats",
@@ -4844,10 +4757,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "figma"
-  ]
+  "related": []
  },
  {
   "id": "evt-lovable-89c363e3",
@@ -4881,7 +4791,8 @@
    "capabilities": "rule"
   },
   "skip_reason": null,
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": "new_area",
   "evidence": [
    {
     "id": "lovable:eda366738805a671#do-marketing-work-from-your-ai-client",
@@ -4909,10 +4820,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "marketing work"
-  ]
+  "related": []
  },
  {
   "id": "evt-lovable-8a4e0861",
@@ -4940,7 +4848,8 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "lovable:238ac205a8c62111#nested-chats-in-the-chats-sidebar",
@@ -4968,8 +4877,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": []
+  "related": []
  },
  {
   "id": "evt-lovable-9823ee9b",
@@ -4997,7 +4905,8 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "lovable:238ac205a8c62111#ask-lovable-to-archive-the-chat-you-re-in",
@@ -5025,8 +4934,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": []
+  "related": []
  },
  {
   "id": "evt-lovable-9c1d884f",
@@ -5044,7 +4952,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Tue 15 Dec 16:27 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -5057,8 +4965,9 @@
    "availability": "rule",
    "affected_plans": "rule"
   },
-  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "small release: feature, low relevance",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "lovable:8ada3becebe2e5d2#use-app-levels-to-group-apps-by-the-protection-they-need",
@@ -5086,10 +4995,7 @@
   "release_stage": "gated_beta",
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "enterprise"
-  ]
+  "related": []
  },
  {
   "id": "evt-lovable-9c53108a",
@@ -5105,7 +5011,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Wed 2 Dec 12:28 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -5116,8 +5022,9 @@
   "field_sources": {
    "event_type": "rule"
   },
-  "skip_reason": "older than 7 days",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "small release: integration, low relevance",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "lovable:238ac205a8c62111#set-approvals-for-chat-connector-tools-by-group",
@@ -5145,10 +5052,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "connectors"
-  ]
+  "related": []
  },
  {
   "id": "evt-lovable-9fccb444",
@@ -5164,7 +5068,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "low",
+  "relevance": "medium",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Fri 4 Dec 23:26 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -5175,8 +5079,9 @@
   "field_sources": {
    "event_type": "rule"
   },
-  "skip_reason": "small release: integration, low relevance",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "older than 7 days",
+  "rules": "6f32f501ba70",
+  "topic": "backend",
   "evidence": [
    {
     "id": "lovable:3b86fac01776a983#connect-your-app-to-microsoft-dataverse",
@@ -5204,8 +5109,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": []
+  "related": []
  },
  {
   "id": "evt-lovable-a076d817",
@@ -5221,7 +5125,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Tue 15 Dec 08:45 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -5232,8 +5136,9 @@
   "field_sources": {
    "event_type": "rule"
   },
-  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "small release: integration, low relevance",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "lovable:eda366738805a671#lovable-mcp-now-works-with-perplexity",
@@ -5261,10 +5166,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "mcp"
-  ]
+  "related": []
  },
  {
   "id": "evt-lovable-a10a9b11",
@@ -5292,7 +5194,8 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "lovable:c86f1972222b8bbd#redesigned-more-menu",
@@ -5320,8 +5223,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": []
+  "related": []
  },
  {
   "id": "evt-lovable-a40acf53",
@@ -5349,7 +5251,8 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "lovable:9ab690e3f450e5d9#lovable-replies-in-your-language-more-reliably",
@@ -5377,8 +5280,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": []
+  "related": []
  },
  {
   "id": "evt-lovable-aad37ebb",
@@ -5394,7 +5296,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Tue 15 Dec 12:15 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -5405,8 +5307,9 @@
   "field_sources": {
    "event_type": "rule"
   },
-  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "small release: integration, low relevance",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "lovable:9fb6afc1434ca481#connector-suggestion-cards-in-the-project-chat",
@@ -5434,10 +5337,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "connectors"
-  ]
+  "related": []
  },
  {
   "id": "evt-lovable-b44310c2",
@@ -5455,7 +5355,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Wed 2 Dec 12:28 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -5467,8 +5367,9 @@
    "event_type": "rule",
    "affected_plans": "rule"
   },
-  "skip_reason": "older than 7 days",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "small release: feature, low relevance",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "lovable:238ac205a8c62111#choose-organization-as-the-default-audience-for-new-apps",
@@ -5496,10 +5397,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "enterprise"
-  ]
+  "related": []
  },
  {
   "id": "evt-lovable-b551a43f",
@@ -5518,7 +5416,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Tue 15 Dec 08:45 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -5530,8 +5428,9 @@
    "event_type": "rule",
    "capabilities": "rule"
   },
-  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "small release: feature, low relevance",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "lovable:eda366738805a671#redesigned-workspace-settings",
@@ -5559,10 +5458,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "security"
-  ]
+  "related": []
  },
  {
   "id": "evt-lovable-b766e560",
@@ -5578,7 +5474,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "high",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Mon 7 Dec 22:24 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -5589,8 +5485,9 @@
   "field_sources": {
    "event_type": "rule"
   },
-  "skip_reason": "older than 7 days",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "small release: integration, low relevance",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "lovable:6553542453150094#share-a-custom-mcp-server-with-your-workspace",
@@ -5618,10 +5515,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "authentication"
-  ]
+  "related": []
  },
  {
   "id": "evt-lovable-b8cd077f",
@@ -5649,7 +5543,8 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "lovable:6553542453150094#block-bot-sign-ups-and-sign-ins-with-captcha",
@@ -5677,8 +5572,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": []
+  "related": []
  },
  {
   "id": "evt-lovable-ba6a695a",
@@ -5706,7 +5600,8 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "lovable:7dbbf448fd4826c6#remove-large-and-deleted-files-from-git-history",
@@ -5734,8 +5629,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": []
+  "related": []
  },
  {
   "id": "evt-lovable-bee8ad27",
@@ -5751,7 +5645,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Wed 2 Dec 12:28 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -5762,8 +5656,9 @@
   "field_sources": {
    "event_type": "rule"
   },
-  "skip_reason": "older than 7 days",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "small release: feature, low relevance",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "lovable:70f3b27635e28a10#let-your-app-s-users-connect-their-own-cal-com-account",
@@ -5791,10 +5686,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "connector"
-  ]
+  "related": []
  },
  {
   "id": "evt-lovable-c1c6b29c",
@@ -5810,7 +5702,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "low",
+  "relevance": "medium",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Fri 11 Dec 11:29 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -5821,8 +5713,9 @@
   "field_sources": {
    "event_type": "rule"
   },
-  "skip_reason": "small release: feature, low relevance",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
+  "rules": "6f32f501ba70",
+  "topic": "hosting",
   "evidence": [
    {
     "id": "lovable:c7ff944710bcf81c#published-app-link-for-projects-you-can-t-open",
@@ -5850,8 +5743,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": []
+  "related": []
  },
  {
   "id": "evt-lovable-c4bbfc33",
@@ -5871,7 +5763,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Tue 15 Dec 12:15 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -5883,8 +5775,9 @@
    "event_type": "rule",
    "capabilities": "rule"
   },
-  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "small release: feature, low relevance",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "lovable:9fb6afc1434ca481#start-a-chat-from-your-iphone-s-lock-screen",
@@ -5912,11 +5805,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "mobile",
-   "ios"
-  ]
+  "related": []
  },
  {
   "id": "evt-lovable-c5b20159",
@@ -5932,7 +5821,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "high",
+  "relevance": "medium",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Fri 4 Dec 23:26 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -5944,7 +5833,8 @@
    "event_type": "rule"
   },
   "skip_reason": "older than 7 days",
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": "backend",
   "evidence": [
    {
     "id": "lovable:3b86fac01776a983#choose-2x-large-and-4x-large-database-sizes",
@@ -5972,10 +5862,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "database"
-  ]
+  "related": []
  },
  {
   "id": "evt-lovable-c85899b4",
@@ -5991,7 +5878,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "low",
+  "relevance": "medium",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Wed 2 Dec 12:28 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -6002,8 +5889,9 @@
   "field_sources": {
    "event_type": "rule"
   },
-  "skip_reason": "small release: feature, low relevance",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "older than 7 days",
+  "rules": "6f32f501ba70",
+  "topic": "agent",
   "evidence": [
    {
     "id": "lovable:238ac205a8c62111#stopping-lovable-also-stops-background-commands-and-subagents",
@@ -6031,8 +5919,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": []
+  "related": []
  },
  {
   "id": "evt-lovable-ca31b044",
@@ -6060,7 +5947,8 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "lovable:9fb6afc1434ca481#share-error-details-with-support",
@@ -6088,8 +5976,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": []
+  "related": []
  },
  {
   "id": "evt-lovable-d3329f77",
@@ -6108,7 +5995,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "low",
+  "relevance": "medium",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Wed 2 Dec 19:31 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -6120,8 +6007,9 @@
    "event_type": "rule",
    "affected_plans": "rule"
   },
-  "skip_reason": "small release: feature, low relevance",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "older than 7 days",
+  "rules": "6f32f501ba70",
+  "topic": "pricing",
   "evidence": [
    {
     "id": "lovable:7dbbf448fd4826c6#lovable-checks-in-before-your-credits-run-out",
@@ -6149,8 +6037,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": []
+  "related": []
  },
  {
   "id": "evt-lovable-dad4ed49",
@@ -6178,7 +6065,8 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "lovable:50aee32fb1dd2062#see-how-your-app-performs-for-visitors",
@@ -6206,8 +6094,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": []
+  "related": []
  },
  {
   "id": "evt-lovable-e11d8586",
@@ -6235,7 +6122,8 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": "backend",
   "evidence": [
    {
     "id": "lovable:e34786f4b0c2b11d#seedream-5-5-image-model-for-your-app-s-ai-features",
@@ -6263,10 +6151,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "model"
-  ]
+  "related": []
  },
  {
   "id": "evt-lovable-eb59bdcd",
@@ -6284,7 +6169,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Wed 2 Dec 12:28 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -6296,8 +6181,9 @@
    "event_type": "rule",
    "integrations": "rule"
   },
-  "skip_reason": "older than 7 days",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "small release: feature, low relevance",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "lovable:9ab690e3f450e5d9#reconnect-a-project-to-its-original-github-repository",
@@ -6325,10 +6211,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "github"
-  ]
+  "related": []
  },
  {
   "id": "evt-lovable-f51c1f85",
@@ -6348,7 +6231,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Fri 4 Dec 18:17 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -6360,8 +6243,9 @@
    "event_type": "rule",
    "affected_plans": "rule"
   },
-  "skip_reason": "older than 7 days",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "small release: feature, low relevance",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "lovable:c86f1972222b8bbd#ask-lovable-to-add-change-or-delete-dns-records",
@@ -6389,10 +6273,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "enterprise"
-  ]
+  "related": []
  },
  {
   "id": "evt-lovable-facf76f5",
@@ -6408,7 +6289,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Wed 2 Dec 19:31 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -6419,8 +6300,9 @@
   "field_sources": {
    "event_type": "rule"
   },
-  "skip_reason": "older than 7 days",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "small release: feature, low relevance",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "lovable:7dbbf448fd4826c6#redesigned-connection-settings",
@@ -6448,10 +6330,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "connectors"
-  ]
+  "related": []
  },
  {
   "id": "evt-lovable-fd6cfba6",
@@ -6467,7 +6346,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Fri 4 Dec 23:26 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -6478,8 +6357,9 @@
   "field_sources": {
    "event_type": "rule"
   },
-  "skip_reason": "older than 7 days",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "small release: feature, low relevance",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "lovable:3b86fac01776a983#let-your-app-s-users-connect-their-own-looker-account",
@@ -6507,10 +6387,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "connector"
-  ]
+  "related": []
  },
  {
   "id": "evt-lovable-ff49ffdd",
@@ -6541,7 +6418,8 @@
    "affected_plans": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": "hosting",
   "evidence": [
    {
     "id": "lovable:ae0ce145bdaa4dea#publish-an-app-to-some-workspaces-in-your-organization",
@@ -6569,10 +6447,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "enterprise"
-  ]
+  "related": []
  },
  {
   "id": "evt-replit-09448cfa",
@@ -6590,7 +6465,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.replit.com/updates/2026/12/11/changelog (official, Fri 11 Dec (day only)). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -6603,8 +6478,9 @@
    "availability": "rule",
    "affected_plans": "rule"
   },
-  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "small release: feature, low relevance",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "replit:2026-12-11#connect-microsoft-365-context-with-work-iq",
@@ -6632,11 +6508,7 @@
   "release_stage": "shipped",
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "integrations",
-   "enterprise"
-  ]
+  "related": []
  },
  {
   "id": "evt-replit-2de62d31",
@@ -6652,7 +6524,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.replit.com/updates/2026/12/11/changelog (official, Fri 11 Dec (day only)). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -6663,8 +6535,9 @@
   "field_sources": {
    "event_type": "rule"
   },
-  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "small release: model_support, low relevance",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "replit:2026-12-11#select-from-more-models",
@@ -6692,10 +6565,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "models"
-  ]
+  "related": []
  },
  {
   "id": "evt-replit-55bd115c",
@@ -6724,7 +6594,8 @@
    "availability": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": "agent",
   "evidence": [
    {
     "id": "replit:2026-12-11#choose-gpt-6-3-astra-in-max-mode",
@@ -6768,9 +6639,6 @@
     "basis": "both mention gpt 6.3",
     "title": "Lovable: GPT-6.3 Astra for your app's AI features"
    }
-  ],
-  "touches": [
-   "model"
   ]
  },
  {
@@ -6787,7 +6655,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.replit.com/updates/2026/12/04/changelog (official, Fri 4 Dec (day only)). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -6798,8 +6666,9 @@
   "field_sources": {
    "event_type": "rule"
   },
-  "skip_reason": "older than 7 days",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "small release: feature, low relevance",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "replit:2026-12-04#track-file-uploads-in-audit-logs",
@@ -6827,10 +6696,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "enterprise"
-  ]
+  "related": []
  },
  {
   "id": "evt-replit-6fb168a3",
@@ -6846,7 +6712,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.replit.com/updates/2026/12/11/changelog (official, Fri 11 Dec (day only)). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -6857,8 +6723,9 @@
   "field_sources": {
    "event_type": "rule"
   },
-  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "small release: feature, low relevance",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "replit:2026-12-11#get-automatic-project-descriptions",
@@ -6886,10 +6753,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "enterprise"
-  ]
+  "related": []
  },
  {
   "id": "evt-replit-7e095014",
@@ -6917,7 +6781,8 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "0e9634d3b7f1",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "replit:2026-12-11#collapse-tool-runs-in-projects",
@@ -6945,8 +6810,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": []
+  "related": []
  },
  {
   "id": "evt-replit-c042a5b2",
@@ -6962,7 +6826,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.replit.com/updates/2026/12/11/changelog (official, Fri 11 Dec (day only)). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -6973,8 +6837,9 @@
   "field_sources": {
    "event_type": "rule"
   },
-  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "small release: feature, low relevance",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "replit:2026-12-11#attach-files-faster-with-a-keyboard-shortcut",
@@ -7002,10 +6867,7 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "enterprise"
-  ]
+  "related": []
  },
  {
   "id": "evt-replit-cb2b4f0f",
@@ -7021,7 +6883,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "high",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.replit.com/updates/2026/12/11/changelog (official, Fri 11 Dec (day only)). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -7032,8 +6894,9 @@
   "field_sources": {
    "event_type": "rule"
   },
-  "skip_reason": "lower priority: high relevance, and this week's list has no room for it",
-  "rules": "0e9634d3b7f1",
+  "skip_reason": "small release: feature, low relevance",
+  "rules": "6f32f501ba70",
+  "topic": null,
   "evidence": [
    {
     "id": "replit:2026-12-11#move-your-anything-app-to-replit",
@@ -7061,9 +6924,6 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": [],
-  "touches": [
-   "hosting"
-  ]
+  "related": []
  }
 ]
