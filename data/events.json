@@ -26,7 +26,7 @@
    "event_type": "rule"
   },
   "skip_reason": "unverified rumour from news.ycombinator.com/item?id=50930753; no official confirmation",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "hn:50930753#codex",
@@ -54,7 +54,8 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": []
  },
  {
   "id": "evt-replit-4f28fadd",
@@ -82,7 +83,7 @@
    "event_type": "rule"
   },
   "skip_reason": null,
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "blog:openai-daybreak-early-access",
@@ -112,7 +113,10 @@
   "release_stage": null,
   "date_note": "One report gives a time later than the moment we read it, so its date may be wrong.",
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "agents"
+  ]
  },
  {
   "id": "evt-claude-code-1a34b7bb",
@@ -141,7 +145,7 @@
    "event_type": "rule"
   },
   "skip_reason": null,
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "press:6b219c743cf959000164f841#claude-code",
@@ -169,7 +173,8 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": []
  },
  {
   "id": "evt-claude-code-814400db",
@@ -198,7 +203,7 @@
    "event_type": "rule"
   },
   "skip_reason": "unverified rumour from news.ycombinator.com/item?id=50900561; no official confirmation",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "hn:50900561#claude-code",
@@ -226,7 +231,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "github"
+  ]
  },
  {
   "id": "evt-claude-code-e9018669",
@@ -255,7 +263,7 @@
    "event_type": "rule"
   },
   "skip_reason": "unverified rumour from news.ycombinator.com/item?id=50917553; no official confirmation",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "hn:50917553#claude-code",
@@ -283,7 +291,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "github"
+  ]
  },
  {
   "id": "evt-codex-0e6012fd",
@@ -327,7 +338,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "@openai/codex@0.178.0",
@@ -366,6 +377,9 @@
     "basis": "both mention gpt 6.3",
     "title": "Replit: Choose GPT-6.3 Astra in Max Mode"
    }
+  ],
+  "touches": [
+   "model"
   ]
  },
  {
@@ -410,7 +424,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "@openai/codex@0.174.0",
@@ -438,7 +452,8 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": []
  },
  {
   "id": "evt-codex-2aea78b8",
@@ -467,7 +482,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: high relevance, and this week's list has no room for it",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "press:https://the-decoder.com/?p=44232#codex",
@@ -495,7 +510,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "agents"
+  ]
  },
  {
   "id": "evt-codex-3a1935a2",
@@ -524,7 +542,7 @@
    "event_type": "rule"
   },
   "skip_reason": "unverified rumour from news.ycombinator.com/item?id=50906936; no official confirmation",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "hn:50906936#codex",
@@ -552,7 +570,8 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": []
  },
  {
   "id": "evt-codex-3d9db53e",
@@ -596,7 +615,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "@openai/codex@0.177.0",
@@ -624,7 +643,8 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": []
  },
  {
   "id": "evt-codex-5b27c950",
@@ -668,7 +688,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "@openai/codex@0.175.0",
@@ -696,7 +716,8 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": []
  },
  {
   "id": "evt-codex-60ba7866",
@@ -728,7 +749,7 @@
    "integrations": "rule"
   },
   "skip_reason": "small release: bugfix_patch, medium relevance",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "@openai/codex@0.177.1",
@@ -756,7 +777,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "github"
+  ]
  },
  {
   "id": "evt-codex-bebc5783",
@@ -788,7 +812,7 @@
    "integrations": "rule"
   },
   "skip_reason": "small release: bugfix_patch, medium relevance",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "@openai/codex@0.176.1",
@@ -816,7 +840,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "github"
+  ]
  },
  {
   "id": "evt-codex-ccc05fdc",
@@ -846,7 +873,7 @@
    "availability": "rule"
   },
   "skip_reason": null,
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "press:6b22e9fd2229e7000187121e#codex",
@@ -874,7 +901,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "model"
+  ]
  },
  {
   "id": "evt-codex-d0709e96",
@@ -910,7 +940,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "@openai/codex@0.177.3",
@@ -949,6 +979,9 @@
     "basis": "both mention gpt 6.3",
     "title": "Replit: Choose GPT-6.3 Astra in Max Mode"
    }
+  ],
+  "touches": [
+   "model"
   ]
  },
  {
@@ -981,7 +1014,7 @@
    "integrations": "rule"
   },
   "skip_reason": "small release: bugfix_patch, medium relevance",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "@openai/codex@0.177.4",
@@ -1009,7 +1042,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "github"
+  ]
  },
  {
   "id": "evt-lovable-2d165564",
@@ -1037,7 +1073,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: high relevance, and this week's list has no room for it",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "blog:https://lovable.dev/blog/first-tender-offer",
@@ -1065,7 +1101,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "price"
+  ]
  },
  {
   "id": "evt-replit-d450dbdf",
@@ -1094,7 +1133,7 @@
    "event_type": "rule"
   },
   "skip_reason": null,
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "blog:cloud-agents-code-review",
@@ -1122,7 +1161,11 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "agents",
+   "database"
+  ]
  },
  {
   "id": "evt-replit-e0966d1b",
@@ -1150,7 +1193,7 @@
    "event_type": "rule"
   },
   "skip_reason": "unverified rumour from news.ycombinator.com/item?id=50922907; no official confirmation",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "hn:50922907#replit",
@@ -1178,7 +1221,8 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": []
  },
  {
   "id": "evt-claude-code-43701fb2",
@@ -1210,7 +1254,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: bugfix_patch, low relevance",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "@anthropic-ai/claude-code@2.1.351",
@@ -1238,7 +1282,8 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": []
  },
  {
   "id": "evt-claude-code-65213349",
@@ -1283,7 +1328,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "@anthropic-ai/claude-code@2.1.349",
@@ -1311,7 +1356,12 @@
   "release_stage": "gated_beta",
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "mcp",
+   "github",
+   "api"
+  ]
  },
  {
   "id": "evt-claude-code-a5de697c",
@@ -1343,7 +1393,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: bugfix_patch, low relevance",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "@anthropic-ai/claude-code@2.1.350",
@@ -1371,7 +1421,8 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": []
  },
  {
   "id": "evt-bolt-2bba801e",
@@ -1400,7 +1451,7 @@
    "event_type": "rule"
   },
   "skip_reason": null,
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "bolt:a77a2f2cdbe4829a#bolt-database-tables-are-now-private-by-default",
@@ -1428,7 +1479,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "database"
+  ]
  },
  {
   "id": "evt-bolt-638d03eb",
@@ -1460,7 +1514,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "older than 7 days",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "bolt:92668c7650dbb224#bolt-forge-research-preview-has-ended",
@@ -1488,7 +1542,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "agent"
+  ]
  },
  {
   "id": "evt-bolt-6d671380",
@@ -1516,7 +1573,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "bolt:92668c7650dbb224#follow-up-prompts",
@@ -1544,7 +1601,8 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": []
  },
  {
   "id": "evt-bolt-7f75e44d",
@@ -1579,7 +1637,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "bolt:a77a2f2cdbe4829a#see-notifications-from-all-your-workspaces-in-one-place",
@@ -1607,7 +1665,8 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": []
  },
  {
   "id": "evt-bolt-84c4cebf",
@@ -1640,7 +1699,7 @@
    "capabilities": "rule"
   },
   "skip_reason": null,
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "bolt:e97871e94c46d2b1#new-homepage-sidebar-and-templates-in-bolt",
@@ -1668,7 +1727,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "templates"
+  ]
  },
  {
   "id": "evt-bolt-f3bfc7c5",
@@ -1696,7 +1758,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "bolt:92668c7650dbb224#delete-your-account-in-your-bolt-account-settings",
@@ -1724,7 +1786,8 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": []
  },
  {
   "id": "evt-claude-code-39bc3233",
@@ -1773,7 +1836,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "@anthropic-ai/claude-code@2.1.347",
@@ -1801,7 +1864,8 @@
   "release_stage": "gated_beta",
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": []
  },
  {
   "id": "evt-claude-code-69d612d4",
@@ -1849,7 +1913,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "older than 7 days",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "@anthropic-ai/claude-code@2.1.340",
@@ -1877,7 +1941,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "enterprise"
+  ]
  },
  {
   "id": "evt-claude-code-6cb5a3d4",
@@ -1922,7 +1989,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "@anthropic-ai/claude-code@2.1.341",
@@ -1950,7 +2017,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "model"
+  ]
  },
  {
   "id": "evt-claude-code-96f94d57",
@@ -1991,7 +2061,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "@anthropic-ai/claude-code@2.1.337",
@@ -2019,7 +2089,8 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": []
  },
  {
   "id": "evt-claude-code-a6c1b070",
@@ -2063,7 +2134,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "older than 7 days",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "@anthropic-ai/claude-code@2.1.336",
@@ -2091,7 +2162,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "agent"
+  ]
  },
  {
   "id": "evt-claude-code-cdf36455",
@@ -2135,7 +2209,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "older than 7 days",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "@anthropic-ai/claude-code@2.1.339",
@@ -2163,7 +2237,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "model"
+  ]
  },
  {
   "id": "evt-claude-code-da3abafc",
@@ -2204,7 +2281,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "@anthropic-ai/claude-code@2.1.346",
@@ -2232,7 +2309,8 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": []
  },
  {
   "id": "evt-claude-code-df548847",
@@ -2277,7 +2355,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "older than 7 days",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "@anthropic-ai/claude-code@2.1.335",
@@ -2305,7 +2383,12 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "connector",
+   "mcp",
+   "model"
+  ]
  },
  {
   "id": "evt-claude-code-ea8c780f",
@@ -2354,7 +2437,7 @@
    "capabilities": "rule"
   },
   "skip_reason": null,
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "@anthropic-ai/claude-code@2.1.345",
@@ -2382,7 +2465,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "agents"
+  ]
  },
  {
   "id": "evt-claude-code-fe253722",
@@ -2427,7 +2513,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "@anthropic-ai/claude-code@2.1.348",
@@ -2455,7 +2541,8 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": []
  },
  {
   "id": "evt-codex-52875e8f",
@@ -2490,7 +2577,7 @@
    "affected_plans": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "codex:codex-2026-12-14-chat-and-work",
@@ -2518,7 +2605,10 @@
   "release_stage": "shipped",
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "model"
+  ]
  },
  {
   "id": "evt-codex-55916000",
@@ -2546,7 +2636,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "codex:codex-2026-12-14-skydive",
@@ -2574,7 +2664,8 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": []
  },
  {
   "id": "evt-codex-7dd69d88",
@@ -2612,7 +2703,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "codex:codex-2026-12-10-mobile",
@@ -2640,7 +2731,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "ios"
+  ]
  },
  {
   "id": "evt-codex-86d8df8c",
@@ -2680,7 +2774,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: bugfix_patch, low relevance",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "codex:codex-2026-12-08-app",
@@ -2708,7 +2802,8 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": []
  },
  {
   "id": "evt-codex-bacda61c",
@@ -2747,7 +2842,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "codex:codex-2026-12-04-app",
@@ -2775,7 +2870,8 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": []
  },
  {
   "id": "evt-codex-d5eeff61",
@@ -2816,7 +2912,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "codex:codex-2026-12-10-app",
@@ -2844,7 +2940,8 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": []
  },
  {
   "id": "evt-codex-dfbf3c7c",
@@ -2877,7 +2974,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "older than 7 days",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "codex:codex-2026-12-02-gpt-56-retirement",
@@ -2911,6 +3008,9 @@
     "basis": "both mention gpt 6.2",
     "title": "Lovable: GPT-6.3 Astra for your app's AI features"
    }
+  ],
+  "touches": [
+   "models"
   ]
  },
  {
@@ -2939,7 +3039,7 @@
    "event_type": "rule"
   },
   "skip_reason": "older than 7 days",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:3b86fac01776a983#keep-snowflake-connected-with-key-pair-authentication",
@@ -2967,7 +3067,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "authentication"
+  ]
  },
  {
   "id": "evt-lovable-04ce7a9a",
@@ -2995,7 +3098,7 @@
    "event_type": "rule"
   },
   "skip_reason": "older than 7 days",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:c86f1972222b8bbd#workspace-admins-and-owners-get-notifications-when-a-project-owner-leaves",
@@ -3023,7 +3126,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "security"
+  ]
  },
  {
   "id": "evt-lovable-0c44faab",
@@ -3051,7 +3157,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:9fb6afc1434ca481#fewer-duplicate-notifications-across-the-desktop-and-mobile-apps",
@@ -3079,7 +3185,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "mobile"
+  ]
  },
  {
   "id": "evt-lovable-107cb993",
@@ -3107,7 +3216,7 @@
    "event_type": "rule"
   },
   "skip_reason": null,
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:9fb6afc1434ca481#redesigned-faster-lovable-mobile-app-on-ios",
@@ -3135,7 +3244,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "app store"
+  ]
  },
  {
   "id": "evt-lovable-10afe665",
@@ -3163,7 +3275,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:9ab690e3f450e5d9#share-a-remix-link-for-your-project",
@@ -3191,7 +3303,8 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": []
  },
  {
   "id": "evt-lovable-1197e4ce",
@@ -3222,7 +3335,7 @@
    "affected_plans": "rule"
   },
   "skip_reason": "older than 7 days",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:9ab690e3f450e5d9#add-members-from-the-organization-s-workspaces-page",
@@ -3250,7 +3363,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "enterprise"
+  ]
  },
  {
   "id": "evt-lovable-14c6469a",
@@ -3278,7 +3394,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:50aee32fb1dd2062#connect-your-app-to-confidence-api",
@@ -3306,7 +3422,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "api"
+  ]
  },
  {
   "id": "evt-lovable-150364d1",
@@ -3334,7 +3453,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:8ada3becebe2e5d2#approve-the-cost-before-lovable-creates-images-video-or-audio",
@@ -3362,7 +3481,8 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": []
  },
  {
   "id": "evt-lovable-23cfb6c8",
@@ -3397,7 +3517,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "older than 7 days",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:9ab690e3f450e5d9#gemini-4-neon-carbon-and-hydrogen-for-your-app-s-ai-features",
@@ -3425,7 +3545,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "price"
+  ]
  },
  {
   "id": "evt-lovable-2548583d",
@@ -3453,7 +3576,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: integration, low relevance",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:70f3b27635e28a10#connect-your-app-to-kustom",
@@ -3481,7 +3604,8 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": []
  },
  {
   "id": "evt-lovable-25eae2d0",
@@ -3512,7 +3636,7 @@
    "affected_plans": "rule"
   },
   "skip_reason": "older than 7 days",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:238ac205a8c62111#add-existing-lovable-users-to-organization-workspaces",
@@ -3540,7 +3664,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "enterprise"
+  ]
  },
  {
   "id": "evt-lovable-3489304d",
@@ -3568,7 +3695,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:ae0ce145bdaa4dea#schedule-app-emails",
@@ -3596,7 +3723,8 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": []
  },
  {
   "id": "evt-lovable-35cbec9b",
@@ -3624,7 +3752,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:6553542453150094#sign-in-with-apple-uses-your-own-apple-credentials",
@@ -3652,7 +3780,8 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": []
  },
  {
   "id": "evt-lovable-36461f81",
@@ -3684,7 +3813,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:eda366738805a671#gemini-3-8-flash-tts-and-flash-lite-tts-for-text-to-speech-in-your-app",
@@ -3712,7 +3841,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "models"
+  ]
  },
  {
   "id": "evt-lovable-3f1c5a60",
@@ -3743,7 +3875,7 @@
    "affected_plans": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:50aee32fb1dd2062#notify-project-owners-from-the-action-center",
@@ -3771,7 +3903,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "enterprise"
+  ]
  },
  {
   "id": "evt-lovable-447c077d",
@@ -3799,7 +3934,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:9fb6afc1434ca481#gemini-omni-1-2-flash-for-video-in-your-app",
@@ -3827,7 +3962,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "model"
+  ]
  },
  {
   "id": "evt-lovable-49d208be",
@@ -3855,7 +3993,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:7dbbf448fd4826c6#set-a-monthly-credit-limit-on-an-automation",
@@ -3883,7 +4021,8 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": []
  },
  {
   "id": "evt-lovable-4e4d20ea",
@@ -3911,7 +4050,7 @@
    "event_type": "rule"
   },
   "skip_reason": "older than 7 days",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:7dbbf448fd4826c6#see-which-vulnerable-packages-affect-your-app",
@@ -3939,7 +4078,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "security"
+  ]
  },
  {
   "id": "evt-lovable-576303c5",
@@ -3970,7 +4112,7 @@
    "integrations": "rule"
   },
   "skip_reason": "small release: integration, low relevance",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:c86f1972222b8bbd#build-an-app-from-google-sheets-docs-or-slides",
@@ -3998,7 +4140,8 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": []
  },
  {
   "id": "evt-lovable-591741f9",
@@ -4026,7 +4169,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:50aee32fb1dd2062#nano-banana-3-for-your-app-s-ai-features",
@@ -4054,7 +4197,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "model"
+  ]
  },
  {
   "id": "evt-lovable-593131b5",
@@ -4082,7 +4228,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: high relevance, and this week's list has no room for it",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:50aee32fb1dd2062#redesigned-faster-lovable-mobile-app-on-android",
@@ -4110,7 +4256,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "google play"
+  ]
  },
  {
   "id": "evt-lovable-6c0217e9",
@@ -4138,7 +4287,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:e34786f4b0c2b11d#gpt-6-3-astra-for-your-app-s-ai-features",
@@ -4187,6 +4336,9 @@
     "basis": "both mention gpt 6.2",
     "title": "Retiring GPT-5.6 Sol and Terra in Codex"
    }
+  ],
+  "touches": [
+   "model"
   ]
  },
  {
@@ -4215,7 +4367,7 @@
    "event_type": "rule"
   },
   "skip_reason": "older than 7 days",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:238ac205a8c62111#link-connectors-from-a-project-s-connectors-view",
@@ -4243,7 +4395,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "connectors"
+  ]
  },
  {
   "id": "evt-lovable-78394ea0",
@@ -4271,7 +4426,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:238ac205a8c62111#lovable-runs-long-commands-in-the-background",
@@ -4299,7 +4454,8 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": []
  },
  {
   "id": "evt-lovable-7ae82993",
@@ -4327,7 +4483,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:e34786f4b0c2b11d#let-lovable-browse-websites-for-you",
@@ -4355,7 +4511,8 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": []
  },
  {
   "id": "evt-lovable-7f6a40e4",
@@ -4383,7 +4540,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:50aee32fb1dd2062#attach-files-to-app-emails",
@@ -4411,7 +4568,8 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": []
  },
  {
   "id": "evt-lovable-8713c674",
@@ -4443,7 +4601,7 @@
    "integrations": "rule"
   },
   "skip_reason": "older than 7 days",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:7dbbf448fd4826c6#preview-files-from-more-tools-in-chats",
@@ -4471,7 +4629,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "figma"
+  ]
  },
  {
   "id": "evt-lovable-89c363e3",
@@ -4505,7 +4666,7 @@
    "capabilities": "rule"
   },
   "skip_reason": null,
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:eda366738805a671#do-marketing-work-from-your-ai-client",
@@ -4533,7 +4694,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "marketing work"
+  ]
  },
  {
   "id": "evt-lovable-8a4e0861",
@@ -4561,7 +4725,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:238ac205a8c62111#nested-chats-in-the-chats-sidebar",
@@ -4589,7 +4753,8 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": []
  },
  {
   "id": "evt-lovable-9823ee9b",
@@ -4617,7 +4782,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:238ac205a8c62111#ask-lovable-to-archive-the-chat-you-re-in",
@@ -4645,7 +4810,8 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": []
  },
  {
   "id": "evt-lovable-9c1d884f",
@@ -4677,7 +4843,7 @@
    "affected_plans": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:8ada3becebe2e5d2#use-app-levels-to-group-apps-by-the-protection-they-need",
@@ -4705,7 +4871,10 @@
   "release_stage": "gated_beta",
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "enterprise"
+  ]
  },
  {
   "id": "evt-lovable-9c53108a",
@@ -4733,7 +4902,7 @@
    "event_type": "rule"
   },
   "skip_reason": "older than 7 days",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:238ac205a8c62111#set-approvals-for-chat-connector-tools-by-group",
@@ -4761,7 +4930,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "connectors"
+  ]
  },
  {
   "id": "evt-lovable-9fccb444",
@@ -4789,7 +4961,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: integration, low relevance",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:3b86fac01776a983#connect-your-app-to-microsoft-dataverse",
@@ -4817,7 +4989,8 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": []
  },
  {
   "id": "evt-lovable-a076d817",
@@ -4845,7 +5018,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:eda366738805a671#lovable-mcp-now-works-with-perplexity",
@@ -4873,7 +5046,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "mcp"
+  ]
  },
  {
   "id": "evt-lovable-a10a9b11",
@@ -4901,7 +5077,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:c86f1972222b8bbd#redesigned-more-menu",
@@ -4929,7 +5105,8 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": []
  },
  {
   "id": "evt-lovable-a40acf53",
@@ -4957,7 +5134,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:9ab690e3f450e5d9#lovable-replies-in-your-language-more-reliably",
@@ -4985,7 +5162,8 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": []
  },
  {
   "id": "evt-lovable-aad37ebb",
@@ -5013,7 +5191,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:9fb6afc1434ca481#connector-suggestion-cards-in-the-project-chat",
@@ -5041,7 +5219,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "connectors"
+  ]
  },
  {
   "id": "evt-lovable-b44310c2",
@@ -5072,7 +5253,7 @@
    "affected_plans": "rule"
   },
   "skip_reason": "older than 7 days",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:238ac205a8c62111#choose-organization-as-the-default-audience-for-new-apps",
@@ -5100,7 +5281,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "enterprise"
+  ]
  },
  {
   "id": "evt-lovable-b551a43f",
@@ -5132,7 +5316,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:eda366738805a671#redesigned-workspace-settings",
@@ -5160,7 +5344,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "security"
+  ]
  },
  {
   "id": "evt-lovable-b766e560",
@@ -5188,7 +5375,7 @@
    "event_type": "rule"
   },
   "skip_reason": "older than 7 days",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:6553542453150094#share-a-custom-mcp-server-with-your-workspace",
@@ -5216,7 +5403,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "authentication"
+  ]
  },
  {
   "id": "evt-lovable-b8cd077f",
@@ -5244,7 +5434,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:6553542453150094#block-bot-sign-ups-and-sign-ins-with-captcha",
@@ -5272,7 +5462,8 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": []
  },
  {
   "id": "evt-lovable-ba6a695a",
@@ -5300,7 +5491,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:7dbbf448fd4826c6#remove-large-and-deleted-files-from-git-history",
@@ -5328,7 +5519,8 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": []
  },
  {
   "id": "evt-lovable-bee8ad27",
@@ -5356,7 +5548,7 @@
    "event_type": "rule"
   },
   "skip_reason": "older than 7 days",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:70f3b27635e28a10#let-your-app-s-users-connect-their-own-cal-com-account",
@@ -5384,7 +5576,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "connector"
+  ]
  },
  {
   "id": "evt-lovable-c1c6b29c",
@@ -5412,7 +5607,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:c7ff944710bcf81c#published-app-link-for-projects-you-can-t-open",
@@ -5440,7 +5635,8 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": []
  },
  {
   "id": "evt-lovable-c4bbfc33",
@@ -5473,7 +5669,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:9fb6afc1434ca481#start-a-chat-from-your-iphone-s-lock-screen",
@@ -5501,7 +5697,11 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "mobile",
+   "ios"
+  ]
  },
  {
   "id": "evt-lovable-c5b20159",
@@ -5529,7 +5729,7 @@
    "event_type": "rule"
   },
   "skip_reason": "older than 7 days",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:3b86fac01776a983#choose-2x-large-and-4x-large-database-sizes",
@@ -5557,7 +5757,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "database"
+  ]
  },
  {
   "id": "evt-lovable-c85899b4",
@@ -5585,7 +5788,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:238ac205a8c62111#stopping-lovable-also-stops-background-commands-and-subagents",
@@ -5613,7 +5816,8 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": []
  },
  {
   "id": "evt-lovable-ca31b044",
@@ -5641,7 +5845,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:9fb6afc1434ca481#share-error-details-with-support",
@@ -5669,7 +5873,8 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": []
  },
  {
   "id": "evt-lovable-d3329f77",
@@ -5701,7 +5906,7 @@
    "affected_plans": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:7dbbf448fd4826c6#lovable-checks-in-before-your-credits-run-out",
@@ -5729,7 +5934,8 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": []
  },
  {
   "id": "evt-lovable-dad4ed49",
@@ -5757,7 +5963,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:50aee32fb1dd2062#see-how-your-app-performs-for-visitors",
@@ -5785,7 +5991,8 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": []
  },
  {
   "id": "evt-lovable-e11d8586",
@@ -5813,7 +6020,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:e34786f4b0c2b11d#seedream-5-5-image-model-for-your-app-s-ai-features",
@@ -5841,7 +6048,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "model"
+  ]
  },
  {
   "id": "evt-lovable-eb59bdcd",
@@ -5872,7 +6082,7 @@
    "integrations": "rule"
   },
   "skip_reason": "older than 7 days",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:9ab690e3f450e5d9#reconnect-a-project-to-its-original-github-repository",
@@ -5900,7 +6110,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "github"
+  ]
  },
  {
   "id": "evt-lovable-f51c1f85",
@@ -5933,7 +6146,7 @@
    "affected_plans": "rule"
   },
   "skip_reason": "older than 7 days",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:c86f1972222b8bbd#ask-lovable-to-add-change-or-delete-dns-records",
@@ -5961,7 +6174,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "enterprise"
+  ]
  },
  {
   "id": "evt-lovable-facf76f5",
@@ -5989,7 +6205,7 @@
    "event_type": "rule"
   },
   "skip_reason": "older than 7 days",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:7dbbf448fd4826c6#redesigned-connection-settings",
@@ -6017,7 +6233,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "connectors"
+  ]
  },
  {
   "id": "evt-lovable-fd6cfba6",
@@ -6045,7 +6264,7 @@
    "event_type": "rule"
   },
   "skip_reason": "older than 7 days",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:3b86fac01776a983#let-your-app-s-users-connect-their-own-looker-account",
@@ -6073,7 +6292,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "connector"
+  ]
  },
  {
   "id": "evt-lovable-ff49ffdd",
@@ -6104,7 +6326,7 @@
    "affected_plans": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "lovable:ae0ce145bdaa4dea#publish-an-app-to-some-workspaces-in-your-organization",
@@ -6132,7 +6354,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "enterprise"
+  ]
  },
  {
   "id": "evt-replit-09448cfa",
@@ -6164,7 +6389,7 @@
    "affected_plans": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "replit:2026-12-11#connect-microsoft-365-context-with-work-iq",
@@ -6192,7 +6417,11 @@
   "release_stage": "shipped",
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "integrations",
+   "enterprise"
+  ]
  },
  {
   "id": "evt-replit-2de62d31",
@@ -6220,7 +6449,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "replit:2026-12-11#select-from-more-models",
@@ -6248,7 +6477,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "models"
+  ]
  },
  {
   "id": "evt-replit-55bd115c",
@@ -6277,7 +6509,7 @@
    "availability": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "replit:2026-12-11#choose-gpt-6-3-astra-in-max-mode",
@@ -6321,6 +6553,9 @@
     "basis": "both mention gpt 6.3",
     "title": "Lovable: GPT-6.3 Astra for your app's AI features"
    }
+  ],
+  "touches": [
+   "model"
   ]
  },
  {
@@ -6349,7 +6584,7 @@
    "event_type": "rule"
   },
   "skip_reason": "older than 7 days",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "replit:2026-12-04#track-file-uploads-in-audit-logs",
@@ -6377,7 +6612,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "enterprise"
+  ]
  },
  {
   "id": "evt-replit-6fb168a3",
@@ -6405,7 +6643,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "replit:2026-12-11#get-automatic-project-descriptions",
@@ -6433,7 +6671,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "enterprise"
+  ]
  },
  {
   "id": "evt-replit-7e095014",
@@ -6461,7 +6702,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "replit:2026-12-11#collapse-tool-runs-in-projects",
@@ -6489,7 +6730,8 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": []
  },
  {
   "id": "evt-replit-c042a5b2",
@@ -6517,7 +6759,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "replit:2026-12-11#attach-files-faster-with-a-keyboard-shortcut",
@@ -6545,7 +6787,10 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "enterprise"
+  ]
  },
  {
   "id": "evt-replit-cb2b4f0f",
@@ -6573,7 +6818,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: high relevance, and this week's list has no room for it",
-  "rules": "3fa214250d7f",
+  "rules": "0e9634d3b7f1",
   "evidence": [
    {
     "id": "replit:2026-12-11#move-your-anything-app-to-replit",
@@ -6601,6 +6846,9 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [],
+  "touches": [
+   "hosting"
+  ]
  }
 ]
