@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-17T11:42:42.422502+00:00",
+ "generated_at": "2026-12-17T12:22:18.079195+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261217T114242422780Z",
-  "trigger": "manual",
+  "id": "live-20261217T122218079800Z",
+  "trigger": "timer",
   "mode": "live",
   "decisions": "rules-only",
-  "started_at": "2026-12-17T11:42:42.422780+00:00",
-  "finished_at": "2026-12-17T11:42:48.027004+00:00",
+  "started_at": "2026-12-17T12:22:18.079800+00:00",
+  "finished_at": "2026-12-17T12:22:24.301084+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -19,14 +19,14 @@
     "shown": 1
    },
    "Codex": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 14,
     "complete": 1.0,
     "considered": 14,
     "shown": 0
    },
    "Lovable": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 35,
     "complete": 1.0,
     "considered": 35,
@@ -47,7 +47,7 @@
     "shown": 0
    },
    "v0": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -73,7 +73,7 @@
     "shown": 0
    },
    "Vercel blog": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -121,7 +121,7 @@
   "cost_usd": 0.0,
   "errors": []
  },
- "last_success_at": "2026-12-17T11:42:48.027004+00:00",
+ "last_success_at": "2026-12-17T12:22:24.301084+00:00",
  "inbox": [
   "evt-replit-4f28fadd",
   "evt-claude-code-1a34b7bb",
