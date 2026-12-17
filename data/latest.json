@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-17T13:22:19.332045+00:00",
+ "generated_at": "2026-12-17T14:20:25.316121+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261217T132219332414Z",
-  "trigger": "timer",
+  "id": "live-20261217T142025316879Z",
+  "trigger": "manual",
   "mode": "live",
   "decisions": "rules-only",
-  "started_at": "2026-12-17T13:22:19.332414+00:00",
-  "finished_at": "2026-12-17T13:22:26.829957+00:00",
+  "started_at": "2026-12-17T14:20:25.316879+00:00",
+  "finished_at": "2026-12-17T14:20:33.751361+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -79,7 +79,7 @@
     "shown": 0
    },
    "TestingCatalog": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 5,
     "complete": 1.0,
     "considered": 2,
@@ -93,7 +93,7 @@
     "shown": 0
    },
    "TechCrunch": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -106,7 +106,7 @@
     "shown": 0
    },
    "The Verge": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -119,9 +119,11 @@
    "events_by_status": {}
   },
   "cost_usd": 0.0,
-  "errors": []
+  "errors": [
+   "the model was not asked or gave no answer for 101 reports (HTTP 429); the rules decided"
+  ]
  },
- "last_success_at": "2026-12-17T13:22:26.829957+00:00",
+ "last_success_at": "2026-12-17T14:20:33.751361+00:00",
  "inbox": [
   "evt-replit-4f28fadd",
   "evt-claude-code-1a34b7bb",
@@ -136,12 +138,5 @@
  "filtered": {
   "rumour": 5,
   "routine": 95
- },
- "smaller_updates": {
-  "Lovable": 54,
-  "Codex": 15,
-  "Claude Code": 12,
-  "Replit": 8,
-  "Bolt": 4
  }
 }
