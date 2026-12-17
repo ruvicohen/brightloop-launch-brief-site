@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-17T19:56:58.995103+00:00",
+ "generated_at": "2026-12-17T20:22:22.455157+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261217T195658995370Z",
-  "trigger": "schedule",
+  "id": "live-20261217T202222455416Z",
+  "trigger": "timer",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-17T19:56:58.995370+00:00",
-  "finished_at": "2026-12-17T19:57:07.105119+00:00",
+  "started_at": "2026-12-17T20:22:22.455416+00:00",
+  "finished_at": "2026-12-17T20:22:30.118807+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -19,14 +19,14 @@
     "shown": 1
    },
    "Codex": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 14,
     "complete": 1.0,
     "considered": 14,
     "shown": 0
    },
    "Lovable": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 36,
     "complete": 1.0,
     "considered": 36,
@@ -67,7 +67,7 @@
     "shown": 2
    },
    "OpenAI news": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -87,13 +87,13 @@
    },
    "Hacker News": {
     "status": "changed",
-    "signals": 6,
+    "signals": 7,
     "complete": 1.0,
-    "considered": 5,
+    "considered": 6,
     "shown": 0
    },
    "TechCrunch": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 1,
     "complete": 1.0,
     "considered": 1,
@@ -107,22 +107,24 @@
     "shown": 0
    },
    "The Verge": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
    }
   },
   "counts": {
-   "signals": 87,
+   "signals": 88,
    "items": 0,
-   "skipped": 87,
-   "events_by_status": {}
+   "skipped": 88,
+   "events_by_status": {
+    "routine": 1
+   }
   },
   "cost_usd": 0.0,
   "errors": []
  },
- "last_success_at": "2026-12-17T19:57:07.105119+00:00",
+ "last_success_at": "2026-12-17T20:22:30.118807+00:00",
  "inbox": [
   "evt-lovable-c033edde",
   "evt-replit-4f28fadd",

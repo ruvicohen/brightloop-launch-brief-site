@@ -1515,7 +1515,7 @@
   "relevance": "medium",
   "status": "routine",
   "action": "No action needed.",
-  "why": "One report: github.com/anthropics/claude-code/blob/main/CHANGELOG.md (official, Wed 16 Dec 17:17 IL). First collected 2026-12-16T21:08:58Z. Compared with stored events and this run's reports by text and time rules.",
+  "why": "2 reports merged: github.com/anthropics/claude-code/blob/main/CHANGELOG.md (official, Wed 16 Dec 17:17 IL); news.ycombinator.com/item?id=50941680 (anonymous, Thu 17 Dec 22:01 IL). They come from 1 independent origin; copies add no weight. First collected 2026-12-16T21:08:58Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-16T15:17:50Z",
   "reported_local": "Wed 16 Dec 17:17 IL",
   "first_seen_at": "2026-12-16T21:08:58.979702+00:00",
@@ -1544,6 +1544,21 @@
     "origin_key": "official:claude code",
     "independent": true,
     "quote": "Claude Code 2.1.349\n- Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://github.com/anthropics/claude-code/issues\n- Added Claude Platform, a built-in plugin that searches the Claude API docs as you "
+   },
+   {
+    "id": "hn:50941680#claude-code",
+    "source": "news.ycombinator.com/item?id=50941680",
+    "url": "https://news.ycombinator.com/item?id=50941680",
+    "ts_original": "2026-12-17T20:01:20Z",
+    "ts_utc": "2026-12-17T20:01:20Z",
+    "ts_precision": "exact",
+    "collected_at": "2026-12-17T20:22:22Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "anonymous",
+    "origin_key": "official:claude code",
+    "independent": false,
+    "quote": "MCP events are now in beta in Claude Code\nhttps://claude.com/changelog/mcp-event-subscriptions-in-claude-code"
    }
   ],
   "lead": {

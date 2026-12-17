@@ -1,5 +1,127 @@
 [
  {
+  "id": "live-20261217T202222455416Z",
+  "trigger": "timer",
+  "mode": "live",
+  "decisions": "rules-llm-raises",
+  "started_at": "2026-12-17T20:22:22.455416+00:00",
+  "finished_at": "2026-12-17T20:22:30.118807+00:00",
+  "outcome": "ok",
+  "sources": {
+   "Claude Code": {
+    "status": "unchanged",
+    "signals": 12,
+    "complete": 1.0,
+    "considered": 12,
+    "shown": 1
+   },
+   "Codex": {
+    "status": "unchanged",
+    "signals": 14,
+    "complete": 1.0,
+    "considered": 14,
+    "shown": 0
+   },
+   "Lovable": {
+    "status": "changed",
+    "signals": 36,
+    "complete": 1.0,
+    "considered": 36,
+    "shown": 2
+   },
+   "Bolt": {
+    "status": "unchanged",
+    "signals": 6,
+    "complete": 1.0,
+    "considered": 6,
+    "shown": 2
+   },
+   "Replit": {
+    "status": "unchanged",
+    "signals": 8,
+    "complete": 1.0,
+    "considered": 8,
+    "shown": 0
+   },
+   "v0": {
+    "status": "changed",
+    "signals": 0,
+    "considered": 0,
+    "shown": 0
+   },
+   "Lovable blog": {
+    "status": "unchanged",
+    "signals": 5,
+    "complete": 1.0,
+    "considered": 1,
+    "shown": 0
+   },
+   "Replit blog": {
+    "status": "unchanged",
+    "signals": 3,
+    "complete": 1.0,
+    "considered": 2,
+    "shown": 2
+   },
+   "OpenAI news": {
+    "status": "unchanged",
+    "signals": 0,
+    "considered": 0,
+    "shown": 0
+   },
+   "Vercel blog": {
+    "status": "unchanged",
+    "signals": 0,
+    "considered": 0,
+    "shown": 0
+   },
+   "TestingCatalog": {
+    "status": "unchanged",
+    "signals": 5,
+    "complete": 1.0,
+    "considered": 2,
+    "shown": 2
+   },
+   "Hacker News": {
+    "status": "changed",
+    "signals": 7,
+    "complete": 1.0,
+    "considered": 6,
+    "shown": 0
+   },
+   "TechCrunch": {
+    "status": "unchanged",
+    "signals": 1,
+    "complete": 1.0,
+    "considered": 1,
+    "shown": 1
+   },
+   "TechCrunch by competitor": {
+    "status": "unchanged",
+    "signals": 1,
+    "complete": 1.0,
+    "considered": 0,
+    "shown": 0
+   },
+   "The Verge": {
+    "status": "changed",
+    "signals": 0,
+    "considered": 0,
+    "shown": 0
+   }
+  },
+  "counts": {
+   "signals": 88,
+   "items": 0,
+   "skipped": 88,
+   "events_by_status": {
+    "routine": 1
+   }
+  },
+  "cost_usd": 0.0,
+  "errors": []
+ },
+ {
   "id": "live-20261217T195658995370Z",
   "trigger": "schedule",
   "mode": "live",
