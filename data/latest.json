@@ -1,75 +1,105 @@
 {
- "generated_at": "2026-12-17T08:44:35.244271+00:00",
+ "generated_at": "2026-12-17T09:51:56.211497+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261217T084435244649Z",
+  "id": "live-20261217T095156211896Z",
   "trigger": "manual",
   "mode": "live",
   "decisions": "rules-only",
-  "started_at": "2026-12-17T08:44:35.244649+00:00",
-  "finished_at": "2026-12-17T08:44:42.073669+00:00",
+  "started_at": "2026-12-17T09:51:56.211896+00:00",
+  "finished_at": "2026-12-17T09:52:01.537349+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
     "status": "unchanged",
-    "signals": 12
+    "signals": 12,
+    "considered": 12,
+    "shown": 0
    },
    "Codex": {
-    "status": "unchanged",
-    "signals": 14
+    "status": "changed",
+    "signals": 14,
+    "considered": 14,
+    "shown": 0
    },
    "Lovable": {
-    "status": "unchanged",
-    "signals": 35
+    "status": "changed",
+    "signals": 35,
+    "considered": 35,
+    "shown": 2
    },
    "Bolt": {
     "status": "unchanged",
-    "signals": 6
+    "signals": 6,
+    "considered": 6,
+    "shown": 3
    },
    "Replit": {
     "status": "unchanged",
-    "signals": 8
+    "signals": 8,
+    "considered": 8,
+    "shown": 1
    },
    "v0": {
     "status": "unchanged",
-    "signals": 0
+    "signals": 0,
+    "considered": 0,
+    "shown": 0
    },
    "Lovable blog": {
     "status": "unchanged",
-    "signals": 5
+    "signals": 5,
+    "considered": 1,
+    "shown": 0
    },
    "Replit blog": {
     "status": "unchanged",
-    "signals": 3
+    "signals": 3,
+    "considered": 2,
+    "shown": 0
    },
    "OpenAI news": {
     "status": "changed",
-    "signals": 0
+    "signals": 0,
+    "considered": 0,
+    "shown": 0
    },
    "Vercel blog": {
     "status": "unchanged",
-    "signals": 0
+    "signals": 0,
+    "considered": 0,
+    "shown": 0
    },
    "TestingCatalog": {
     "status": "unchanged",
-    "signals": 5
+    "signals": 5,
+    "considered": 2,
+    "shown": 2
    },
    "Hacker News": {
     "status": "changed",
-    "signals": 6
+    "signals": 6,
+    "considered": 5,
+    "shown": 0
    },
    "TechCrunch": {
-    "status": "unchanged",
-    "signals": 0
+    "status": "changed",
+    "signals": 0,
+    "considered": 0,
+    "shown": 0
    },
    "TechCrunch by competitor": {
     "status": "changed",
-    "signals": 1
+    "signals": 1,
+    "considered": 0,
+    "shown": 0
    },
    "The Verge": {
     "status": "unchanged",
-    "signals": 0
+    "signals": 0,
+    "considered": 0,
+    "shown": 0
    }
   },
   "counts": {
@@ -81,7 +111,7 @@
   "cost_usd": 0.0,
   "errors": []
  },
- "last_success_at": "2026-12-17T08:44:42.073669+00:00",
+ "last_success_at": "2026-12-17T09:52:01.537349+00:00",
  "inbox": [
   "evt-claude-code-1a34b7bb",
   "evt-codex-ccc05fdc",
