@@ -1,11 +1,14 @@
 # Launch brief for Noa
 
-Last good update: Thu 17 Dec 2026, 20:03 (Israel time).
+Last good update: Thu 17 Dec 2026, 20:22 (Israel time).
 
-Do not rely on this page after Thu 17 Dec 2026, 22:03. Then check the sources: [Claude Code](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md), [Codex](https://learn.chatgpt.com/docs/changelog), [Lovable](https://docs.lovable.dev/changelog), [Bolt](https://support.bolt.new/release-notes), [Replit](https://docs.replit.com/updates), [v0](https://v0.app/changelog).
+Do not rely on this page after Thu 17 Dec 2026, 22:22. Then check the sources: [Claude Code](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md), [Codex](https://learn.chatgpt.com/docs/changelog), [Lovable](https://docs.lovable.dev/changelog), [Bolt](https://support.bolt.new/release-notes), [Replit](https://docs.replit.com/updates), [v0](https://v0.app/changelog).
 
 ## Act now
 
+- **Lovable now lets you vibe-code native iOS and Android apps** (Thu 17 Dec 20:09 IL)
+  - Next: Read the source for "Lovable now lets you vibe-code native iOS and Android apps", then decide today whether Brightloop should respond.
+  - Confidence 70%, impact high, relevance medium. Source: [techcrunch.​com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/](https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/)
 - **Replit Cloud Agents now keep your apps safe with OpenAI Daybreak Trusted Access** (Thu 17 Dec 18:00 IL)
   - Next: Read the source for "Replit Cloud Agents now keep your apps safe with OpenAI Daybreak Trusted Access", then decide today whether Brightloop should respond.
   - Confidence 90%, impact high, relevance high. Source: [replit.​com/blog/openai-daybreak-early-access](https://replit.com/blog/openai-daybreak-early-access)

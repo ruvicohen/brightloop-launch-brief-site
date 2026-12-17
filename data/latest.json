@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-17T18:03:14.793020+00:00",
+ "generated_at": "2026-12-17T18:22:20.594230+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261217T180314793298Z",
-  "trigger": "manual",
+  "id": "live-20261217T182220594732Z",
+  "trigger": "timer",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-17T18:03:14.793298+00:00",
-  "finished_at": "2026-12-17T18:03:22.085592+00:00",
+  "started_at": "2026-12-17T18:22:20.594732+00:00",
+  "finished_at": "2026-12-17T18:22:32.369928+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
     "status": "unchanged",
-    "signals": 12,
+    "signals": 11,
     "complete": 1.0,
-    "considered": 12,
+    "considered": 11,
     "shown": 1
    },
    "Codex": {
@@ -47,7 +47,7 @@
     "shown": 0
    },
    "v0": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -73,13 +73,13 @@
     "shown": 0
    },
    "Vercel blog": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
    },
    "TestingCatalog": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 5,
     "complete": 1.0,
     "considered": 2,
@@ -94,9 +94,10 @@
    },
    "TechCrunch": {
     "status": "changed",
-    "signals": 0,
-    "considered": 0,
-    "shown": 0
+    "signals": 1,
+    "complete": 1.0,
+    "considered": 1,
+    "shown": 1
    },
    "TechCrunch by competitor": {
     "status": "unchanged",
@@ -106,7 +107,7 @@
     "shown": 0
    },
    "The Verge": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -114,15 +115,18 @@
   },
   "counts": {
    "signals": 86,
-   "items": 0,
-   "skipped": 86,
-   "events_by_status": {}
+   "items": 1,
+   "skipped": 85,
+   "events_by_status": {
+    "act_now": 1
+   }
   },
-  "cost_usd": 0.0,
+  "cost_usd": 0.0017,
   "errors": []
  },
- "last_success_at": "2026-12-17T18:03:22.085592+00:00",
+ "last_success_at": "2026-12-17T18:22:32.369928+00:00",
  "inbox": [
+  "evt-lovable-c033edde",
   "evt-replit-4f28fadd",
   "evt-claude-code-1a34b7bb",
   "evt-codex-ccc05fdc",

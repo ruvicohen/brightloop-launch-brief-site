@@ -1,5 +1,69 @@
 [
  {
+  "id": "evt-lovable-c033edde",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable now lets you vibe-code native iOS and Android apps",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.7,
+  "impact": "high",
+  "relevance": "medium",
+  "status": "act_now",
+  "action": "Read the source for \"Lovable now lets you vibe-code native iOS and Android apps\", then decide today whether Brightloop should respond.",
+  "why": "One report: techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/ (press, Thu 17 Dec 20:09 IL). No official source among them. First collected 2026-12-17T18:22:20Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-17T18:09:35Z",
+  "reported_local": "Thu 17 Dec 20:09 IL",
+  "first_seen_at": "2026-12-17T18:22:20.594230+00:00",
+  "last_updated_at": "2026-12-17T18:22:20.594230+00:00",
+  "field_sources": {
+   "event_type": "rule",
+   "impact": "llm"
+  },
+  "skip_reason": null,
+  "rules": "0e9634d3b7f1",
+  "evidence": [
+   {
+    "id": "press:https://techcrunch.com/?p=3200528#lovable",
+    "source": "techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+    "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+    "ts_original": "2026-12-17T18:09:35+00:00",
+    "ts_utc": "2026-12-17T18:09:35Z",
+    "ts_precision": "exact",
+    "collected_at": "2026-12-17T18:22:20Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "press",
+    "origin_key": "techcrunch.com",
+    "independent": true,
+    "quote": "Lovable now lets you vibe-code native iOS and Android apps\nThe AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores."
+   }
+  ],
+  "lead": {
+   "order": "unofficial_only",
+   "unofficial_at": "2026-12-17T18:09:35Z",
+   "unofficial_source": "techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+   "official_at": null,
+   "minutes_before_official": null
+  },
+  "release_stage": null,
+  "date_note": null,
+  "interpretation": [
+   "impact"
+  ],
+  "related": [],
+  "touches": [
+   "mobile",
+   "ios",
+   "android"
+  ]
+ },
+ {
   "id": "evt-lovable-00198783",
   "competitor": "Lovable",
   "product": null,
