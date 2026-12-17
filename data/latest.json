@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-17T09:51:56.211497+00:00",
+ "generated_at": "2026-12-17T10:59:31.683080+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261217T095156211896Z",
+  "id": "live-20261217T105931683719Z",
   "trigger": "manual",
   "mode": "live",
   "decisions": "rules-only",
-  "started_at": "2026-12-17T09:51:56.211896+00:00",
-  "finished_at": "2026-12-17T09:52:01.537349+00:00",
+  "started_at": "2026-12-17T10:59:31.683719+00:00",
+  "finished_at": "2026-12-17T10:59:39.347929+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -18,13 +18,13 @@
     "shown": 0
    },
    "Codex": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 14,
     "considered": 14,
     "shown": 0
    },
    "Lovable": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 35,
     "considered": 35,
     "shown": 2
@@ -72,7 +72,7 @@
     "shown": 0
    },
    "TestingCatalog": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 5,
     "considered": 2,
     "shown": 2
@@ -84,19 +84,19 @@
     "shown": 0
    },
    "TechCrunch": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 0,
     "considered": 0,
     "shown": 0
    },
    "TechCrunch by competitor": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 1,
     "considered": 0,
     "shown": 0
    },
    "The Verge": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -111,7 +111,7 @@
   "cost_usd": 0.0,
   "errors": []
  },
- "last_success_at": "2026-12-17T09:52:01.537349+00:00",
+ "last_success_at": "2026-12-17T10:59:39.347929+00:00",
  "inbox": [
   "evt-claude-code-1a34b7bb",
   "evt-codex-ccc05fdc",

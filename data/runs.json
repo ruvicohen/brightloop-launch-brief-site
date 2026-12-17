@@ -1,5 +1,114 @@
 [
  {
+  "id": "live-20261217T105931683719Z",
+  "trigger": "manual",
+  "mode": "live",
+  "decisions": "rules-only",
+  "started_at": "2026-12-17T10:59:31.683719+00:00",
+  "finished_at": "2026-12-17T10:59:39.347929+00:00",
+  "outcome": "ok",
+  "sources": {
+   "Claude Code": {
+    "status": "unchanged",
+    "signals": 12,
+    "considered": 12,
+    "shown": 0
+   },
+   "Codex": {
+    "status": "unchanged",
+    "signals": 14,
+    "considered": 14,
+    "shown": 0
+   },
+   "Lovable": {
+    "status": "unchanged",
+    "signals": 35,
+    "considered": 35,
+    "shown": 2
+   },
+   "Bolt": {
+    "status": "unchanged",
+    "signals": 6,
+    "considered": 6,
+    "shown": 3
+   },
+   "Replit": {
+    "status": "unchanged",
+    "signals": 8,
+    "considered": 8,
+    "shown": 1
+   },
+   "v0": {
+    "status": "unchanged",
+    "signals": 0,
+    "considered": 0,
+    "shown": 0
+   },
+   "Lovable blog": {
+    "status": "unchanged",
+    "signals": 5,
+    "considered": 1,
+    "shown": 0
+   },
+   "Replit blog": {
+    "status": "unchanged",
+    "signals": 3,
+    "considered": 2,
+    "shown": 0
+   },
+   "OpenAI news": {
+    "status": "changed",
+    "signals": 0,
+    "considered": 0,
+    "shown": 0
+   },
+   "Vercel blog": {
+    "status": "unchanged",
+    "signals": 0,
+    "considered": 0,
+    "shown": 0
+   },
+   "TestingCatalog": {
+    "status": "changed",
+    "signals": 5,
+    "considered": 2,
+    "shown": 2
+   },
+   "Hacker News": {
+    "status": "changed",
+    "signals": 6,
+    "considered": 5,
+    "shown": 0
+   },
+   "TechCrunch": {
+    "status": "unchanged",
+    "signals": 0,
+    "considered": 0,
+    "shown": 0
+   },
+   "TechCrunch by competitor": {
+    "status": "unchanged",
+    "signals": 1,
+    "considered": 0,
+    "shown": 0
+   },
+   "The Verge": {
+    "status": "changed",
+    "signals": 0,
+    "considered": 0,
+    "shown": 0
+   }
+  },
+  "counts": {
+   "signals": 85,
+   "items": 0,
+   "skipped": 85,
+   "events_by_status": {}
+  },
+  "cost_usd": 0.0,
+  "errors": []
+ },
+ {
   "id": "live-20261217T095156211896Z",
   "trigger": "manual",
   "mode": "live",
