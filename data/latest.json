@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-17T15:42:59.766230+00:00",
+ "generated_at": "2026-12-17T16:22:21.748427+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261217T154259766636Z",
-  "trigger": "manual",
+  "id": "live-20261217T162221748999Z",
+  "trigger": "timer",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-17T15:42:59.766636+00:00",
-  "finished_at": "2026-12-17T15:43:20.460148+00:00",
+  "started_at": "2026-12-17T16:22:21.748999+00:00",
+  "finished_at": "2026-12-17T16:22:40.662250+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 12,
     "complete": 1.0,
     "considered": 12,
@@ -26,10 +26,10 @@
     "shown": 0
    },
    "Lovable": {
-    "status": "unchanged",
-    "signals": 35,
+    "status": "changed",
+    "signals": 36,
     "complete": 1.0,
-    "considered": 35,
+    "considered": 36,
     "shown": 2
    },
    "Bolt": {
@@ -47,7 +47,7 @@
     "shown": 0
    },
    "v0": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -67,7 +67,7 @@
     "shown": 2
    },
    "OpenAI news": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -79,7 +79,7 @@
     "shown": 0
    },
    "TestingCatalog": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 5,
     "complete": 1.0,
     "considered": 2,
@@ -93,7 +93,7 @@
     "shown": 0
    },
    "TechCrunch": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -113,17 +113,19 @@
    }
   },
   "counts": {
-   "signals": 85,
+   "signals": 86,
    "items": 0,
-   "skipped": 85,
-   "events_by_status": {}
+   "skipped": 86,
+   "events_by_status": {
+    "routine": 1
+   }
   },
-  "cost_usd": 0.0376,
+  "cost_usd": 0.039,
   "errors": [
-   "the model was not asked or gave no answer for 41 reports (limit of 40 questions a run); the rules decided"
+   "the model was not asked or gave no answer for 21 reports (limit of 40 questions a run); the rules decided"
   ]
  },
- "last_success_at": "2026-12-17T15:43:20.460148+00:00",
+ "last_success_at": "2026-12-17T16:22:40.662250+00:00",
  "inbox": [
   "evt-replit-4f28fadd",
   "evt-claude-code-1a34b7bb",
@@ -136,7 +138,7 @@
   "evt-lovable-89c363e3"
  ],
  "filtered": {
-  "rumour": 5,
-  "routine": 95
+  "routine": 96,
+  "rumour": 5
  }
 }

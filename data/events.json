@@ -1,5 +1,65 @@
 [
  {
+  "id": "evt-lovable-00198783",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Extended-retention models are enabled in Enterprise workspaces",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "low",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Thu 17 Dec 18:08 IL). First collected 2026-12-17T16:22:21Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-17T16:08:27Z",
+  "reported_local": "Thu 17 Dec 18:08 IL",
+  "first_seen_at": "2026-12-17T16:22:21.748427+00:00",
+  "last_updated_at": "2026-12-17T16:22:21.748427+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
+  "rules": "0e9634d3b7f1",
+  "evidence": [
+   {
+    "id": "lovable:3e92cb3c0668bb44#extended-retention-models-are-enabled-in-enterprise-workspaces",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-17-2026",
+    "ts_original": "Thu, 17 Dec 2026 16:08:27 GMT",
+    "ts_utc": "2026-12-17T16:08:27Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-17T16:22:21Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "official",
+    "origin_key": "official:lovable",
+    "independent": true,
+    "quote": "Extended-retention models are enabled in Enterprise workspaces\nLovable has enabled Extended-retention models in Enterprise workspaces where no admin or owner had chosen a value. These workspaces can now use some of Lovable's most capable models, both while Lovable builds your projects and in the AI "
+   }
+  ],
+  "lead": {
+   "order": "official_only",
+   "unofficial_at": null,
+   "unofficial_source": null,
+   "official_at": "2026-12-17T16:08:27Z",
+   "minutes_before_official": null
+  },
+  "release_stage": null,
+  "date_note": null,
+  "interpretation": [],
+  "related": [],
+  "touches": [
+   "models",
+   "enterprise"
+  ]
+ },
+ {
   "id": "evt-codex-d67437f0",
   "competitor": "Codex",
   "product": "Codex",
