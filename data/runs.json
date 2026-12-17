@@ -1,5 +1,130 @@
 [
  {
+  "id": "live-20261217T222220901434Z",
+  "trigger": "timer",
+  "mode": "live",
+  "decisions": "rules-llm-raises",
+  "started_at": "2026-12-17T22:22:20.901434+00:00",
+  "finished_at": "2026-12-17T22:22:45.765691+00:00",
+  "outcome": "ok",
+  "sources": {
+   "Claude Code": {
+    "status": "unchanged",
+    "signals": 12,
+    "complete": 1.0,
+    "considered": 12,
+    "shown": 0
+   },
+   "Codex": {
+    "status": "unchanged",
+    "signals": 14,
+    "complete": 1.0,
+    "considered": 14,
+    "shown": 3
+   },
+   "Lovable": {
+    "status": "changed",
+    "signals": 48,
+    "complete": 1.0,
+    "considered": 48,
+    "shown": 3
+   },
+   "Bolt": {
+    "status": "unchanged",
+    "signals": 6,
+    "complete": 1.0,
+    "considered": 6,
+    "shown": 2
+   },
+   "Replit": {
+    "status": "unchanged",
+    "signals": 8,
+    "complete": 1.0,
+    "considered": 8,
+    "shown": 0
+   },
+   "v0": {
+    "status": "changed",
+    "signals": 0,
+    "considered": 0,
+    "shown": 0
+   },
+   "Lovable blog": {
+    "status": "unchanged",
+    "signals": 5,
+    "complete": 1.0,
+    "considered": 1,
+    "shown": 0
+   },
+   "Replit blog": {
+    "status": "unchanged",
+    "signals": 3,
+    "complete": 1.0,
+    "considered": 2,
+    "shown": 2
+   },
+   "OpenAI news": {
+    "status": "changed",
+    "signals": 0,
+    "considered": 0,
+    "shown": 0
+   },
+   "Vercel blog": {
+    "status": "changed",
+    "signals": 0,
+    "considered": 0,
+    "shown": 0
+   },
+   "TestingCatalog": {
+    "status": "unchanged",
+    "signals": 5,
+    "complete": 1.0,
+    "considered": 2,
+    "shown": 2
+   },
+   "Hacker News": {
+    "status": "changed",
+    "signals": 7,
+    "complete": 1.0,
+    "considered": 6,
+    "shown": 0
+   },
+   "TechCrunch": {
+    "status": "changed",
+    "signals": 1,
+    "complete": 1.0,
+    "considered": 1,
+    "shown": 1
+   },
+   "TechCrunch by competitor": {
+    "status": "unchanged",
+    "signals": 1,
+    "complete": 1.0,
+    "considered": 0,
+    "shown": 0
+   },
+   "The Verge": {
+    "status": "unchanged",
+    "signals": 0,
+    "considered": 0,
+    "shown": 0
+   }
+  },
+  "counts": {
+   "signals": 100,
+   "items": 2,
+   "skipped": 98,
+   "events_by_status": {
+    "act_now": 2,
+    "routine": 13
+   }
+  },
+  "cost_usd": 0.142333,
+  "errors": [
+   "the model was not asked or gave no answer for 62 reports (older ones, at most 20 a run; the next runs go on); the rules decided"
+  ]
+ },
+ {
   "id": "live-20261217T220518467363Z",
   "trigger": "manual",
   "mode": "live",
