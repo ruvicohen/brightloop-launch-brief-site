@@ -1,8 +1,8 @@
 # Launch brief for Noa
 
-Last good update: Fri 18 Dec 2026, 01:23 (Israel time).
+Last good update: Fri 18 Dec 2026, 01:25 (Israel time).
 
-Do not rely on this page after Fri 18 Dec 2026, 03:23. Then check the sources: [Claude Code](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md), [Codex](https://learn.chatgpt.com/docs/changelog), [Lovable](https://docs.lovable.dev/changelog), [Bolt](https://support.bolt.new/release-notes), [Replit](https://docs.replit.com/updates), [v0](https://v0.app/changelog).
+Do not rely on this page after Fri 18 Dec 2026, 03:25. Then check the sources: [Claude Code](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md), [Codex](https://learn.chatgpt.com/docs/changelog), [Lovable](https://docs.lovable.dev/changelog), [Bolt](https://support.bolt.new/release-notes), [Replit](https://docs.replit.com/updates), [v0](https://v0.app/changelog).
 
 ## Act now
 
@@ -45,6 +45,9 @@ Do not rely on this page after Fri 18 Dec 2026, 03:23. Then check the sources: [
 - **Claude Code 2.1.345: Added a way to resume workflows that failed or that you stopped: press \`p\` in \`/workflows\`** (Thu 10 Dec 21:01 IL)
   - Next: Add "Claude Code 2.1.345: Added a way to resume workflows that failed or that you stopped: press \`p\` in \`/workflows\`" to this week's competitor notes.
   - Confidence 90%, impact low, relevance medium. Source: [github.​com/anthropics/claude-code/blob/main/CHANGELOG.​md](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21345)
+- **Replit: Connect Microsoft 365 context with Work IQ** (Fri 11 Dec (day only))
+  - Next: Add "Replit: Connect Microsoft 365 context with Work IQ" to this week's competitor notes.
+  - Confidence 90%, impact high, relevance high. Source: [docs.​replit.​com/updates/2026/12/11/changelog](https://docs.replit.com/updates/2026/12/11/changelog#connect-microsoft-365-context-with-work-iq)
 
 ## Unconfirmed: check before using
 
@@ -55,4 +58,4 @@ Do not rely on this page after Fri 18 Dec 2026, 03:23. Then check the sources: [
   - Next: Check the Codex changelog (https://learn.chatgpt.com/docs/changelog) for "Codex: OpenAI prepares model preview waitlist under Trusted Access" before using it. Do not post about it yet.
   - Confidence 40%, impact unverified, relevance medium. Source: [www.​testingcatalog.​com/openai-prepares-model-preview-waitlist-under-trusted-access/](https://www.testingcatalog.com/openai-prepares-model-preview-waitlist-under-trusted-access/)
 
-Not shown from the last 7 days: 108 routine, 5 rumour.
+Not shown from the last 7 days: 107 routine, 5 rumour.

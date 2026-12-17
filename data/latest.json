@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-17T23:22:47.915292+00:00",
+ "generated_at": "2026-12-17T23:25:20.693993+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261217T232247915757Z",
-  "trigger": "timer",
+  "id": "live-20261217T232520694452Z",
+  "trigger": "manual",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-17T23:22:47.915757+00:00",
-  "finished_at": "2026-12-17T23:23:00.390101+00:00",
+  "started_at": "2026-12-17T23:25:20.694452+00:00",
+  "finished_at": "2026-12-17T23:25:35.312001+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -44,7 +44,7 @@
     "signals": 8,
     "complete": 1.0,
     "considered": 8,
-    "shown": 0
+    "shown": 1
    },
    "v0": {
     "status": "unchanged",
@@ -67,7 +67,7 @@
     "shown": 2
    },
    "OpenAI news": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -100,7 +100,7 @@
     "shown": 1
    },
    "TechCrunch by competitor": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -119,12 +119,12 @@
    "events": 0,
    "events_by_status": {}
   },
-  "cost_usd": 0.0632,
+  "cost_usd": 0.0641,
   "errors": [
-   "the model was not asked or gave no answer for 24 reports (older ones, at most 20 a run; the next runs go on); the rules decided"
+   "the model was not asked or gave no answer for 4 reports (older ones, at most 20 a run; the next runs go on); the rules decided"
   ]
  },
- "last_success_at": "2026-12-17T23:23:00.390101+00:00",
+ "last_success_at": "2026-12-17T23:25:35.312001+00:00",
  "inbox": [
   "evt-lovable-c67c12e3",
   "evt-lovable-c033edde",
@@ -139,10 +139,11 @@
   "evt-bolt-84c4cebf",
   "evt-claude-code-ea8c780f",
   "evt-codex-52875e8f",
-  "evt-lovable-89c363e3"
+  "evt-lovable-89c363e3",
+  "evt-replit-09448cfa"
  ],
  "filtered": {
-  "routine": 108,
+  "routine": 107,
   "rumour": 5
  },
  "saved": {},
