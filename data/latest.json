@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-17T22:22:20.900971+00:00",
+ "generated_at": "2026-12-17T23:12:02.622907+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261217T222220901434Z",
-  "trigger": "timer",
+  "id": "live-20261217T231202623200Z",
+  "trigger": "manual",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-17T22:22:20.901434+00:00",
-  "finished_at": "2026-12-17T22:22:45.765691+00:00",
+  "started_at": "2026-12-17T23:12:02.623200+00:00",
+  "finished_at": "2026-12-17T23:12:28.070642+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -16,24 +16,24 @@
     "signals": 12,
     "complete": 1.0,
     "considered": 12,
-    "shown": 0
+    "shown": 1
    },
    "Codex": {
-    "status": "unchanged",
-    "signals": 14,
+    "status": "changed",
+    "signals": 15,
     "complete": 1.0,
-    "considered": 14,
+    "considered": 15,
     "shown": 3
    },
    "Lovable": {
     "status": "changed",
-    "signals": 48,
+    "signals": 51,
     "complete": 1.0,
-    "considered": 48,
-    "shown": 3
+    "considered": 51,
+    "shown": 4
    },
    "Bolt": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 6,
     "complete": 1.0,
     "considered": 6,
@@ -47,17 +47,17 @@
     "shown": 0
    },
    "v0": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 0,
     "considered": 0,
     "shown": 0
    },
    "Lovable blog": {
-    "status": "unchanged",
-    "signals": 5,
+    "status": "changed",
+    "signals": 6,
     "complete": 1.0,
-    "considered": 1,
-    "shown": 0
+    "considered": 2,
+    "shown": 1
    },
    "Replit blog": {
     "status": "unchanged",
@@ -73,7 +73,7 @@
     "shown": 0
    },
    "Vercel blog": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -101,8 +101,7 @@
    },
    "TechCrunch by competitor": {
     "status": "unchanged",
-    "signals": 1,
-    "complete": 1.0,
+    "signals": 0,
     "considered": 0,
     "shown": 0
    },
@@ -114,21 +113,24 @@
    }
   },
   "counts": {
-   "signals": 100,
-   "items": 2,
-   "skipped": 98,
+   "signals": 105,
+   "items": 1,
+   "skipped": 104,
+   "events": 11,
    "events_by_status": {
-    "act_now": 2,
-    "routine": 13
+    "act_now": 1,
+    "routine": 9,
+    "this_week": 1
    }
   },
-  "cost_usd": 0.142333,
+  "cost_usd": 0.091839,
   "errors": [
-   "the model was not asked or gave no answer for 62 reports (older ones, at most 20 a run; the next runs go on); the rules decided"
+   "the model was not asked or gave no answer for 44 reports (older ones, at most 20 a run; the next runs go on); the rules decided"
   ]
  },
- "last_success_at": "2026-12-17T22:22:45.765691+00:00",
+ "last_success_at": "2026-12-17T23:12:28.070642+00:00",
  "inbox": [
+  "evt-lovable-c67c12e3",
   "evt-lovable-c033edde",
   "evt-lovable-ee12d7ce",
   "evt-replit-4f28fadd",
@@ -139,11 +141,14 @@
   "evt-replit-d450dbdf",
   "evt-bolt-2bba801e",
   "evt-bolt-84c4cebf",
+  "evt-claude-code-ea8c780f",
   "evt-codex-52875e8f",
   "evt-lovable-89c363e3"
  ],
  "filtered": {
-  "routine": 106,
+  "routine": 108,
   "rumour": 5
- }
+ },
+ "saved": {},
+ "hidden": {}
 }
