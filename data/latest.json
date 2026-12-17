@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-17T14:45:02.355160+00:00",
+ "generated_at": "2026-12-17T15:22:21.525861+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261217T144502355648Z",
-  "trigger": "manual",
+  "id": "live-20261217T152221526248Z",
+  "trigger": "timer",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-17T14:45:02.355648+00:00",
-  "finished_at": "2026-12-17T14:45:27.306001+00:00",
+  "started_at": "2026-12-17T15:22:21.526248+00:00",
+  "finished_at": "2026-12-17T15:22:37.926428+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -26,7 +26,7 @@
     "shown": 0
    },
    "Lovable": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 35,
     "complete": 1.0,
     "considered": 35,
@@ -106,7 +106,7 @@
     "shown": 0
    },
    "The Verge": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -118,12 +118,12 @@
    "skipped": 85,
    "events_by_status": {}
   },
-  "cost_usd": 0.0483,
+  "cost_usd": 0.0678,
   "errors": [
-   "the model was not asked or gave no answer for 81 reports (limit of 40 questions a run); the rules decided"
+   "the model was not asked or gave no answer for 61 reports (limit of 40 questions a run); the rules decided"
   ]
  },
- "last_success_at": "2026-12-17T14:45:27.306001+00:00",
+ "last_success_at": "2026-12-17T15:22:37.926428+00:00",
  "inbox": [
   "evt-replit-4f28fadd",
   "evt-claude-code-1a34b7bb",
