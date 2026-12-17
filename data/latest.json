@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-17T23:12:02.622907+00:00",
+ "generated_at": "2026-12-17T23:22:47.915292+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261217T231202623200Z",
-  "trigger": "manual",
+  "id": "live-20261217T232247915757Z",
+  "trigger": "timer",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-17T23:12:02.623200+00:00",
-  "finished_at": "2026-12-17T23:12:28.070642+00:00",
+  "started_at": "2026-12-17T23:22:47.915757+00:00",
+  "finished_at": "2026-12-17T23:23:00.390101+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -19,21 +19,21 @@
     "shown": 1
    },
    "Codex": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 15,
     "complete": 1.0,
     "considered": 15,
     "shown": 3
    },
    "Lovable": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 51,
     "complete": 1.0,
     "considered": 51,
     "shown": 4
    },
    "Bolt": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 6,
     "complete": 1.0,
     "considered": 6,
@@ -53,7 +53,7 @@
     "shown": 0
    },
    "Lovable blog": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 6,
     "complete": 1.0,
     "considered": 2,
@@ -67,7 +67,7 @@
     "shown": 2
    },
    "OpenAI news": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -100,7 +100,7 @@
     "shown": 1
    },
    "TechCrunch by competitor": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -114,21 +114,17 @@
   },
   "counts": {
    "signals": 105,
-   "items": 1,
-   "skipped": 104,
-   "events": 11,
-   "events_by_status": {
-    "act_now": 1,
-    "routine": 9,
-    "this_week": 1
-   }
+   "items": 0,
+   "skipped": 105,
+   "events": 0,
+   "events_by_status": {}
   },
-  "cost_usd": 0.091839,
+  "cost_usd": 0.0632,
   "errors": [
-   "the model was not asked or gave no answer for 44 reports (older ones, at most 20 a run; the next runs go on); the rules decided"
+   "the model was not asked or gave no answer for 24 reports (older ones, at most 20 a run; the next runs go on); the rules decided"
   ]
  },
- "last_success_at": "2026-12-17T23:12:28.070642+00:00",
+ "last_success_at": "2026-12-17T23:23:00.390101+00:00",
  "inbox": [
   "evt-lovable-c67c12e3",
   "evt-lovable-c033edde",

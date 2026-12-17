@@ -814,54 +814,33 @@
   "id": "evt-lovable-c033edde",
   "competitor": "Lovable",
   "product": null,
-  "title": "You can now build native iPhone and Android apps with Lovable, in a new project or in a project you already have",
+  "title": "Create native mobile apps with Lovable",
   "summary": null,
-  "event_type": "feature",
-  "availability": "beta",
+  "event_type": "other",
+  "availability": "unknown",
   "capabilities": [],
-  "affected_plans": [
-   "all"
-  ],
+  "affected_plans": [],
   "integrations": [],
   "target_audience": null,
   "confidence": 0.9,
   "impact": "high",
   "relevance": "high",
   "status": "act_now",
-  "action": "Read the source for \"You can now build native iPhone and Android apps with Lovable, in a new project or in a project you already have\", then decide today whether Brightloop should respond.",
-  "why": "3 reports merged: docs.lovable.dev/changelog (official, Fri 18 Dec 00:06 IL); lovable.dev/blog/native-mobile-apps-in-lovable (official, Thu 17 Dec 16:00 IL); techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/ (press, Thu 17 Dec 20:09 IL). They come from 2 independent origins; copies add no weight. First collected 2026-12-17T18:22:20Z. Compared with stored events and this run's reports by text and time rules.",
+  "action": "Read the source for \"Create native mobile apps with Lovable\", then decide today whether Brightloop should respond.",
+  "why": "3 reports merged: lovable.dev/blog/native-mobile-apps-in-lovable (official, Thu 17 Dec 16:00 IL); docs.lovable.dev/changelog (official, Fri 18 Dec 00:06 IL); techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/ (press, Thu 17 Dec 20:09 IL). They come from 2 independent origins; copies add no weight. First collected 2026-12-17T18:22:20Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-17T14:00:00Z",
   "reported_local": "Thu 17 Dec 16:00 IL",
   "first_seen_at": "2026-12-17T18:22:20.594230+00:00",
   "last_updated_at": "2026-12-17T22:22:20.900971+00:00",
   "field_sources": {
    "event_type": "rule",
-   "availability": "rule",
-   "affected_plans": "rule",
-   "impact": "llm"
+   "impact": "llm",
+   "relevance": "llm"
   },
   "skip_reason": null,
   "rules": "e84274e95437",
   "topic": "app",
   "evidence": [
-   {
-    "id": "lovable:3b557d8e99fca144#build-native-iphone-and-android-apps",
-    "source": "docs.lovable.dev/changelog",
-    "url": "https://docs.lovable.dev/changelog#dec-17-2026",
-    "ts_original": "Thu, 17 Dec 2026 22:06:49 GMT",
-    "ts_utc": "2026-12-17T22:06:49Z",
-    "ts_precision": "exact-publish-time",
-    "collected_at": "2026-12-17T22:22:20Z",
-    "flags": [
-     "joined_by_model",
-     "rule_group:ac531393"
-    ],
-    "previous_text": null,
-    "tier": "official",
-    "origin_key": "official:lovable",
-    "independent": true,
-    "quote": "You can now build native iPhone and Android apps with Lovable, in a new project or in a project you already have. Test it in cloud iPhone and Android simulators or on your own phone, then publish it to the App Store and Google Play. Building mobile apps is in beta.\nUntil December 31, 2026, Lovable g"
-   },
    {
     "id": "blog:https://lovable.dev/blog/native-mobile-apps-in-lovable",
     "source": "lovable.dev/blog/native-mobile-apps-in-lovable",
@@ -877,8 +856,26 @@
     "previous_text": null,
     "tier": "official",
     "origin_key": "official:lovable",
-    "independent": false,
+    "independent": true,
     "quote": "Create native mobile apps with Lovable\nCreate iOS and Android apps by chatting with Lovable, test them in cloud device previews or on your own phone, and send them to the App Store and Google Play."
+   },
+   {
+    "id": "lovable:3b557d8e99fca144#build-native-iphone-and-android-apps",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-17-2026",
+    "ts_original": "Thu, 17 Dec 2026 22:06:49 GMT",
+    "ts_utc": "2026-12-17T22:06:49Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-17T22:22:20Z",
+    "flags": [
+     "joined_by_model",
+     "rule_group:ac531393"
+    ],
+    "previous_text": null,
+    "tier": "official",
+    "origin_key": "official:lovable",
+    "independent": false,
+    "quote": "You can now build native iPhone and Android apps with Lovable, in a new project or in a project you already have. Test it in cloud iPhone and Android simulators or on your own phone, then publish it to the App Store and Google Play. Building mobile apps is in beta.\nUntil December 31, 2026, Lovable g"
    },
    {
     "id": "press:https://techcrunch.com/?p=3200528#lovable",
@@ -903,10 +900,11 @@
    "official_at": "2026-12-17T22:06:49Z",
    "minutes_before_official": null
   },
-  "release_stage": "gated_beta",
+  "release_stage": null,
   "date_note": null,
   "interpretation": [
-   "impact"
+   "impact",
+   "relevance"
   ],
   "related": []
  },
@@ -5444,7 +5442,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Fri 11 Dec 14:13 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -5453,11 +5451,12 @@
   "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
   "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
   "field_sources": {
-   "event_type": "rule"
+   "event_type": "rule",
+   "relevance": "llm"
   },
-  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
+  "skip_reason": "small release: feature, low relevance",
   "rules": "e84274e95437",
-  "topic": "app",
+  "topic": null,
   "evidence": [
    {
     "id": "lovable:50aee32fb1dd2062#redesigned-faster-lovable-mobile-app-on-android",
@@ -5484,7 +5483,9 @@
   },
   "release_stage": null,
   "date_note": null,
-  "interpretation": [],
+  "interpretation": [
+   "relevance"
+  ],
   "related": []
  },
  {
@@ -5579,7 +5580,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "low",
+  "relevance": "medium",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Wed 2 Dec 12:28 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -5588,11 +5589,12 @@
   "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
   "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
   "field_sources": {
-   "event_type": "rule"
+   "event_type": "rule",
+   "relevance": "llm"
   },
-  "skip_reason": "small release: integration, low relevance",
+  "skip_reason": "older than 7 days",
   "rules": "e84274e95437",
-  "topic": null,
+  "topic": "backend",
   "evidence": [
    {
     "id": "lovable:238ac205a8c62111#link-connectors-from-a-project-s-connectors-view",
@@ -5619,7 +5621,9 @@
   },
   "release_stage": null,
   "date_note": null,
-  "interpretation": [],
+  "interpretation": [
+   "relevance"
+  ],
   "related": []
  },
  {
@@ -5692,8 +5696,8 @@
   "integrations": [],
   "target_audience": null,
   "confidence": 0.9,
-  "impact": "low",
-  "relevance": "medium",
+  "impact": "high",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Fri 11 Dec 16:44 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -5702,11 +5706,13 @@
   "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
   "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
   "field_sources": {
-   "event_type": "rule"
+   "event_type": "rule",
+   "impact": "llm",
+   "relevance": "llm"
   },
-  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
+  "skip_reason": "lower priority: docs.lovable.dev already has 3 items this week",
   "rules": "e84274e95437",
-  "topic": "app",
+  "topic": null,
   "evidence": [
    {
     "id": "lovable:e34786f4b0c2b11d#let-lovable-browse-websites-for-you",
@@ -5733,7 +5739,10 @@
   },
   "release_stage": null,
   "date_note": null,
-  "interpretation": [],
+  "interpretation": [
+   "impact",
+   "relevance"
+  ],
   "related": []
  },
  {
@@ -5872,10 +5881,10 @@
   "integrations": [],
   "target_audience": null,
   "confidence": 0.9,
-  "impact": "medium",
+  "impact": "high",
   "relevance": "high",
-  "status": "this_week",
-  "action": "Add \"Lovable: Do marketing work from your AI client\" to this week's competitor notes.",
+  "status": "act_now",
+  "action": "Read the source for \"Lovable: Do marketing work from your AI client\", then decide today whether Brightloop should respond.",
   "why": "One report: docs.lovable.dev/changelog (official, Tue 15 Dec 08:45 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-15T06:45:55Z",
   "reported_local": "Tue 15 Dec 08:45 IL",
@@ -5883,7 +5892,8 @@
   "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
   "field_sources": {
    "event_type": "rule",
-   "capabilities": "rule"
+   "capabilities": "rule",
+   "impact": "llm"
   },
   "skip_reason": null,
   "rules": "e84274e95437",
@@ -5914,7 +5924,9 @@
   },
   "release_stage": null,
   "date_note": null,
-  "interpretation": [],
+  "interpretation": [
+   "impact"
+  ],
   "related": []
  },
  {
@@ -6465,7 +6477,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "low",
+  "relevance": "medium",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Wed 2 Dec 12:28 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -6475,11 +6487,12 @@
   "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
   "field_sources": {
    "event_type": "rule",
-   "affected_plans": "rule"
+   "affected_plans": "rule",
+   "relevance": "llm"
   },
-  "skip_reason": "small release: feature, low relevance",
+  "skip_reason": "older than 7 days",
   "rules": "e84274e95437",
-  "topic": null,
+  "topic": "hosting",
   "evidence": [
    {
     "id": "lovable:238ac205a8c62111#choose-organization-as-the-default-audience-for-new-apps",
@@ -6506,7 +6519,9 @@
   },
   "release_stage": null,
   "date_note": null,
-  "interpretation": [],
+  "interpretation": [
+   "relevance"
+  ],
   "related": []
  },
  {
