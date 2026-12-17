@@ -1,5 +1,81 @@
 [
  {
+  "id": "evt-claude-code-882abf2d",
+  "competitor": "Claude Code",
+  "product": "Claude Code",
+  "title": "Claude Code 2.1.352: Added `/code-review --stack` to review a branch and those it is stacked on in one run, with findings grouped by branch",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [
+   "Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as `mcp__github__create_pull_request(repo:acme*)`",
+   "Added `sandbox.network.allowLocalPorts` to let sandboxed commands on macOS connect to specific localhost ports",
+   "Added `OTEL_LOG_TOOL_NAMES` to log MCP, skill and plugin names, without tool inputs, in OpenTelemetry's tool, `skill_activated` and `plugin_loaded` events",
+   "Added Rust to the `/claude-api` skill: in Rust projects, Claude now uses the Anthropic SDK for Rust instead of suggesting cURL",
+   "Added a warning at startup when `CLAUDE_CONFIG_DIR` starts with `~`: it isn't expanded, so each project gets its own config folder",
+   "Fixed Claude in Chrome replacing a page you were filling in more often than before when you asked for another website after `/compact` (regression in 2.1.349)",
+   "Fixed `builtin: not found` lines in Bash output when `CLAUDE_CODE_SHELL` is a wrapper script that starts a plain `sh` (regression in 2.1.348)",
+   "Fixed npm updates replacing a working Claude Code with one that doesn't start when the download was cut off",
+   "Fixed headless, SDK and cloud sessions losing their earlier conversation on resume, for example after an empty message or a background job's report",
+   "Fixed a message being lost when you sent it after `/clear` while Claude was working"
+  ],
+  "affected_plans": [],
+  "integrations": [
+   "GitHub",
+   "Slack"
+  ],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "low",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: github.com/anthropics/claude-code/blob/main/CHANGELOG.md (official, Thu 17 Dec 17:32 IL). First collected 2026-12-17T19:22:21Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-17T15:32:57Z",
+  "reported_local": "Thu 17 Dec 17:32 IL",
+  "first_seen_at": "2026-12-17T19:22:21.273505+00:00",
+  "last_updated_at": "2026-12-17T19:22:21.273505+00:00",
+  "field_sources": {
+   "product": "rule",
+   "event_type": "rule",
+   "integrations": "rule",
+   "capabilities": "rule"
+  },
+  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
+  "rules": "0e9634d3b7f1",
+  "evidence": [
+   {
+    "id": "@anthropic-ai/claude-code@2.1.352",
+    "source": "github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+    "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21352",
+    "ts_original": "2026-12-17T15:32:57.374Z",
+    "ts_utc": "2026-12-17T15:32:57Z",
+    "ts_precision": "exact",
+    "collected_at": "2026-12-17T19:22:21Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "official",
+    "origin_key": "official:claude code",
+    "independent": true,
+    "quote": "Claude Code 2.1.352\n- Added `/code-review --stack` to review a branch and those it is stacked on in one run, with findings grouped by branch. With `--comment`, each finding goes to its own branch's pull request\n- Added support in settings files for deny and ask rules on one parameter of an MCP tool,"
+   }
+  ],
+  "lead": {
+   "order": "official_only",
+   "unofficial_at": null,
+   "unofficial_source": null,
+   "official_at": "2026-12-17T15:32:57Z",
+   "minutes_before_official": null
+  },
+  "release_stage": null,
+  "date_note": null,
+  "interpretation": [],
+  "related": [],
+  "touches": [
+   "mcp"
+  ]
+ },
+ {
   "id": "evt-lovable-c033edde",
   "competitor": "Lovable",
   "product": null,
