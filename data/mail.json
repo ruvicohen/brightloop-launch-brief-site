@@ -3,5 +3,5 @@
  "schedule": "08:00 mon,tue,wed,thu,sun",
  "last_sent_at": "2026-12-17T11:10:57.998724+00:00",
  "outcome": "not due",
- "service": ""
+ "service": "https://launch-brief-mcp.onrender.com"
 }
