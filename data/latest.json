@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-18T10:33:11.918970+00:00",
+ "generated_at": "2026-12-18T10:33:43.598692+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261218T103311919466Z",
+  "id": "live-20261218T103343599512Z",
   "trigger": "manual",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-18T10:33:11.919466+00:00",
-  "finished_at": "2026-12-18T10:33:20.181011+00:00",
+  "started_at": "2026-12-18T10:33:43.599512+00:00",
+  "finished_at": "2026-12-18T10:33:50.268541+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -47,7 +47,7 @@
     "shown": 1
    },
    "v0": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -67,13 +67,13 @@
     "shown": 2
    },
    "Bolt blog": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 0,
     "considered": 0,
     "shown": 0
    },
    "OpenAI news": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -92,7 +92,7 @@
     "shown": 2
    },
    "Hacker News": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 5,
     "complete": 1.0,
     "considered": 5,
@@ -128,7 +128,7 @@
   "cost_usd": 0.0,
   "errors": []
  },
- "last_success_at": "2026-12-18T10:33:20.181011+00:00",
+ "last_success_at": "2026-12-18T10:33:50.268541+00:00",
  "inbox": [
   "evt-lovable-c67c12e3",
   "evt-lovable-c033edde",
