@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-18T16:22:33.244592+00:00",
+ "generated_at": "2026-12-18T17:22:29.436848+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261218T162233244914Z",
+  "id": "live-20261218T172229437368Z",
   "trigger": "timer",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-18T16:22:33.244914+00:00",
-  "finished_at": "2026-12-18T16:22:40.999324+00:00",
+  "started_at": "2026-12-18T17:22:29.437368+00:00",
+  "finished_at": "2026-12-18T17:22:38.547798+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
     "status": "unchanged",
-    "signals": 12,
+    "signals": 11,
     "complete": 1.0,
-    "considered": 12,
+    "considered": 11,
     "shown": 0
    },
    "Codex": {
@@ -47,7 +47,7 @@
     "shown": 1
    },
    "v0": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -79,13 +79,13 @@
     "shown": 0
    },
    "Vercel blog": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
    },
    "TestingCatalog": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 5,
     "complete": 1.0,
     "considered": 2,
@@ -106,7 +106,7 @@
     "shown": 1
    },
    "TechCrunch by competitor": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -119,16 +119,16 @@
    }
   },
   "counts": {
-   "signals": 103,
+   "signals": 102,
    "items": 0,
-   "skipped": 103,
+   "skipped": 102,
    "events": 0,
    "events_by_status": {}
   },
   "cost_usd": 0.0,
   "errors": []
  },
- "last_success_at": "2026-12-18T16:22:40.999324+00:00",
+ "last_success_at": "2026-12-18T17:22:38.547798+00:00",
  "inbox": [
   "evt-lovable-c67c12e3",
   "evt-lovable-ee12d7ce",
@@ -181,5 +181,5 @@
   "to": 24,
   "every": 1
  },
- "next_run_at": "2026-12-18T17:22:00+00:00"
+ "next_run_at": "2026-12-18T18:22:00+00:00"
 }
