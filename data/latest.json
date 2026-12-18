@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-18T10:33:43.598692+00:00",
+ "generated_at": "2026-12-18T11:22:24.680860+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261218T103343599512Z",
-  "trigger": "manual",
+  "id": "live-20261218T112224681342Z",
+  "trigger": "timer",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-18T10:33:43.599512+00:00",
-  "finished_at": "2026-12-18T10:33:50.268541+00:00",
+  "started_at": "2026-12-18T11:22:24.681342+00:00",
+  "finished_at": "2026-12-18T11:22:30.355883+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -47,7 +47,7 @@
     "shown": 1
    },
    "v0": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -92,7 +92,7 @@
     "shown": 2
    },
    "Hacker News": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 5,
     "complete": 1.0,
     "considered": 5,
@@ -106,7 +106,7 @@
     "shown": 1
    },
    "TechCrunch by competitor": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -128,10 +128,9 @@
   "cost_usd": 0.0,
   "errors": []
  },
- "last_success_at": "2026-12-18T10:33:50.268541+00:00",
+ "last_success_at": "2026-12-18T11:22:30.355883+00:00",
  "inbox": [
   "evt-lovable-c67c12e3",
-  "evt-lovable-c033edde",
   "evt-lovable-ee12d7ce",
   "evt-replit-4f28fadd",
   "evt-claude-code-1a34b7bb",
@@ -148,10 +147,14 @@
  ],
  "filtered": {
   "routine": 107,
+  "not_relevant": 1,
   "rumour": 5
  },
  "saved": {
-  "evt-replit-4f28fadd": "2026-12-18T09:36:24+00:00"
+  "evt-codex-0e6012fd": "2026-12-18T10:56:45+00:00",
+  "evt-codex-52875e8f": "2026-12-18T10:56:48+00:00"
  },
- "hidden": {}
+ "hidden": {
+  "evt-lovable-c033edde": "2026-12-18T10:41:26+00:00"
+ }
 }

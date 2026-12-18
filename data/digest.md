@@ -1,14 +1,11 @@
 # Launch brief for Noa
 
-Last good update: Fri 18 Dec 2026, 12:33 (Israel time).
+Last good update: Fri 18 Dec 2026, 13:22 (Israel time).
 
-Do not rely on this page after Fri 18 Dec 2026, 14:33. Then check the sources: [Claude Code](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md), [Codex](https://learn.chatgpt.com/docs/changelog), [Lovable](https://docs.lovable.dev/changelog), [Bolt](https://support.bolt.new/release-notes), [Replit](https://docs.replit.com/updates), [v0](https://v0.app/changelog).
+Do not rely on this page after Fri 18 Dec 2026, 15:22. Then check the sources: [Claude Code](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md), [Codex](https://learn.chatgpt.com/docs/changelog), [Lovable](https://docs.lovable.dev/changelog), [Bolt](https://support.bolt.new/release-notes), [Replit](https://docs.replit.com/updates), [v0](https://v0.app/changelog).
 
 ## Act now
 
-- **Create native mobile apps with Lovable** (Thu 17 Dec 16:00 IL)
-  - Next: Read the source for "Create native mobile apps with Lovable", then decide today whether Brightloop should respond.
-  - Confidence 90%, impact high, relevance high. Source: [lovable.​dev/blog/native-mobile-apps-in-lovable](https://lovable.dev/blog/native-mobile-apps-in-lovable), [docs.​lovable.​dev/changelog](https://docs.lovable.dev/changelog#dec-17-2026), [techcrunch.​com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/](https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/)
 - **Replit Cloud Agents now keep your apps safe with OpenAI Daybreak Trusted Access** (Thu 17 Dec 18:00 IL)
   - Next: Read the source for "Replit Cloud Agents now keep your apps safe with OpenAI Daybreak Trusted Access", then decide today whether Brightloop should respond.
   - Confidence 90%, impact high, relevance high. Source: [replit.​com/blog/openai-daybreak-early-access](https://replit.com/blog/openai-daybreak-early-access)
@@ -58,4 +55,4 @@ Do not rely on this page after Fri 18 Dec 2026, 14:33. Then check the sources: [
   - Next: Check the Codex changelog (https://learn.chatgpt.com/docs/changelog) for "Codex: OpenAI prepares model preview waitlist under Trusted Access" before using it. Do not post about it yet.
   - Confidence 40%, impact unverified, relevance medium. Source: [www.​testingcatalog.​com/openai-prepares-model-preview-waitlist-under-trusted-access/](https://www.testingcatalog.com/openai-prepares-model-preview-waitlist-under-trusted-access/)
 
-Not shown from the last 7 days: 107 routine, 5 rumour.
+Not shown from the last 7 days: 107 routine, 1 not relevant, 5 rumour.
