@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-18T12:22:26.334807+00:00",
+ "generated_at": "2026-12-18T12:37:22.991921+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261218T122226335494Z",
-  "trigger": "timer",
+  "id": "live-20261218T123722992332Z",
+  "trigger": "manual",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-18T12:22:26.335494+00:00",
-  "finished_at": "2026-12-18T12:22:33.129175+00:00",
+  "started_at": "2026-12-18T12:37:22.992332+00:00",
+  "finished_at": "2026-12-18T12:37:29.505790+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -128,7 +128,7 @@
   "cost_usd": 0.0,
   "errors": []
  },
- "last_success_at": "2026-12-18T12:22:33.129175+00:00",
+ "last_success_at": "2026-12-18T12:37:29.505790+00:00",
  "inbox": [
   "evt-lovable-c67c12e3",
   "evt-lovable-ee12d7ce",
@@ -158,81 +158,12 @@
   "evt-lovable-c033edde": "2026-12-18T10:41:26+00:00"
  },
  "paused": {},
- "competitors": {
-  "Replit": {
-   "products": [
-    "Agent",
-    "Assistant",
-    "Deployments",
-    "Database"
-   ],
-   "plans": [
-    "Free",
-    "Starter",
-    "Core",
-    "Pro",
-    "Teams",
-    "Enterprise"
-   ]
-  },
-  "Bolt": {
-   "products": [
-    "Bolt Cloud",
-    "Bolt Database"
-   ],
-   "plans": [
-    "Free",
-    "Pro",
-    "Teams",
-    "Enterprise"
-   ]
-  },
-  "Lovable": {
-   "products": [
-    "Lovable Cloud",
-    "Lovable AI"
-   ],
-   "plans": [
-    "Free",
-    "Pro",
-    "Business",
-    "Enterprise"
-   ]
-  },
-  "v0": {
-   "products": [
-    "v0 Platform API"
-   ],
-   "plans": [
-    "Free",
-    "Premium",
-    "Team",
-    "Enterprise"
-   ]
-  },
-  "Claude Code": {
-   "products": [
-    "Claude Code"
-   ],
-   "plans": [
-    "Pro",
-    "Max",
-    "Team",
-    "Enterprise"
-   ]
-  },
-  "Codex": {
-   "products": [
-    "Codex CLI",
-    "Codex"
-   ],
-   "plans": [
-    "Plus",
-    "Pro",
-    "Business",
-    "Edu",
-    "Enterprise"
-   ]
-  }
- }
+ "competitors": [
+  "Replit",
+  "Bolt",
+  "Lovable",
+  "v0",
+  "Claude Code",
+  "Codex"
+ ]
 }
