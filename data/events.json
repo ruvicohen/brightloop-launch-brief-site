@@ -29,7 +29,7 @@
   "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
-  "why": "One report: learn.chatgpt.com/docs/changelog (official, Fri 18 Dec 01:07 IL). First collected 2026-12-17T23:12:02Z. Compared with the other reports in this input by text and time rules.",
+  "why": "One report: learn.chatgpt.com/docs/changelog (official, Fri 18 Dec 01:07 IL). First collected 2026-12-17T23:12:02Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-17T23:07:06Z",
   "reported_local": "Fri 18 Dec 01:07 IL",
   "first_seen_at": "2026-12-17T23:12:02.622907+00:00",
@@ -41,7 +41,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -92,7 +92,7 @@
   "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
-  "why": "One report: docs.lovable.dev/changelog (official, Fri 18 Dec 00:06 IL). First collected 2026-12-17T23:12:02Z. Compared with the other reports in this input by text and time rules.",
+  "why": "One report: docs.lovable.dev/changelog (official, Fri 18 Dec 00:06 IL). First collected 2026-12-17T23:12:02Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-17T22:06:49Z",
   "reported_local": "Fri 18 Dec 00:06 IL",
   "first_seen_at": "2026-12-17T23:12:02.622907+00:00",
@@ -103,7 +103,7 @@
    "relevance": "llm"
   },
   "skip_reason": "lower priority: docs.lovable.dev already has 3 items this week",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -157,7 +157,7 @@
   "relevance": "medium",
   "status": "routine",
   "action": "No action needed.",
-  "why": "One report: docs.lovable.dev/changelog (official, Fri 18 Dec 00:06 IL). First collected 2026-12-17T23:12:02Z. Compared with the other reports in this input by text and time rules.",
+  "why": "One report: docs.lovable.dev/changelog (official, Fri 18 Dec 00:06 IL). First collected 2026-12-17T23:12:02Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-17T22:06:49Z",
   "reported_local": "Fri 18 Dec 00:06 IL",
   "first_seen_at": "2026-12-17T23:12:02.622907+00:00",
@@ -166,8 +166,8 @@
    "event_type": "rule",
    "affected_plans": "rule"
   },
-  "skip_reason": "lower priority: docs.lovable.dev already has 3 items this week",
-  "rules": "e84274e95437",
+  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
+  "rules": "9168f9e0b521",
   "topic": "app",
   "evidence": [
    {
@@ -217,7 +217,7 @@
   "relevance": "medium",
   "status": "this_week",
   "action": "Add \"Lovable: Single sign-on and verified domains on every plan\" to this week's competitor notes.",
-  "why": "One report: docs.lovable.dev/changelog (official, Fri 18 Dec 00:06 IL). First collected 2026-12-17T23:12:02Z. Compared with the other reports in this input by text and time rules.",
+  "why": "One report: docs.lovable.dev/changelog (official, Fri 18 Dec 00:06 IL). First collected 2026-12-17T23:12:02Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-17T22:06:49Z",
   "reported_local": "Fri 18 Dec 00:06 IL",
   "first_seen_at": "2026-12-17T23:12:02.622907+00:00",
@@ -227,7 +227,7 @@
    "affected_plans": "rule"
   },
   "skip_reason": null,
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "availability",
   "evidence": [
    {
@@ -288,24 +288,9 @@
    "integrations": "rule"
   },
   "skip_reason": "small release: integration, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
-   {
-    "id": "lovable:c06a9177a667d1ae#examples-on-connector-pages",
-    "source": "docs.lovable.dev/changelog",
-    "url": "https://docs.lovable.dev/changelog#dec-16-2026",
-    "ts_original": "Thu, 17 Dec 2026 22:06:49 GMT",
-    "ts_utc": "2026-12-17T22:06:49Z",
-    "ts_precision": "exact-publish-time",
-    "collected_at": "2026-12-17T22:22:20Z",
-    "flags": [],
-    "previous_text": null,
-    "tier": "official",
-    "origin_key": "official:lovable",
-    "independent": true,
-    "quote": "Examples on connector pages\nPages for popular connectors in Connectors , such as Stripe, Notion, and Salesforce, now show examples of what you can build. Each example shows a prompt, the questions Lovable asks, and the result in an app."
-   },
    {
     "id": "lovable:32981f18e04a3196#examples-on-connector-pages",
     "source": "docs.lovable.dev/changelog",
@@ -314,6 +299,21 @@
     "ts_utc": "2026-12-17T22:06:49Z",
     "ts_precision": "exact-publish-time",
     "collected_at": "2026-12-17T23:12:02Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "official",
+    "origin_key": "official:lovable",
+    "independent": true,
+    "quote": "Examples on connector pages\nPages for popular connectors in Connectors , such as Stripe, Notion, and Salesforce, now show examples of what you can build. Each example shows a prompt, the questions Lovable asks, and the result in an app."
+   },
+   {
+    "id": "lovable:c06a9177a667d1ae#examples-on-connector-pages",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-16-2026",
+    "ts_original": "Thu, 17 Dec 2026 22:06:49 GMT",
+    "ts_utc": "2026-12-17T22:06:49Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-17T22:22:20Z",
     "flags": [],
     "previous_text": null,
     "tier": "official",
@@ -360,24 +360,9 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
-   {
-    "id": "lovable:c06a9177a667d1ae#fix-security-findings-while-lovable-is-working",
-    "source": "docs.lovable.dev/changelog",
-    "url": "https://docs.lovable.dev/changelog#dec-16-2026",
-    "ts_original": "Thu, 17 Dec 2026 22:06:49 GMT",
-    "ts_utc": "2026-12-17T22:06:49Z",
-    "ts_precision": "exact-publish-time",
-    "collected_at": "2026-12-17T22:22:20Z",
-    "flags": [],
-    "previous_text": null,
-    "tier": "official",
-    "origin_key": "official:lovable",
-    "independent": true,
-    "quote": "Fix security findings while Lovable is working\nYou can now select Fix in the Security view while Lovable is working on something else. Lovable runs the fix as a separate request after the current one finishes. Each fix uses one of your free fixes. After those, a fix is treated as standard build usag"
-   },
    {
     "id": "lovable:32981f18e04a3196#fix-security-findings-while-lovable-is-working",
     "source": "docs.lovable.dev/changelog",
@@ -386,6 +371,21 @@
     "ts_utc": "2026-12-17T22:06:49Z",
     "ts_precision": "exact-publish-time",
     "collected_at": "2026-12-17T23:12:02Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "official",
+    "origin_key": "official:lovable",
+    "independent": true,
+    "quote": "Fix security findings while Lovable is working\nYou can now select Fix in the Security view while Lovable is working on something else. Lovable runs the fix as a separate request after the current one finishes. Each fix uses one of your free fixes. After those, a fix is treated as standard build usag"
+   },
+   {
+    "id": "lovable:c06a9177a667d1ae#fix-security-findings-while-lovable-is-working",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-16-2026",
+    "ts_original": "Thu, 17 Dec 2026 22:06:49 GMT",
+    "ts_utc": "2026-12-17T22:06:49Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-17T22:22:20Z",
     "flags": [],
     "previous_text": null,
     "tier": "official",
@@ -439,24 +439,9 @@
    "relevance": "llm"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "backend",
   "evidence": [
-   {
-    "id": "lovable:c06a9177a667d1ae#bytedance-models-enabled-by-default-on-free-and-pro",
-    "source": "docs.lovable.dev/changelog",
-    "url": "https://docs.lovable.dev/changelog#dec-16-2026",
-    "ts_original": "Thu, 17 Dec 2026 22:06:49 GMT",
-    "ts_utc": "2026-12-17T22:06:49Z",
-    "ts_precision": "exact-publish-time",
-    "collected_at": "2026-12-17T22:22:20Z",
-    "flags": [],
-    "previous_text": null,
-    "tier": "official",
-    "origin_key": "official:lovable",
-    "independent": true,
-    "quote": "ByteDance models enabled by default on Free and Pro\nOn Free and Pro plans, ByteDance is now enabled by default. Lovable and your app's AI features can use Seedance 2.5 for video and Seedream 5 Pro and Seedream 5.5 for images without setup. Your app's calls to these models count as AI gateway usage.\n"
-   },
    {
     "id": "lovable:32981f18e04a3196#bytedance-models-enabled-by-default-on-free-and-pro",
     "source": "docs.lovable.dev/changelog",
@@ -465,6 +450,21 @@
     "ts_utc": "2026-12-17T22:06:49Z",
     "ts_precision": "exact-publish-time",
     "collected_at": "2026-12-17T23:12:02Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "official",
+    "origin_key": "official:lovable",
+    "independent": true,
+    "quote": "ByteDance models enabled by default on Free and Pro\nOn Free and Pro plans, ByteDance is now enabled by default. Lovable and your app's AI features can use Seedance 2.5 for video and Seedream 5 Pro and Seedream 5.5 for images without setup. Your app's calls to these models count as AI gateway usage.\n"
+   },
+   {
+    "id": "lovable:c06a9177a667d1ae#bytedance-models-enabled-by-default-on-free-and-pro",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-16-2026",
+    "ts_original": "Thu, 17 Dec 2026 22:06:49 GMT",
+    "ts_utc": "2026-12-17T22:06:49Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-17T22:22:20Z",
     "flags": [],
     "previous_text": null,
     "tier": "official",
@@ -518,24 +518,9 @@
    "affected_plans": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
-   {
-    "id": "lovable:c06a9177a667d1ae#see-which-apps-use-your-connections-with-the-security-map",
-    "source": "docs.lovable.dev/changelog",
-    "url": "https://docs.lovable.dev/changelog#dec-16-2026",
-    "ts_original": "Thu, 17 Dec 2026 22:06:49 GMT",
-    "ts_utc": "2026-12-17T22:06:49Z",
-    "ts_precision": "exact-publish-time",
-    "collected_at": "2026-12-17T22:22:20Z",
-    "flags": [],
-    "previous_text": null,
-    "tier": "official",
-    "origin_key": "official:lovable",
-    "independent": true,
-    "quote": "See which apps use your connections with the security map\nThe security map shows which projects use each connection and who can open each app.\nWorkspace admins and owners on Business and Enterprise plans see the whole workspace in Workspace settings → Admin → Security map . Anyone who can edit a pro"
-   },
    {
     "id": "lovable:32981f18e04a3196#see-which-apps-use-your-connections-with-the-security-map",
     "source": "docs.lovable.dev/changelog",
@@ -544,6 +529,21 @@
     "ts_utc": "2026-12-17T22:06:49Z",
     "ts_precision": "exact-publish-time",
     "collected_at": "2026-12-17T23:12:02Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "official",
+    "origin_key": "official:lovable",
+    "independent": true,
+    "quote": "See which apps use your connections with the security map\nThe security map shows which projects use each connection and who can open each app.\nWorkspace admins and owners on Business and Enterprise plans see the whole workspace in Workspace settings → Admin → Security map . Anyone who can edit a pro"
+   },
+   {
+    "id": "lovable:c06a9177a667d1ae#see-which-apps-use-your-connections-with-the-security-map",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-16-2026",
+    "ts_original": "Thu, 17 Dec 2026 22:06:49 GMT",
+    "ts_utc": "2026-12-17T22:06:49Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-17T22:22:20Z",
     "flags": [],
     "previous_text": null,
     "tier": "official",
@@ -590,7 +590,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -647,7 +647,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -704,7 +704,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "backend",
   "evidence": [
    {
@@ -762,24 +762,9 @@
    "relevance": "llm"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "backend",
   "evidence": [
-   {
-    "id": "lovable:c06a9177a667d1ae#change-who-owns-a-connection-or-replace-it-in-every-project",
-    "source": "docs.lovable.dev/changelog",
-    "url": "https://docs.lovable.dev/changelog#dec-16-2026",
-    "ts_original": "Thu, 17 Dec 2026 22:06:49 GMT",
-    "ts_utc": "2026-12-17T22:06:49Z",
-    "ts_precision": "exact-publish-time",
-    "collected_at": "2026-12-17T22:22:20Z",
-    "flags": [],
-    "previous_text": null,
-    "tier": "official",
-    "origin_key": "official:lovable",
-    "independent": true,
-    "quote": "Change who owns a connection, or replace it in every project\nYou can now give an app + chat connection a new owner , for example when its owner leaves the workspace. You can also replace a connection with another connection of the same connector in every project that uses it, in one step. Both actio"
-   },
    {
     "id": "lovable:32981f18e04a3196#change-who-owns-a-connection-or-replace-it-in-every-project",
     "source": "docs.lovable.dev/changelog",
@@ -788,6 +773,21 @@
     "ts_utc": "2026-12-17T22:06:49Z",
     "ts_precision": "exact-publish-time",
     "collected_at": "2026-12-17T23:12:02Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "official",
+    "origin_key": "official:lovable",
+    "independent": true,
+    "quote": "Change who owns a connection, or replace it in every project\nYou can now give an app + chat connection a new owner , for example when its owner leaves the workspace. You can also replace a connection with another connection of the same connector in every project that uses it, in one step. Both actio"
+   },
+   {
+    "id": "lovable:c06a9177a667d1ae#change-who-owns-a-connection-or-replace-it-in-every-project",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-16-2026",
+    "ts_original": "Thu, 17 Dec 2026 22:06:49 GMT",
+    "ts_utc": "2026-12-17T22:06:49Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-17T22:22:20Z",
     "flags": [],
     "previous_text": null,
     "tier": "official",
@@ -838,7 +838,7 @@
    "relevance": "llm"
   },
   "skip_reason": null,
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "app",
   "evidence": [
    {
@@ -937,24 +937,9 @@
    "affected_plans": "rule"
   },
   "skip_reason": "small release: integration, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
-   {
-    "id": "lovable:c06a9177a667d1ae#require-approval-for-shared-projects-with-connector-data",
-    "source": "docs.lovable.dev/changelog",
-    "url": "https://docs.lovable.dev/changelog#dec-16-2026",
-    "ts_original": "Thu, 17 Dec 2026 22:06:49 GMT",
-    "ts_utc": "2026-12-17T22:06:49Z",
-    "ts_precision": "exact-publish-time",
-    "collected_at": "2026-12-17T22:22:20Z",
-    "flags": [],
-    "previous_text": null,
-    "tier": "official",
-    "origin_key": "official:lovable",
-    "independent": true,
-    "quote": "On Enterprise plans, the new Require approval for shared projects with connector data workspace policy requires an admin or owner to approve some changes to a project. It applies when a project would have all three: a backend, other people with access, and an app user connector with company data, su"
-   },
    {
     "id": "lovable:32981f18e04a3196#require-approval-for-shared-projects-with-connector-data",
     "source": "docs.lovable.dev/changelog",
@@ -963,6 +948,21 @@
     "ts_utc": "2026-12-17T22:06:49Z",
     "ts_precision": "exact-publish-time",
     "collected_at": "2026-12-17T23:12:02Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "official",
+    "origin_key": "official:lovable",
+    "independent": true,
+    "quote": "On Enterprise plans, the new Require approval for shared projects with connector data workspace policy requires an admin or owner to approve some changes to a project. It applies when a project would have all three: a backend, other people with access, and an app user connector with company data, su"
+   },
+   {
+    "id": "lovable:c06a9177a667d1ae#require-approval-for-shared-projects-with-connector-data",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-16-2026",
+    "ts_original": "Thu, 17 Dec 2026 22:06:49 GMT",
+    "ts_utc": "2026-12-17T22:06:49Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-17T22:22:20Z",
     "flags": [],
     "previous_text": null,
     "tier": "official",
@@ -1010,7 +1010,7 @@
    "relevance": "llm"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -1070,7 +1070,7 @@
    "relevance": "llm"
   },
   "skip_reason": null,
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -1146,7 +1146,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -1204,7 +1204,7 @@
    "relevance": "llm"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "agent",
   "evidence": [
    {
@@ -1279,7 +1279,7 @@
    "event_type": "rule"
   },
   "skip_reason": "unverified rumour from news.ycombinator.com/item?id=50930753; no official confirmation",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "pricing",
   "evidence": [
    {
@@ -1336,7 +1336,7 @@
    "event_type": "rule"
   },
   "skip_reason": null,
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "agent",
   "evidence": [
    {
@@ -1396,7 +1396,7 @@
    "event_type": "rule"
   },
   "skip_reason": null,
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "agent",
   "evidence": [
    {
@@ -1454,7 +1454,7 @@
    "event_type": "rule"
   },
   "skip_reason": "unverified rumour from news.ycombinator.com/item?id=50900561; no official confirmation",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -1512,7 +1512,7 @@
    "event_type": "rule"
   },
   "skip_reason": "unverified rumour from news.ycombinator.com/item?id=50917553; no official confirmation",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "pricing",
   "evidence": [
    {
@@ -1587,7 +1587,7 @@
    "relevance": "llm"
   },
   "skip_reason": null,
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "agent",
   "evidence": [
    {
@@ -1674,7 +1674,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -1732,7 +1732,7 @@
    "event_type": "rule"
   },
   "skip_reason": "an article in which the rules found no launch, price or availability change",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -1790,7 +1790,7 @@
    "event_type": "rule"
   },
   "skip_reason": "unverified rumour from news.ycombinator.com/item?id=50906936; no official confirmation",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "pricing",
   "evidence": [
    {
@@ -1863,7 +1863,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -1936,7 +1936,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -1997,7 +1997,7 @@
    "integrations": "rule"
   },
   "skip_reason": "small release: bugfix_patch, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -2058,7 +2058,7 @@
    "integrations": "rule"
   },
   "skip_reason": "small release: bugfix_patch, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -2117,7 +2117,7 @@
    "availability": "rule"
   },
   "skip_reason": null,
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "availability",
   "evidence": [
    {
@@ -2182,7 +2182,7 @@
    "capabilities": "rule"
   },
   "skip_reason": null,
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "availability",
   "evidence": [
    {
@@ -2254,7 +2254,7 @@
    "integrations": "rule"
   },
   "skip_reason": "small release: bugfix_patch, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -2311,7 +2311,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: low relevance, and this week's list has no room for it",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -2369,7 +2369,7 @@
    "event_type": "rule"
   },
   "skip_reason": null,
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "agent",
   "evidence": [
    {
@@ -2426,7 +2426,7 @@
    "event_type": "rule"
   },
   "skip_reason": "unverified rumour from news.ycombinator.com/item?id=50922907; no official confirmation",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "availability",
   "evidence": [
    {
@@ -2487,7 +2487,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: bugfix_patch, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -2562,7 +2562,7 @@
    "relevance": "llm"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -2640,7 +2640,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: bugfix_patch, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -2698,7 +2698,7 @@
    "event_type": "rule"
   },
   "skip_reason": null,
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "backend",
   "evidence": [
    {
@@ -2759,7 +2759,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "older than 7 days",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "availability",
   "evidence": [
    {
@@ -2816,7 +2816,7 @@
    "event_type": "rule"
   },
   "skip_reason": "older than 7 days",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "app",
   "evidence": [
    {
@@ -2880,7 +2880,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -2942,7 +2942,7 @@
    "capabilities": "rule"
   },
   "skip_reason": null,
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "app",
   "evidence": [
    {
@@ -2999,7 +2999,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -3077,7 +3077,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -3154,7 +3154,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -3228,7 +3228,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -3298,7 +3298,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -3371,7 +3371,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -3446,7 +3446,7 @@
    "relevance": "llm"
   },
   "skip_reason": "older than 7 days",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "agent",
   "evidence": [
    {
@@ -3519,7 +3519,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -3593,7 +3593,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -3656,8 +3656,8 @@
   "confidence": 0.9,
   "impact": "low",
   "relevance": "medium",
-  "status": "this_week",
-  "action": "Add \"Claude Code 2.1.345: Added a way to resume workflows that failed or that you stopped: press `p` in `/workflows`\" to this week's competitor notes.",
+  "status": "routine",
+  "action": "No action needed.",
   "why": "One report: github.com/anthropics/claude-code/blob/main/CHANGELOG.md (official, Thu 10 Dec 21:01 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-10T19:01:30Z",
   "reported_local": "Thu 10 Dec 21:01 IL",
@@ -3670,8 +3670,8 @@
    "integrations": "rule",
    "capabilities": "rule"
   },
-  "skip_reason": null,
-  "rules": "e84274e95437",
+  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
+  "rules": "9168f9e0b521",
   "topic": "agent",
   "evidence": [
    {
@@ -3745,7 +3745,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -3811,7 +3811,7 @@
    "relevance": "llm"
   },
   "skip_reason": null,
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "pricing",
   "evidence": [
    {
@@ -3871,7 +3871,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -3938,7 +3938,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -4007,7 +4007,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: bugfix_patch, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -4075,7 +4075,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -4145,7 +4145,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -4207,7 +4207,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "older than 7 days",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "availability",
   "evidence": [
    {
@@ -4270,7 +4270,7 @@
    "event_type": "rule"
   },
   "skip_reason": "older than 7 days",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "backend",
   "evidence": [
    {
@@ -4327,7 +4327,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -4384,7 +4384,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -4442,7 +4442,7 @@
    "relevance": "llm"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -4501,7 +4501,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -4561,7 +4561,7 @@
    "affected_plans": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -4618,7 +4618,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "backend",
   "evidence": [
    {
@@ -4675,7 +4675,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -4754,7 +4754,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "older than 7 days",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "backend",
   "evidence": [
    {
@@ -4811,7 +4811,7 @@
    "event_type": "rule"
   },
   "skip_reason": "older than 7 days",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "backend",
   "evidence": [
    {
@@ -4871,7 +4871,7 @@
    "affected_plans": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -4928,7 +4928,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "backend",
   "evidence": [
    {
@@ -4985,7 +4985,7 @@
    "event_type": "rule"
   },
   "skip_reason": "older than 7 days",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "backend",
   "evidence": [
    {
@@ -5046,7 +5046,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "backend",
   "evidence": [
    {
@@ -5106,7 +5106,7 @@
    "affected_plans": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -5163,7 +5163,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "backend",
   "evidence": [
    {
@@ -5220,7 +5220,7 @@
    "event_type": "rule"
   },
   "skip_reason": "older than 7 days",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "pricing",
   "evidence": [
    {
@@ -5277,7 +5277,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -5338,7 +5338,7 @@
    "impact": "llm"
   },
   "skip_reason": "older than 7 days",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "app",
   "evidence": [
    {
@@ -5397,7 +5397,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "backend",
   "evidence": [
    {
@@ -5455,7 +5455,7 @@
    "relevance": "llm"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -5514,7 +5514,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "backend",
   "evidence": [
    {
@@ -5593,7 +5593,7 @@
    "relevance": "llm"
   },
   "skip_reason": "older than 7 days",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "backend",
   "evidence": [
    {
@@ -5652,7 +5652,7 @@
    "event_type": "rule"
   },
   "skip_reason": "older than 7 days",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "agent",
   "evidence": [
    {
@@ -5698,8 +5698,8 @@
   "confidence": 0.9,
   "impact": "high",
   "relevance": "low",
-  "status": "routine",
-  "action": "No action needed.",
+  "status": "this_week",
+  "action": "Add \"Let Lovable browse websites for you\" to this week's competitor notes.",
   "why": "One report: docs.lovable.dev/changelog (official, Fri 11 Dec 16:44 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-11T14:44:18Z",
   "reported_local": "Fri 11 Dec 16:44 IL",
@@ -5710,8 +5710,8 @@
    "impact": "llm",
    "relevance": "llm"
   },
-  "skip_reason": "lower priority: docs.lovable.dev already has 3 items this week",
-  "rules": "e84274e95437",
+  "skip_reason": null,
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -5771,7 +5771,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "backend",
   "evidence": [
    {
@@ -5832,7 +5832,7 @@
    "integrations": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -5896,7 +5896,7 @@
    "impact": "llm"
   },
   "skip_reason": null,
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "new_area",
   "evidence": [
    {
@@ -5955,7 +5955,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -6012,7 +6012,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -6073,7 +6073,7 @@
    "affected_plans": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -6145,7 +6145,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: integration, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -6202,7 +6202,7 @@
    "event_type": "rule"
   },
   "skip_reason": "older than 7 days",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "backend",
   "evidence": [
    {
@@ -6259,7 +6259,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: integration, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -6316,7 +6316,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -6373,7 +6373,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -6430,7 +6430,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: integration, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -6491,7 +6491,7 @@
    "relevance": "llm"
   },
   "skip_reason": "older than 7 days",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "hosting",
   "evidence": [
    {
@@ -6554,7 +6554,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -6611,7 +6611,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: integration, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -6669,7 +6669,7 @@
    "relevance": "llm"
   },
   "skip_reason": "older than 7 days",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "backend",
   "evidence": [
    {
@@ -6728,7 +6728,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -6786,7 +6786,7 @@
    "relevance": "llm"
   },
   "skip_reason": "older than 7 days",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "backend",
   "evidence": [
    {
@@ -6845,7 +6845,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "hosting",
   "evidence": [
    {
@@ -6907,7 +6907,7 @@
    "capabilities": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -6964,7 +6964,7 @@
    "event_type": "rule"
   },
   "skip_reason": "older than 7 days",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "backend",
   "evidence": [
    {
@@ -7022,7 +7022,7 @@
    "relevance": "llm"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -7081,7 +7081,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -7143,7 +7143,7 @@
    "relevance": "llm"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -7203,7 +7203,7 @@
    "relevance": "llm"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "hosting",
   "evidence": [
    {
@@ -7262,7 +7262,7 @@
    "event_type": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "backend",
   "evidence": [
    {
@@ -7322,7 +7322,7 @@
    "integrations": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -7385,7 +7385,7 @@
    "relevance": "llm"
   },
   "skip_reason": "older than 7 days",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "hosting",
   "evidence": [
    {
@@ -7444,7 +7444,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -7502,7 +7502,7 @@
    "relevance": "llm"
   },
   "skip_reason": "older than 7 days",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "backend",
   "evidence": [
    {
@@ -7564,7 +7564,7 @@
    "affected_plans": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "hosting",
   "evidence": [
    {
@@ -7627,7 +7627,7 @@
    "relevance": "llm"
   },
   "skip_reason": null,
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "availability",
   "evidence": [
    {
@@ -7688,7 +7688,7 @@
    "relevance": "llm"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "agent",
   "evidence": [
    {
@@ -7748,7 +7748,7 @@
    "availability": "rule"
   },
   "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": "agent",
   "evidence": [
    {
@@ -7821,7 +7821,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -7878,7 +7878,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -7935,7 +7935,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -7992,7 +7992,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {
@@ -8049,7 +8049,7 @@
    "event_type": "rule"
   },
   "skip_reason": "small release: feature, low relevance",
-  "rules": "e84274e95437",
+  "rules": "9168f9e0b521",
   "topic": null,
   "evidence": [
    {

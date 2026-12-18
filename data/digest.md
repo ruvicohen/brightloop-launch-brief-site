@@ -1,8 +1,8 @@
 # Launch brief for Noa
 
-Last good update: Fri 18 Dec 2026, 01:25 (Israel time).
+Last good update: Fri 18 Dec 2026, 02:03 (Israel time).
 
-Do not rely on this page after Fri 18 Dec 2026, 03:25. Then check the sources: [Claude Code](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md), [Codex](https://learn.chatgpt.com/docs/changelog), [Lovable](https://docs.lovable.dev/changelog), [Bolt](https://support.bolt.new/release-notes), [Replit](https://docs.replit.com/updates), [v0](https://v0.app/changelog).
+Do not rely on this page after Fri 18 Dec 2026, 04:03. Then check the sources: [Claude Code](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md), [Codex](https://learn.chatgpt.com/docs/changelog), [Lovable](https://docs.lovable.dev/changelog), [Bolt](https://support.bolt.new/release-notes), [Replit](https://docs.replit.com/updates), [v0](https://v0.app/changelog).
 
 ## Act now
 
@@ -42,9 +42,9 @@ Do not rely on this page after Fri 18 Dec 2026, 03:25. Then check the sources: [
 - **New homepage sidebar and templates in Bolt** (Mon 7 Dec to Sun 13 Dec (week only))
   - Next: Add "New homepage sidebar and templates in Bolt" to this week's competitor notes.
   - Confidence 90%, impact low, relevance medium. Source: [support.​bolt.​new/release-notes](https://support.bolt.new/release-notes#dec-7-13)
-- **Claude Code 2.1.345: Added a way to resume workflows that failed or that you stopped: press \`p\` in \`/workflows\`** (Thu 10 Dec 21:01 IL)
-  - Next: Add "Claude Code 2.1.345: Added a way to resume workflows that failed or that you stopped: press \`p\` in \`/workflows\`" to this week's competitor notes.
-  - Confidence 90%, impact low, relevance medium. Source: [github.​com/anthropics/claude-code/blob/main/CHANGELOG.​md](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21345)
+- **Let Lovable browse websites for you** (Fri 11 Dec 16:44 IL)
+  - Next: Add "Let Lovable browse websites for you" to this week's competitor notes.
+  - Confidence 90%, impact high, relevance low. Source: [docs.​lovable.​dev/changelog](https://docs.lovable.dev/changelog#dec-11-2026)
 - **Replit: Connect Microsoft 365 context with Work IQ** (Fri 11 Dec (day only))
   - Next: Add "Replit: Connect Microsoft 365 context with Work IQ" to this week's competitor notes.
   - Confidence 90%, impact high, relevance high. Source: [docs.​replit.​com/updates/2026/12/11/changelog](https://docs.replit.com/updates/2026/12/11/changelog#connect-microsoft-365-context-with-work-iq)
