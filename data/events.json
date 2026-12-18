@@ -1,5 +1,62 @@
 [
  {
+  "id": "evt-replit-b6002bd5",
+  "competitor": "Replit",
+  "product": null,
+  "title": "Cline Alternative After Replit Acquisition Why Developers Switching to VdevAI",
+  "summary": null,
+  "event_type": "other",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.15,
+  "impact": "unverified",
+  "relevance": "low",
+  "status": "rumour",
+  "action": "Do not use \"Cline Alternative After Replit Acquisition Why Developers Switching to VdevAI\": nobody reliable has confirmed it.",
+  "why": "One report: news.ycombinator.com/item?id=50955078 (anonymous, Fri 18 Dec 20:10 IL). No official source among them. First collected 2026-12-18T18:22:28Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-18T18:10:42Z",
+  "reported_local": "Fri 18 Dec 20:10 IL",
+  "first_seen_at": "2026-12-18T18:22:28.215434+00:00",
+  "last_updated_at": "2026-12-18T18:22:28.215434+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": "unverified rumour from news.ycombinator.com/item?id=50955078; no official confirmation",
+  "rules": "9168f9e0b521",
+  "topic": null,
+  "evidence": [
+   {
+    "id": "hn:50955078#replit",
+    "source": "news.ycombinator.com/item?id=50955078",
+    "url": "https://news.ycombinator.com/item?id=50955078",
+    "ts_original": "2026-12-18T18:10:42Z",
+    "ts_utc": "2026-12-18T18:10:42Z",
+    "ts_precision": "exact",
+    "collected_at": "2026-12-18T18:22:28Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "anonymous",
+    "origin_key": "news.ycombinator.com/item?id=50955078",
+    "independent": true,
+    "quote": "Cline Alternative After Replit Acquisition Why Developers Switching to VdevAI\nhttps://www.vdevai.com/blog/best-independent-cline-alternative-after-the-replit-acquisition-why-developers-a/"
+   }
+  ],
+  "lead": {
+   "order": "unofficial_only",
+   "unofficial_at": "2026-12-18T18:10:42Z",
+   "unofficial_source": "news.ycombinator.com/item?id=50955078",
+   "official_at": null,
+   "minutes_before_official": null
+  },
+  "release_stage": null,
+  "date_note": null,
+  "interpretation": [],
+  "related": []
+ },
+ {
   "id": "evt-codex-81fb1110",
   "competitor": "Codex",
   "product": "Codex CLI",

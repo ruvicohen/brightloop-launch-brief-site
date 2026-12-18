@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-18T17:22:29.436848+00:00",
+ "generated_at": "2026-12-18T18:22:28.215434+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261218T172229437368Z",
+  "id": "live-20261218T182228215860Z",
   "trigger": "timer",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-18T17:22:29.437368+00:00",
-  "finished_at": "2026-12-18T17:22:38.547798+00:00",
+  "started_at": "2026-12-18T18:22:28.215860+00:00",
+  "finished_at": "2026-12-18T18:22:37.399946+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 11,
     "complete": 1.0,
     "considered": 11,
@@ -26,7 +26,7 @@
     "shown": 3
    },
    "Lovable": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 51,
     "complete": 1.0,
     "considered": 51,
@@ -47,7 +47,7 @@
     "shown": 1
    },
    "v0": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -93,9 +93,9 @@
    },
    "Hacker News": {
     "status": "changed",
-    "signals": 5,
+    "signals": 6,
     "complete": 1.0,
-    "considered": 5,
+    "considered": 6,
     "shown": 0
    },
    "TechCrunch": {
@@ -119,16 +119,18 @@
    }
   },
   "counts": {
-   "signals": 102,
+   "signals": 103,
    "items": 0,
-   "skipped": 102,
-   "events": 0,
-   "events_by_status": {}
+   "skipped": 103,
+   "events": 1,
+   "events_by_status": {
+    "rumour": 1
+   }
   },
-  "cost_usd": 0.0,
+  "cost_usd": 6e-06,
   "errors": []
  },
- "last_success_at": "2026-12-18T17:22:38.547798+00:00",
+ "last_success_at": "2026-12-18T18:22:37.399946+00:00",
  "inbox": [
   "evt-lovable-c67c12e3",
   "evt-lovable-ee12d7ce",
@@ -146,9 +148,9 @@
   "evt-replit-09448cfa"
  ],
  "filtered": {
+  "rumour": 6,
   "routine": 107,
-  "not_relevant": 1,
-  "rumour": 5
+  "not_relevant": 1
  },
  "saved": {
   "evt-codex-0e6012fd": "2026-12-18T10:56:45+00:00",
@@ -181,5 +183,5 @@
   "to": 24,
   "every": 1
  },
- "next_run_at": "2026-12-18T18:22:00+00:00"
+ "next_run_at": "2026-12-18T19:22:00+00:00"
 }
