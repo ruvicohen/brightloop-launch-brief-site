@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-18T02:22:26.545268+00:00",
+ "generated_at": "2026-12-18T03:22:24.137639+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261218T022226545812Z",
+  "id": "live-20261218T032224138032Z",
   "trigger": "timer",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-18T02:22:26.545812+00:00",
-  "finished_at": "2026-12-18T02:22:33.419875+00:00",
+  "started_at": "2026-12-18T03:22:24.138032+00:00",
+  "finished_at": "2026-12-18T03:22:29.480258+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -73,7 +73,7 @@
     "shown": 0
    },
    "Vercel blog": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -106,7 +106,7 @@
     "shown": 0
    },
    "The Verge": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -122,7 +122,7 @@
   "cost_usd": 0.0,
   "errors": []
  },
- "last_success_at": "2026-12-18T02:22:33.419875+00:00",
+ "last_success_at": "2026-12-18T03:22:29.480258+00:00",
  "inbox": [
   "evt-lovable-c67c12e3",
   "evt-lovable-c033edde",
