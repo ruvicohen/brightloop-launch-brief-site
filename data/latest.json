@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-18T06:22:20.048532+00:00",
+ "generated_at": "2026-12-18T07:22:24.940874+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261218T062220048852Z",
+  "id": "live-20261218T072224941266Z",
   "trigger": "timer",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-18T06:22:20.048852+00:00",
-  "finished_at": "2026-12-18T06:22:27.396992+00:00",
+  "started_at": "2026-12-18T07:22:24.941266+00:00",
+  "finished_at": "2026-12-18T07:22:34.192987+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -19,7 +19,7 @@
     "shown": 0
    },
    "Codex": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 14,
     "complete": 1.0,
     "considered": 14,
@@ -33,7 +33,7 @@
     "shown": 5
    },
    "Bolt": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 6,
     "complete": 1.0,
     "considered": 6,
@@ -73,7 +73,7 @@
     "shown": 0
    },
    "Vercel blog": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -93,7 +93,7 @@
     "shown": 0
    },
    "TechCrunch": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 1,
     "complete": 1.0,
     "considered": 1,
@@ -122,7 +122,7 @@
   "cost_usd": 0.0,
   "errors": []
  },
- "last_success_at": "2026-12-18T06:22:27.396992+00:00",
+ "last_success_at": "2026-12-18T07:22:34.192987+00:00",
  "inbox": [
   "evt-lovable-c67c12e3",
   "evt-lovable-c033edde",
