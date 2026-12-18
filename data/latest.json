@@ -1,36 +1,33 @@
 {
- "generated_at": "2026-12-18T20:22:32.166160+00:00",
+ "generated_at": "2026-12-18T21:22:25.142190+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261218T202232166533Z",
+  "id": "live-20261218T212225143083Z",
   "trigger": "timer",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-18T20:22:32.166533+00:00",
-  "finished_at": "2026-12-18T20:22:39.478752+00:00",
-  "outcome": "ok",
+  "started_at": "2026-12-18T21:22:25.143083+00:00",
+  "finished_at": "2026-12-18T21:22:37.260423+00:00",
+  "outcome": "partial",
   "sources": {
    "Claude Code": {
-    "status": "unchanged",
-    "signals": 11,
+    "status": "changed",
+    "signals": 12,
     "complete": 1.0,
-    "considered": 11,
-    "shown": 0
+    "considered": 12,
+    "shown": 1
    },
    "Codex": {
-    "status": "changed",
-    "signals": 14,
-    "complete": 1.0,
-    "considered": 14,
-    "shown": 3
+    "status": "failed",
+    "error": "the page is 44% shorter than last time, so it may be an error page"
    },
    "Lovable": {
     "status": "changed",
-    "signals": 51,
+    "signals": 56,
     "complete": 1.0,
-    "considered": 51,
-    "shown": 5
+    "considered": 56,
+    "shown": 6
    },
    "Bolt": {
     "status": "unchanged",
@@ -47,7 +44,7 @@
     "shown": 1
    },
    "v0": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -119,17 +116,24 @@
    }
   },
   "counts": {
-   "signals": 103,
-   "items": 0,
-   "skipped": 103,
-   "events": 0,
-   "events_by_status": {}
+   "signals": 95,
+   "items": 2,
+   "skipped": 93,
+   "events": 6,
+   "events_by_status": {
+    "act_now": 2,
+    "routine": 4
+   }
   },
-  "cost_usd": 0.0,
-  "errors": []
+  "cost_usd": 0.021615,
+  "errors": [
+   "source Codex failed: the page is 44% shorter than last time, so it may be an error page"
+  ]
  },
- "last_success_at": "2026-12-18T20:22:39.478752+00:00",
+ "last_success_at": "2026-12-18T21:22:37.260423+00:00",
  "inbox": [
+  "evt-claude-code-724af850",
+  "evt-lovable-98a4ef86",
   "evt-lovable-c67c12e3",
   "evt-lovable-ee12d7ce",
   "evt-replit-4f28fadd",
@@ -146,8 +150,8 @@
   "evt-replit-09448cfa"
  ],
  "filtered": {
+  "routine": 111,
   "rumour": 6,
-  "routine": 107,
   "not_relevant": 1
  },
  "saved": {
@@ -181,5 +185,5 @@
   "to": 24,
   "every": 1
  },
- "next_run_at": "2026-12-18T21:22:00+00:00"
+ "next_run_at": "2026-12-18T22:22:00+00:00"
 }

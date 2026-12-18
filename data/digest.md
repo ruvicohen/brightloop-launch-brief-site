@@ -1,11 +1,19 @@
 # Launch brief for Noa
 
-Last good update: Fri 18 Dec 2026, 22:22 (Israel time).
+Last good update: Fri 18 Dec 2026, 23:22 (Israel time).
 
-Do not rely on this page after Sat 19 Dec 2026, 00:22. Then check the sources: [Claude Code](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md), [Codex](https://learn.chatgpt.com/docs/changelog), [Lovable](https://docs.lovable.dev/changelog), [Bolt](https://support.bolt.new/release-notes), [Replit](https://docs.replit.com/updates), [v0](https://v0.app/changelog), [Lovable blog](https://lovable.dev/blog), [Replit blog](https://replit.com/blog), [Bolt blog](https://bolt.new/blog/category/product), [OpenAI news](https://openai.com/news/), [Vercel blog](https://vercel.com/blog), [TestingCatalog](https://www.testingcatalog.com/), [Hacker News](https://news.ycombinator.com/), [TechCrunch](https://techcrunch.com/category/artificial-intelligence/), [TechCrunch by competitor](https://techcrunch.com/tag/replit/), [The Verge](https://www.theverge.com/ai-artificial-intelligence).
+Do not rely on this page after Sat 19 Dec 2026, 01:22. Then check the sources: [Claude Code](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md), [Codex](https://learn.chatgpt.com/docs/changelog), [Lovable](https://docs.lovable.dev/changelog), [Bolt](https://support.bolt.new/release-notes), [Replit](https://docs.replit.com/updates), [v0](https://v0.app/changelog), [Lovable blog](https://lovable.dev/blog), [Replit blog](https://replit.com/blog), [Bolt blog](https://bolt.new/blog/category/product), [OpenAI news](https://openai.com/news/), [Vercel blog](https://vercel.com/blog), [TestingCatalog](https://www.testingcatalog.com/), [Hacker News](https://news.ycombinator.com/), [TechCrunch](https://techcrunch.com/category/artificial-intelligence/), [TechCrunch by competitor](https://techcrunch.com/tag/replit/), [The Verge](https://www.theverge.com/ai-artificial-intelligence).
+
+**Could not fully read Codex. News from there may be missing.**
 
 ## Act now
 
+- **Claude Code 2.1.353: Skills from MCP servers are now generally available** (Fri 18 Dec 19:37 IL)
+  - Next: Read the source for "Claude Code 2.1.353: Skills from MCP servers are now generally available", then decide today whether Brightloop should respond.
+  - Confidence 90%, impact high, relevance high. Source: [github.​com/anthropics/claude-code/blob/main/CHANGELOG.​md](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21353)
+- **Lovable: Chat connectors: Instagram** (Fri 18 Dec 22:40 IL)
+  - Next: Read the source for "Lovable: Chat connectors: Instagram", then decide today whether Brightloop should respond.
+  - Confidence 90%, impact high, relevance high. Source: [docs.​lovable.​dev/changelog](https://docs.lovable.dev/changelog#dec-18-2026)
 - **Replit Cloud Agents now keep your apps safe with OpenAI Daybreak Trusted Access** (Thu 17 Dec 18:00 IL)
   - Next: Read the source for "Replit Cloud Agents now keep your apps safe with OpenAI Daybreak Trusted Access", then decide today whether Brightloop should respond.
   - Confidence 90%, impact high, relevance high. Source: [replit.​com/blog/openai-daybreak-early-access](https://replit.com/blog/openai-daybreak-early-access)
@@ -55,4 +63,4 @@ Do not rely on this page after Sat 19 Dec 2026, 00:22. Then check the sources: [
   - Next: Check the Codex changelog (https://learn.chatgpt.com/docs/changelog) for "Codex: OpenAI prepares model preview waitlist under Trusted Access" before using it. Do not post about it yet.
   - Confidence 40%, impact unverified, relevance medium. Source: [www.​testingcatalog.​com/openai-prepares-model-preview-waitlist-under-trusted-access/](https://www.testingcatalog.com/openai-prepares-model-preview-waitlist-under-trusted-access/)
 
-Not shown from the last 7 days: 6 rumour, 107 routine, 1 not relevant.
+Not shown from the last 7 days: 111 routine, 6 rumour, 1 not relevant.

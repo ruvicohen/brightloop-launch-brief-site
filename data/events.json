@@ -1,5 +1,386 @@
 [
  {
+  "id": "evt-claude-code-724af850",
+  "competitor": "Claude Code",
+  "product": "Claude Code",
+  "title": "Claude Code 2.1.353: Skills from MCP servers are now generally available",
+  "summary": null,
+  "event_type": "bugfix_patch",
+  "availability": "ga",
+  "capabilities": [
+   "Skills from MCP servers are now generally available",
+   "Added `earlier_results` to `claude -p --output-format json`: the answers of earlier turns, when background work starts another turn",
+   "Added `ctrl+x d` to deny a blocked site or command and go on to the next prompt",
+   "Added tooltips that show a link's address on hover in fullscreen, except on third-party providers",
+   "Added a hand pointer over buttons and links in fullscreen in Ghostty, kitty and foot, except on third-party providers",
+   "Added a Claude in Chrome section to `claude doctor` that shows when your organization's policy disables it and names the policy key",
+   "Mods: Added an `{ asApp: true }` option to `$.mcp.call`, to call MCP tools marked app-only (`_meta.ui.visibility: [\"app\"]`), which stay hidden from the model",
+   "Fixed an invalid managed `sandbox` value, such as `false`, turning the sandbox on and blocking all sites on macOS (regression in 2.1.352)",
+   "Fixed subagents starting in an empty folder after the folder Claude Code was started in is renamed or removed (regression in 2.1.348)",
+   "Fixed `find` commands in the Bash tool that use both `-prune` and `-delete` deleting files in the pruned folder (macOS and Linux); such commands are now refused"
+  ],
+  "affected_plans": [
+   "Team"
+  ],
+  "integrations": [
+   "GitHub"
+  ],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "high",
+  "relevance": "high",
+  "status": "act_now",
+  "action": "Read the source for \"Claude Code 2.1.353: Skills from MCP servers are now generally available\", then decide today whether Brightloop should respond.",
+  "why": "One report: github.com/anthropics/claude-code/blob/main/CHANGELOG.md (official, Fri 18 Dec 19:37 IL). First collected 2026-12-18T21:22:25Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-18T17:37:34Z",
+  "reported_local": "Fri 18 Dec 19:37 IL",
+  "first_seen_at": "2026-12-18T21:22:25.142190+00:00",
+  "last_updated_at": "2026-12-18T21:22:25.142190+00:00",
+  "field_sources": {
+   "product": "rule",
+   "event_type": "rule",
+   "availability": "rule",
+   "affected_plans": "rule",
+   "integrations": "rule",
+   "capabilities": "rule",
+   "impact": "llm",
+   "relevance": "llm"
+  },
+  "skip_reason": null,
+  "rules": "9168f9e0b521",
+  "topic": "availability",
+  "evidence": [
+   {
+    "id": "@anthropic-ai/claude-code@2.1.353",
+    "source": "github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+    "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21353",
+    "ts_original": "2026-12-18T17:37:34.129Z",
+    "ts_utc": "2026-12-18T17:37:34Z",
+    "ts_precision": "exact",
+    "collected_at": "2026-12-18T21:22:25Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "official",
+    "origin_key": "official:claude code",
+    "independent": true,
+    "quote": "Claude Code 2.1.353\n- Skills from MCP servers are now generally available\n- Added `earlier_results` to `claude -p --output-format json`: the answers of earlier turns, when background work starts another turn\n- Added `ctrl+x d` to deny a blocked site or command and go on to the next prompt\n- Added im"
+   }
+  ],
+  "lead": {
+   "order": "official_only",
+   "unofficial_at": null,
+   "unofficial_source": null,
+   "official_at": "2026-12-18T17:37:34Z",
+   "minutes_before_official": null
+  },
+  "release_stage": "shipped",
+  "date_note": null,
+  "interpretation": [
+   "impact",
+   "relevance"
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-0b7fa8a7",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Choose when Lovable uses a workspace skill",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "low",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Fri 18 Dec 22:40 IL). First collected 2026-12-18T21:22:25Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-18T20:40:46Z",
+  "reported_local": "Fri 18 Dec 22:40 IL",
+  "first_seen_at": "2026-12-18T21:22:25.142190+00:00",
+  "last_updated_at": "2026-12-18T21:22:25.142190+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": "small release: feature, low relevance",
+  "rules": "9168f9e0b521",
+  "topic": null,
+  "evidence": [
+   {
+    "id": "lovable:eeb3d05e6fb4c8c7#choose-when-lovable-uses-a-workspace-skill",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-18-2026",
+    "ts_original": "Fri, 18 Dec 2026 20:40:46 GMT",
+    "ts_utc": "2026-12-18T20:40:46Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-18T21:22:25Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "official",
+    "origin_key": "official:lovable",
+    "independent": true,
+    "quote": "Choose when Lovable uses a workspace skill\nWorkspace admins and owners can now use the Invoke setting to choose whether Lovable applies a custom workspace skill automatically or only when someone types its name after / in the project chat. Open the skill in Workspace settings → Skills , set Invoke t"
+   }
+  ],
+  "lead": {
+   "order": "official_only",
+   "unofficial_at": null,
+   "unofficial_source": null,
+   "official_at": "2026-12-18T20:40:46Z",
+   "minutes_before_official": null
+  },
+  "release_stage": null,
+  "date_note": null,
+  "interpretation": [],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-25989c48",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Workspace admins and owners can now require advanced security checks before publishing, so no one can publish or update a project until…",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "low",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Fri 18 Dec 22:40 IL). First collected 2026-12-18T21:22:25Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-18T20:40:46Z",
+  "reported_local": "Fri 18 Dec 22:40 IL",
+  "first_seen_at": "2026-12-18T21:22:25.142190+00:00",
+  "last_updated_at": "2026-12-18T21:22:25.142190+00:00",
+  "field_sources": {
+   "event_type": "rule",
+   "relevance": "llm"
+  },
+  "skip_reason": "lower priority: docs.lovable.dev already has 3 items this week",
+  "rules": "9168f9e0b521",
+  "topic": "hosting",
+  "evidence": [
+   {
+    "id": "lovable:eeb3d05e6fb4c8c7#require-advanced-security-checks-before-publishing",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-18-2026",
+    "ts_original": "Fri, 18 Dec 2026 20:40:46 GMT",
+    "ts_utc": "2026-12-18T20:40:46Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-18T21:22:25Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "official",
+    "origin_key": "official:lovable",
+    "independent": true,
+    "quote": "Workspace admins and owners can now require advanced security checks before publishing , so no one can publish or update a project until the advanced checks cover its latest version. In the publish dialog, you can select Run checks to start them and publish when they finish. Enable the setting in Wo"
+   }
+  ],
+  "lead": {
+   "order": "official_only",
+   "unofficial_at": null,
+   "unofficial_source": null,
+   "official_at": "2026-12-18T20:40:46Z",
+   "minutes_before_official": null
+  },
+  "release_stage": null,
+  "date_note": null,
+  "interpretation": [
+   "relevance"
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-98a4ef86",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Chat connectors: Instagram",
+  "summary": null,
+  "event_type": "integration",
+  "availability": "ga",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "high",
+  "relevance": "high",
+  "status": "act_now",
+  "action": "Read the source for \"Lovable: Chat connectors: Instagram\", then decide today whether Brightloop should respond.",
+  "why": "One report: docs.lovable.dev/changelog (official, Fri 18 Dec 22:40 IL). First collected 2026-12-18T21:22:25Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-18T20:40:46Z",
+  "reported_local": "Fri 18 Dec 22:40 IL",
+  "first_seen_at": "2026-12-18T21:22:25.142190+00:00",
+  "last_updated_at": "2026-12-18T21:22:25.142190+00:00",
+  "field_sources": {
+   "event_type": "rule",
+   "availability": "rule",
+   "impact": "llm"
+  },
+  "skip_reason": null,
+  "rules": "9168f9e0b521",
+  "topic": "backend",
+  "evidence": [
+   {
+    "id": "lovable:eeb3d05e6fb4c8c7#chat-connectors-instagram",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-18-2026",
+    "ts_original": "Fri, 18 Dec 2026 20:40:46 GMT",
+    "ts_utc": "2026-12-18T20:40:46Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-18T21:22:25Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "official",
+    "origin_key": "official:lovable",
+    "independent": true,
+    "quote": "Chat connectors: Instagram\nInstagram is now available as a chat connector. Lovable can publish posts, Reels, and Stories, review how your posts perform, and reply to comments and direct messages on your business or creator account. Add it from Connectors ."
+   }
+  ],
+  "lead": {
+   "order": "official_only",
+   "unofficial_at": null,
+   "unofficial_source": null,
+   "official_at": "2026-12-18T20:40:46Z",
+   "minutes_before_official": null
+  },
+  "release_stage": "shipped",
+  "date_note": null,
+  "interpretation": [
+   "impact"
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-a3882a2e",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Classify and score media with Gemini Decision 2",
+  "summary": null,
+  "event_type": "model_support",
+  "availability": "preview",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "low",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Fri 18 Dec 22:40 IL). First collected 2026-12-18T21:22:25Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-18T20:40:46Z",
+  "reported_local": "Fri 18 Dec 22:40 IL",
+  "first_seen_at": "2026-12-18T21:22:25.142190+00:00",
+  "last_updated_at": "2026-12-18T21:22:25.142190+00:00",
+  "field_sources": {
+   "event_type": "rule",
+   "availability": "rule",
+   "relevance": "llm"
+  },
+  "skip_reason": "lower priority: docs.lovable.dev already has 3 items this week",
+  "rules": "9168f9e0b521",
+  "topic": "backend",
+  "evidence": [
+   {
+    "id": "lovable:eeb3d05e6fb4c8c7#classify-and-score-media-with-gemini-decision-2",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-18-2026",
+    "ts_original": "Fri, 18 Dec 2026 20:40:46 GMT",
+    "ts_utc": "2026-12-18T20:40:46Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-18T21:22:25Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "official",
+    "origin_key": "official:lovable",
+    "independent": true,
+    "quote": "Classify and score media with Gemini Decision 2\nYour app's AI features can now use Gemini Decision 2 , a decision model from Google that is in preview. It judges text, images, audio, video, and PDFs, and answers with a category, a score, or a probability your app can act on. Ask Lovable to check inv"
+   }
+  ],
+  "lead": {
+   "order": "official_only",
+   "unofficial_at": null,
+   "unofficial_source": null,
+   "official_at": "2026-12-18T20:40:46Z",
+   "minutes_before_official": null
+  },
+  "release_stage": "gated_beta",
+  "date_note": null,
+  "interpretation": [
+   "relevance"
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-d0b4b645",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Choose a voice for voiceovers",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "low",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Fri 18 Dec 22:40 IL). First collected 2026-12-18T21:22:25Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-18T20:40:46Z",
+  "reported_local": "Fri 18 Dec 22:40 IL",
+  "first_seen_at": "2026-12-18T21:22:25.142190+00:00",
+  "last_updated_at": "2026-12-18T21:22:25.142190+00:00",
+  "field_sources": {
+   "event_type": "rule",
+   "relevance": "llm"
+  },
+  "skip_reason": "small release: feature, low relevance",
+  "rules": "9168f9e0b521",
+  "topic": null,
+  "evidence": [
+   {
+    "id": "lovable:eeb3d05e6fb4c8c7#choose-a-voice-for-voiceovers",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-18-2026",
+    "ts_original": "Fri, 18 Dec 2026 20:40:46 GMT",
+    "ts_utc": "2026-12-18T20:40:46Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-18T21:22:25Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "official",
+    "origin_key": "official:lovable",
+    "independent": true,
+    "quote": "Choose a voice for voiceovers\nWhen you ask for a voiceover or a video with speech, you can now choose the voice before Lovable generates anything. Say that you want to choose it, and Lovable can open a voice picker where you play samples and browse every voice. The voice picker works in Chats and in"
+   }
+  ],
+  "lead": {
+   "order": "official_only",
+   "unofficial_at": null,
+   "unofficial_source": null,
+   "official_at": "2026-12-18T20:40:46Z",
+   "minutes_before_official": null
+  },
+  "release_stage": null,
+  "date_note": null,
+  "interpretation": [
+   "relevance"
+  ],
+  "related": []
+ },
+ {
   "id": "evt-replit-b6002bd5",
   "competitor": "Replit",
   "product": null,

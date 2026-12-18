@@ -1,5 +1,133 @@
 [
  {
+  "id": "live-20261218T212225143083Z",
+  "trigger": "timer",
+  "mode": "live",
+  "decisions": "rules-llm-raises",
+  "started_at": "2026-12-18T21:22:25.143083+00:00",
+  "finished_at": "2026-12-18T21:22:37.260423+00:00",
+  "outcome": "partial",
+  "sources": {
+   "Claude Code": {
+    "status": "changed",
+    "signals": 12,
+    "complete": 1.0,
+    "considered": 12,
+    "shown": 1
+   },
+   "Codex": {
+    "status": "failed",
+    "error": "the page is 44% shorter than last time, so it may be an error page"
+   },
+   "Lovable": {
+    "status": "changed",
+    "signals": 56,
+    "complete": 1.0,
+    "considered": 56,
+    "shown": 6
+   },
+   "Bolt": {
+    "status": "unchanged",
+    "signals": 6,
+    "complete": 1.0,
+    "considered": 6,
+    "shown": 2
+   },
+   "Replit": {
+    "status": "unchanged",
+    "signals": 8,
+    "complete": 1.0,
+    "considered": 8,
+    "shown": 1
+   },
+   "v0": {
+    "status": "changed",
+    "signals": 0,
+    "considered": 0,
+    "shown": 0
+   },
+   "Lovable blog": {
+    "status": "unchanged",
+    "signals": 6,
+    "complete": 1.0,
+    "considered": 2,
+    "shown": 1
+   },
+   "Replit blog": {
+    "status": "unchanged",
+    "signals": 3,
+    "complete": 1.0,
+    "considered": 2,
+    "shown": 2
+   },
+   "Bolt blog": {
+    "status": "unchanged",
+    "signals": 0,
+    "considered": 0,
+    "shown": 0
+   },
+   "OpenAI news": {
+    "status": "changed",
+    "signals": 0,
+    "considered": 0,
+    "shown": 0
+   },
+   "Vercel blog": {
+    "status": "changed",
+    "signals": 0,
+    "considered": 0,
+    "shown": 0
+   },
+   "TestingCatalog": {
+    "status": "unchanged",
+    "signals": 5,
+    "complete": 1.0,
+    "considered": 2,
+    "shown": 2
+   },
+   "Hacker News": {
+    "status": "changed",
+    "signals": 6,
+    "complete": 1.0,
+    "considered": 6,
+    "shown": 0
+   },
+   "TechCrunch": {
+    "status": "changed",
+    "signals": 1,
+    "complete": 1.0,
+    "considered": 1,
+    "shown": 1
+   },
+   "TechCrunch by competitor": {
+    "status": "unchanged",
+    "signals": 0,
+    "considered": 0,
+    "shown": 0
+   },
+   "The Verge": {
+    "status": "unchanged",
+    "signals": 0,
+    "considered": 0,
+    "shown": 0
+   }
+  },
+  "counts": {
+   "signals": 95,
+   "items": 2,
+   "skipped": 93,
+   "events": 6,
+   "events_by_status": {
+    "act_now": 2,
+    "routine": 4
+   }
+  },
+  "cost_usd": 0.021615,
+  "errors": [
+   "source Codex failed: the page is 44% shorter than last time, so it may be an error page"
+  ]
+ },
+ {
   "id": "live-20261218T202232166533Z",
   "trigger": "timer",
   "mode": "live",
