@@ -1,8 +1,8 @@
 # Launch brief for Noa
 
-Last good update: Fri 18 Dec 2026, 02:22 (Israel time).
+Last good update: Fri 18 Dec 2026, 03:22 (Israel time).
 
-Do not rely on this page after Fri 18 Dec 2026, 04:22. Then check the sources: [Claude Code](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md), [Codex](https://learn.chatgpt.com/docs/changelog), [Lovable](https://docs.lovable.dev/changelog), [Bolt](https://support.bolt.new/release-notes), [Replit](https://docs.replit.com/updates), [v0](https://v0.app/changelog).
+Do not rely on this page after Fri 18 Dec 2026, 05:22. Then check the sources: [Claude Code](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md), [Codex](https://learn.chatgpt.com/docs/changelog), [Lovable](https://docs.lovable.dev/changelog), [Bolt](https://support.bolt.new/release-notes), [Replit](https://docs.replit.com/updates), [v0](https://v0.app/changelog).
 
 ## Act now
 

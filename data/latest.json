@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-18T00:22:20.542382+00:00",
+ "generated_at": "2026-12-18T01:22:32.203907+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261218T002220542816Z",
+  "id": "live-20261218T012232204261Z",
   "trigger": "timer",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-18T00:22:20.542816+00:00",
-  "finished_at": "2026-12-18T00:22:27.727137+00:00",
+  "started_at": "2026-12-18T01:22:32.204261+00:00",
+  "finished_at": "2026-12-18T01:22:40.024059+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -47,7 +47,7 @@
     "shown": 1
    },
    "v0": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -87,26 +87,26 @@
    },
    "Hacker News": {
     "status": "changed",
-    "signals": 6,
+    "signals": 7,
     "complete": 1.0,
     "considered": 6,
     "shown": 0
    },
    "TechCrunch": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 1,
     "complete": 1.0,
     "considered": 1,
     "shown": 1
    },
    "TechCrunch by competitor": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
    },
    "The Verge": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -122,7 +122,7 @@
   "cost_usd": 0.0,
   "errors": []
  },
- "last_success_at": "2026-12-18T00:22:27.727137+00:00",
+ "last_success_at": "2026-12-18T01:22:40.024059+00:00",
  "inbox": [
   "evt-lovable-c67c12e3",
   "evt-lovable-c033edde",
