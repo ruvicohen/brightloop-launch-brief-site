@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-18T12:37:54.507859+00:00",
+ "generated_at": "2026-12-18T13:08:34.974056+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261218T123754508278Z",
+  "id": "live-20261218T130834974529Z",
   "trigger": "manual",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-18T12:37:54.508278+00:00",
-  "finished_at": "2026-12-18T12:38:02.016686+00:00",
+  "started_at": "2026-12-18T13:08:34.974529+00:00",
+  "finished_at": "2026-12-18T13:08:42.075077+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -92,7 +92,7 @@
     "shown": 2
    },
    "Hacker News": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 5,
     "complete": 1.0,
     "considered": 5,
@@ -112,7 +112,7 @@
     "shown": 0
    },
    "The Verge": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -128,7 +128,7 @@
   "cost_usd": 0.0,
   "errors": []
  },
- "last_success_at": "2026-12-18T12:38:02.016686+00:00",
+ "last_success_at": "2026-12-18T13:08:42.075077+00:00",
  "inbox": [
   "evt-lovable-c67c12e3",
   "evt-lovable-ee12d7ce",
@@ -165,5 +165,20 @@
   "v0",
   "Claude Code",
   "Codex"
- ]
+ ],
+ "run_plan": {
+  "days": [
+   "mon",
+   "tue",
+   "wed",
+   "thu",
+   "fri",
+   "sat",
+   "sun"
+  ],
+  "from": 0,
+  "to": 24,
+  "every": 1
+ },
+ "next_run_at": "2026-12-18T13:22:00+00:00"
 }
