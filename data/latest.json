@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-18T14:17:14.274109+00:00",
+ "generated_at": "2026-12-18T14:22:37.019256+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261218T141714274475Z",
-  "trigger": "manual",
+  "id": "live-20261218T142237020101Z",
+  "trigger": "timer",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-18T14:17:14.274475+00:00",
-  "finished_at": "2026-12-18T14:17:25.398783+00:00",
+  "started_at": "2026-12-18T14:22:37.020101+00:00",
+  "finished_at": "2026-12-18T14:22:43.679993+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -73,7 +73,7 @@
     "shown": 0
    },
    "OpenAI news": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -112,7 +112,7 @@
     "shown": 0
    },
    "The Verge": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -128,7 +128,7 @@
   "cost_usd": 0.0,
   "errors": []
  },
- "last_success_at": "2026-12-18T14:17:25.398783+00:00",
+ "last_success_at": "2026-12-18T14:22:43.679993+00:00",
  "inbox": [
   "evt-lovable-c67c12e3",
   "evt-lovable-ee12d7ce",
@@ -181,5 +181,5 @@
   "to": 24,
   "every": 1
  },
- "next_run_at": "2026-12-18T14:22:00+00:00"
+ "next_run_at": "2026-12-18T15:22:00+00:00"
 }
