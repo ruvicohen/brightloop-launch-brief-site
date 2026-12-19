@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-19T17:30:23.461308+00:00",
+ "generated_at": "2026-12-19T18:22:26.446806+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261219T173023462149Z",
-  "trigger": "manual",
+  "id": "live-20261219T182226447628Z",
+  "trigger": "timer",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-19T17:30:23.462149+00:00",
-  "finished_at": "2026-12-19T17:30:37.854240+00:00",
+  "started_at": "2026-12-19T18:22:26.447628+00:00",
+  "finished_at": "2026-12-19T18:22:32.437741+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -26,7 +26,7 @@
     "shown": 3
    },
    "Lovable": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 48,
     "complete": 1.0,
     "considered": 48,
@@ -73,7 +73,7 @@
     "shown": 0
    },
    "OpenAI news": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -128,7 +128,7 @@
   "cost_usd": 0.0,
   "errors": []
  },
- "last_success_at": "2026-12-19T17:30:37.854240+00:00",
+ "last_success_at": "2026-12-19T18:22:32.437741+00:00",
  "inbox": [
   "evt-claude-code-724af850",
   "evt-lovable-98a4ef86",
@@ -180,5 +180,5 @@
   "to": 24,
   "every": 1
  },
- "next_run_at": "2026-12-19T18:22:00+00:00"
+ "next_run_at": "2026-12-19T19:22:00+00:00"
 }
