@@ -1,5 +1,63 @@
 [
  {
+  "id": "evt-codex-a3bd279c",
+  "competitor": "Codex",
+  "product": "Codex",
+  "title": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases",
+  "summary": null,
+  "event_type": "major_version",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.4,
+  "impact": "unverified",
+  "relevance": "low",
+  "status": "unconfirmed",
+  "action": "Check the Codex changelog (https://learn.chatgpt.com/docs/changelog) for \"Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases\" before using it. Do not post about it yet.",
+  "why": "One report: simonwillison.net/atom/everything (third party, Fri 18 Dec 09:10 IL). No official source among them. First collected 2026-12-19T21:22:32Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-18T07:10:13Z",
+  "reported_local": "Fri 18 Dec 09:10 IL",
+  "first_seen_at": "2026-12-19T21:22:32.462997+00:00",
+  "last_updated_at": "2026-12-19T21:22:32.462997+00:00",
+  "field_sources": {
+   "product": "rule",
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "rules": "1ea73f2d2ac4",
+  "topic": null,
+  "evidence": [
+   {
+    "id": "added:https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/#codex",
+    "source": "simonwillison.net/atom/everything",
+    "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+    "ts_original": "2026-12-18T07:10:13+00:00",
+    "ts_utc": "2026-12-18T07:10:13Z",
+    "ts_precision": "exact",
+    "collected_at": "2026-12-19T21:22:32Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "third_party",
+    "origin_key": "simonwillison.net",
+    "independent": true,
+    "quote": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm"
+   }
+  ],
+  "lead": {
+   "order": "unofficial_only",
+   "unofficial_at": "2026-12-18T07:10:13Z",
+   "unofficial_source": "simonwillison.net/atom/everything",
+   "official_at": null,
+   "minutes_before_official": null
+  },
+  "release_stage": null,
+  "date_note": null,
+  "interpretation": [],
+  "related": []
+ },
+ {
   "id": "evt-claude-code-724af850",
   "competitor": "Claude Code",
   "product": "Claude Code",

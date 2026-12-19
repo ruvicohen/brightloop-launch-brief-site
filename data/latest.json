@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-19T20:22:28.848792+00:00",
+ "generated_at": "2026-12-19T21:22:32.462997+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261219T202228849234Z",
+  "id": "live-20261219T212232463464Z",
   "trigger": "timer",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-19T20:22:28.849234+00:00",
-  "finished_at": "2026-12-19T20:22:34.515937+00:00",
+  "started_at": "2026-12-19T21:22:32.463464+00:00",
+  "finished_at": "2026-12-19T21:22:42.827557+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -105,31 +105,42 @@
     "shown": 0
    },
    "TechCrunch by competitor": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 1,
     "complete": 1.0,
     "considered": 1,
     "shown": 0
    },
    "The Verge": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 0,
     "considered": 0,
     "shown": 0
+   },
+   "simonwillison.net": {
+    "status": "changed",
+    "signals": 1,
+    "url": "https://simonwillison.net/atom/everything/",
+    "complete": 1.0,
+    "considered": 1,
+    "shown": 1
    }
   },
   "counts": {
-   "signals": 99,
-   "items": 0,
+   "signals": 100,
+   "items": 1,
    "skipped": 99,
-   "events": 0,
-   "events_by_status": {}
+   "events": 1,
+   "events_by_status": {
+    "unconfirmed": 1
+   }
   },
-  "cost_usd": 0.0,
+  "cost_usd": 9e-06,
   "errors": []
  },
- "last_success_at": "2026-12-19T20:22:34.515937+00:00",
+ "last_success_at": "2026-12-19T21:22:42.827557+00:00",
  "inbox": [
+  "evt-codex-a3bd279c",
   "evt-claude-code-724af850",
   "evt-lovable-98a4ef86",
   "evt-lovable-ee12d7ce",
@@ -153,7 +164,6 @@
  },
  "saved": {
   "evt-codex-0e6012fd": "2026-12-18T10:56:45+00:00",
-  "evt-codex-52875e8f": "2026-12-18T10:56:48+00:00",
   "evt-replit-4f28fadd": "2026-12-18T13:15:58+00:00"
  },
  "hidden": {},
@@ -180,5 +190,5 @@
   "to": 24,
   "every": 1
  },
- "next_run_at": "2026-12-19T21:22:00+00:00"
+ "next_run_at": "2026-12-19T22:22:00+00:00"
 }
