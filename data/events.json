@@ -1,5 +1,65 @@
 [
  {
+  "id": "evt-lovable-191ae133",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Require SSO for new accounts on your company's email domain",
+  "summary": null,
+  "event_type": "security_default",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [
+   "Enterprise"
+  ],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Sun 20 Dec 00:51 IL). First collected 2026-12-19T23:22:29Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-19T22:51:40Z",
+  "reported_local": "Sun 20 Dec 00:51 IL",
+  "first_seen_at": "2026-12-19T23:22:29.080359+00:00",
+  "last_updated_at": "2026-12-19T23:22:29.080359+00:00",
+  "field_sources": {
+   "event_type": "rule",
+   "affected_plans": "rule"
+  },
+  "skip_reason": "lower priority: docs.lovable.dev already has 3 items this week",
+  "rules": "1ea73f2d2ac4",
+  "topic": null,
+  "evidence": [
+   {
+    "id": "lovable:f7e76392bec66950#require-sso-for-new-accounts-on-your-company-s-email-domain",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-19-2026",
+    "ts_original": "Sat, 19 Dec 2026 22:51:40 GMT",
+    "ts_utc": "2026-12-19T22:51:40Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-19T23:22:29Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "official",
+    "origin_key": "official:lovable",
+    "independent": true,
+    "quote": "Require SSO for new accounts on your company's email domain\nOn Enterprise plans, workspace admins and owners can now enable Require SSO for the workspace's verified domains in Workspace settings → Admin → Identity . New people on those domains can then sign up only through your SSO provider. Existin"
+   }
+  ],
+  "lead": {
+   "order": "official_only",
+   "unofficial_at": null,
+   "unofficial_source": null,
+   "official_at": "2026-12-19T22:51:40Z",
+   "minutes_before_official": null
+  },
+  "release_stage": null,
+  "date_note": null,
+  "interpretation": [],
+  "related": []
+ },
+ {
   "id": "evt-codex-a3bd279c",
   "competitor": "Codex",
   "product": "Codex",
