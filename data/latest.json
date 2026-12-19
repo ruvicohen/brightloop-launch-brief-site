@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-19T12:22:27.680655+00:00",
+ "generated_at": "2026-12-19T13:22:28.221848+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261219T122227681156Z",
+  "id": "live-20261219T132228222232Z",
   "trigger": "timer",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-19T12:22:27.681156+00:00",
-  "finished_at": "2026-12-19T12:22:33.677375+00:00",
+  "started_at": "2026-12-19T13:22:28.222232+00:00",
+  "finished_at": "2026-12-19T13:22:35.689551+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -19,7 +19,7 @@
     "shown": 2
    },
    "Codex": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 13,
     "complete": 1.0,
     "considered": 13,
@@ -47,7 +47,7 @@
     "shown": 0
    },
    "v0": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -112,7 +112,7 @@
     "shown": 0
    },
    "The Verge": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -128,7 +128,7 @@
   "cost_usd": 0.0,
   "errors": []
  },
- "last_success_at": "2026-12-19T12:22:33.677375+00:00",
+ "last_success_at": "2026-12-19T13:22:35.689551+00:00",
  "inbox": [
   "evt-claude-code-724af850",
   "evt-lovable-98a4ef86",
@@ -178,5 +178,5 @@
   "to": 24,
   "every": 1
  },
- "next_run_at": "2026-12-19T13:22:00+00:00"
+ "next_run_at": "2026-12-19T14:22:00+00:00"
 }
