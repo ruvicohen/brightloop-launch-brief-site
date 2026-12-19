@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-19T10:22:31.030972+00:00",
+ "generated_at": "2026-12-19T10:41:39.397833+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261219T102231031339Z",
-  "trigger": "timer",
+  "id": "live-20261219T104139398688Z",
+  "trigger": "schedule",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-19T10:22:31.031339+00:00",
-  "finished_at": "2026-12-19T10:22:36.744025+00:00",
-  "outcome": "partial",
+  "started_at": "2026-12-19T10:41:39.398688+00:00",
+  "finished_at": "2026-12-19T10:41:45.775614+00:00",
+  "outcome": "ok",
   "sources": {
    "Claude Code": {
     "status": "unchanged",
@@ -60,8 +60,10 @@
     "shown": 0
    },
    "Replit blog": {
-    "status": "failed",
-    "error": "HTTP 503"
+    "status": "changed",
+    "signals": 0,
+    "considered": 0,
+    "shown": 0
    },
    "Bolt blog": {
     "status": "unchanged",
@@ -123,11 +125,9 @@
    "events_by_status": {}
   },
   "cost_usd": 0.0,
-  "errors": [
-   "source Replit blog failed: HTTP 503"
-  ]
+  "errors": []
  },
- "last_success_at": "2026-12-19T10:22:36.744025+00:00",
+ "last_success_at": "2026-12-19T10:41:45.775614+00:00",
  "inbox": [
   "evt-claude-code-724af850",
   "evt-lovable-98a4ef86",
