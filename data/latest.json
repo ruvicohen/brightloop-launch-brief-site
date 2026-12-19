@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-19T03:22:25.678785+00:00",
+ "generated_at": "2026-12-19T04:22:28.350130+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261219T032225679088Z",
+  "id": "live-20261219T042228350961Z",
   "trigger": "timer",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-19T03:22:25.679088+00:00",
-  "finished_at": "2026-12-19T03:22:39.361681+00:00",
+  "started_at": "2026-12-19T04:22:28.350961+00:00",
+  "finished_at": "2026-12-19T04:22:41.777043+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -19,7 +19,7 @@
     "shown": 2
    },
    "Codex": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 13,
     "complete": 1.0,
     "considered": 13,
@@ -60,7 +60,7 @@
     "shown": 0
    },
    "Replit blog": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 2,
     "complete": 1.0,
     "considered": 2,
@@ -79,7 +79,7 @@
     "shown": 0
    },
    "Vercel blog": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -99,7 +99,7 @@
     "shown": 0
    },
    "TechCrunch": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -125,12 +125,12 @@
    "events": 0,
    "events_by_status": {}
   },
-  "cost_usd": 0.0777,
+  "cost_usd": 0.074,
   "errors": [
-   "the model was not asked or gave no answer for 48 reports (older ones, at most 20 a run; the next runs go on); the rules decided"
+   "the model was not asked or gave no answer for 28 reports (older ones, at most 20 a run; the next runs go on); the rules decided"
   ]
  },
- "last_success_at": "2026-12-19T03:22:39.361681+00:00",
+ "last_success_at": "2026-12-19T04:22:41.777043+00:00",
  "inbox": [
   "evt-claude-code-724af850",
   "evt-lovable-98a4ef86",
@@ -180,5 +180,5 @@
   "to": 24,
   "every": 1
  },
- "next_run_at": "2026-12-19T04:22:00+00:00"
+ "next_run_at": "2026-12-19T05:22:00+00:00"
 }
