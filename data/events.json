@@ -3367,8 +3367,8 @@
   "confidence": 0.9,
   "impact": "low",
   "relevance": "medium",
-  "status": "this_week",
-  "action": "Add \"New homepage sidebar and templates in Bolt\" to this week's competitor notes.",
+  "status": "routine",
+  "action": "No action needed.",
   "why": "One report: support.bolt.new/release-notes (official, Mon 7 Dec to Sun 13 Dec (week only)). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-07/2026-12-13",
   "reported_local": "Mon 7 Dec to Sun 13 Dec (week only)",
@@ -3378,7 +3378,7 @@
    "event_type": "rule",
    "capabilities": "rule"
   },
-  "skip_reason": null,
+  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
   "rules": "fad20d164a4a",
   "topic": "app",
   "evidence": [
@@ -3497,7 +3497,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "low",
+  "relevance": "medium",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: github.com/anthropics/claude-code/blob/main/CHANGELOG.md (official, Mon 14 Dec 19:01 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -3511,11 +3511,12 @@
    "availability": "rule",
    "affected_plans": "rule",
    "integrations": "rule",
-   "capabilities": "rule"
+   "capabilities": "rule",
+   "relevance": "llm"
   },
-  "skip_reason": "small release: feature, low relevance",
+  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
   "rules": "fad20d164a4a",
-  "topic": null,
+  "topic": "availability",
   "evidence": [
    {
     "id": "@anthropic-ai/claude-code@2.1.347",
@@ -3542,7 +3543,9 @@
   },
   "release_stage": "gated_beta",
   "date_note": null,
-  "interpretation": [],
+  "interpretation": [
+   "relevance"
+  ],
   "related": []
  },
  {
@@ -3865,8 +3868,8 @@
   ],
   "target_audience": null,
   "confidence": 0.9,
-  "impact": "low",
-  "relevance": "low",
+  "impact": "high",
+  "relevance": "high",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: github.com/anthropics/claude-code/blob/main/CHANGELOG.md (official, Mon 7 Dec 21:41 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -3878,11 +3881,13 @@
    "product": "rule",
    "event_type": "rule",
    "integrations": "rule",
-   "capabilities": "rule"
+   "capabilities": "rule",
+   "impact": "llm",
+   "relevance": "llm"
   },
-  "skip_reason": "small release: model_support, low relevance",
+  "skip_reason": "older than 7 days",
   "rules": "fad20d164a4a",
-  "topic": null,
+  "topic": "agent",
   "evidence": [
    {
     "id": "@anthropic-ai/claude-code@2.1.339",
@@ -3909,7 +3914,10 @@
   },
   "release_stage": null,
   "date_note": null,
-  "interpretation": [],
+  "interpretation": [
+   "impact",
+   "relevance"
+  ],
   "related": []
  },
  {
@@ -4087,7 +4095,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "this_week",
   "action": "Add \"Claude Code 2.1.345: Added a way to resume workflows that failed or that you stopped: press `p` in `/workflows`\" to this week's competitor notes.",
   "why": "One report: github.com/anthropics/claude-code/blob/main/CHANGELOG.md (official, Thu 10 Dec 21:01 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -4100,11 +4108,12 @@
    "event_type": "rule",
    "affected_plans": "rule",
    "integrations": "rule",
-   "capabilities": "rule"
+   "capabilities": "rule",
+   "relevance": "llm"
   },
   "skip_reason": null,
   "rules": "fad20d164a4a",
-  "topic": "agent",
+  "topic": null,
   "evidence": [
    {
     "id": "@anthropic-ai/claude-code@2.1.345",
@@ -4131,7 +4140,9 @@
   },
   "release_stage": null,
   "date_note": null,
-  "interpretation": [],
+  "interpretation": [
+   "relevance"
+  ],
   "related": []
  },
  {
@@ -4225,10 +4236,10 @@
   "integrations": [],
   "target_audience": null,
   "confidence": 0.9,
-  "impact": "low",
-  "relevance": "low",
-  "status": "routine",
-  "action": "No action needed.",
+  "impact": "high",
+  "relevance": "high",
+  "status": "act_now",
+  "action": "Read the source for \"Codex: Chat and Work are now in one place\", then decide today whether Brightloop should respond.",
   "why": "One report: learn.chatgpt.com/docs/changelog (official, Mon 14 Dec (day only)). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-14",
   "reported_local": "Mon 14 Dec (day only)",
@@ -4238,11 +4249,13 @@
    "product": "rule",
    "event_type": "rule",
    "availability": "rule",
-   "affected_plans": "rule"
+   "affected_plans": "rule",
+   "impact": "llm",
+   "relevance": "llm"
   },
-  "skip_reason": "small release: feature, low relevance",
+  "skip_reason": null,
   "rules": "fad20d164a4a",
-  "topic": null,
+  "topic": "pricing",
   "evidence": [
    {
     "id": "codex:codex-2026-12-14-chat-and-work",
@@ -4269,7 +4282,10 @@
   },
   "release_stage": "shipped",
   "date_note": null,
-  "interpretation": [],
+  "interpretation": [
+   "impact",
+   "relevance"
+  ],
   "related": []
  },
  {
@@ -4285,7 +4301,7 @@
   "integrations": [],
   "target_audience": null,
   "confidence": 0.9,
-  "impact": "low",
+  "impact": "high",
   "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
@@ -4295,9 +4311,10 @@
   "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
   "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
   "field_sources": {
-   "event_type": "rule"
+   "event_type": "rule",
+   "impact": "llm"
   },
-  "skip_reason": "small release: feature, low relevance",
+  "skip_reason": "lower priority: learn.chatgpt.com already has 3 items this week",
   "rules": "fad20d164a4a",
   "topic": null,
   "evidence": [
@@ -4326,7 +4343,9 @@
   },
   "release_stage": null,
   "date_note": null,
-  "interpretation": [],
+  "interpretation": [
+   "impact"
+  ],
   "related": []
  },
  {
