@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-19T17:22:24.883718+00:00",
+ "generated_at": "2026-12-19T17:30:23.461308+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261219T172224885589Z",
-  "trigger": "timer",
+  "id": "live-20261219T173023462149Z",
+  "trigger": "manual",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-19T17:22:24.885589+00:00",
-  "finished_at": "2026-12-19T17:22:30.341886+00:00",
+  "started_at": "2026-12-19T17:30:23.462149+00:00",
+  "finished_at": "2026-12-19T17:30:37.854240+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -16,10 +16,10 @@
     "signals": 12,
     "complete": 1.0,
     "considered": 12,
-    "shown": 2
+    "shown": 3
    },
    "Codex": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 13,
     "complete": 1.0,
     "considered": 13,
@@ -37,7 +37,7 @@
     "signals": 6,
     "complete": 1.0,
     "considered": 6,
-    "shown": 1
+    "shown": 2
    },
    "Replit": {
     "status": "unchanged",
@@ -47,7 +47,7 @@
     "shown": 0
    },
    "v0": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -73,7 +73,7 @@
     "shown": 0
    },
    "OpenAI news": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -99,7 +99,7 @@
     "shown": 0
    },
    "TechCrunch": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -128,11 +128,10 @@
   "cost_usd": 0.0,
   "errors": []
  },
- "last_success_at": "2026-12-19T17:22:30.341886+00:00",
+ "last_success_at": "2026-12-19T17:30:37.854240+00:00",
  "inbox": [
   "evt-claude-code-724af850",
   "evt-lovable-98a4ef86",
-  "evt-lovable-c67c12e3",
   "evt-lovable-ee12d7ce",
   "evt-replit-4f28fadd",
   "evt-claude-code-1a34b7bb",
@@ -141,12 +140,15 @@
   "evt-codex-d0709e96",
   "evt-replit-d450dbdf",
   "evt-bolt-2bba801e",
+  "evt-bolt-84c4cebf",
+  "evt-claude-code-39bc3233",
   "evt-claude-code-ea8c780f",
   "evt-codex-52875e8f",
+  "evt-lovable-7ae82993",
   "evt-lovable-89c363e3"
  ],
  "filtered": {
-  "routine": 114,
+  "routine": 112,
   "rumour": 6
  },
  "saved": {
