@@ -1,8 +1,8 @@
 # Launch brief for Noa
 
-Last good update: Sat 19 Dec 2026, 02:22 (Israel time).
+Last good update: Sat 19 Dec 2026, 03:22 (Israel time).
 
-Do not rely on this page after Sat 19 Dec 2026, 04:22. Then check the sources: [Claude Code](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md), [Codex](https://learn.chatgpt.com/docs/changelog), [Lovable](https://docs.lovable.dev/changelog), [Bolt](https://support.bolt.new/release-notes), [Replit](https://docs.replit.com/updates), [v0](https://v0.app/changelog), [Lovable blog](https://lovable.dev/blog), [Replit blog](https://replit.com/blog), [Bolt blog](https://bolt.new/blog/category/product), [OpenAI news](https://openai.com/news/), [Vercel blog](https://vercel.com/blog), [TestingCatalog](https://www.testingcatalog.com/), [Hacker News](https://news.ycombinator.com/), [TechCrunch](https://techcrunch.com/category/artificial-intelligence/), [TechCrunch by competitor](https://techcrunch.com/tag/replit/), [The Verge](https://www.theverge.com/ai-artificial-intelligence).
+Do not rely on this page after Sat 19 Dec 2026, 05:22. Then check the sources: [Claude Code](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md), [Codex](https://learn.chatgpt.com/docs/changelog), [Lovable](https://docs.lovable.dev/changelog), [Bolt](https://support.bolt.new/release-notes), [Replit](https://docs.replit.com/updates), [v0](https://v0.app/changelog), [Lovable blog](https://lovable.dev/blog), [Replit blog](https://replit.com/blog), [Bolt blog](https://bolt.new/blog/category/product), [OpenAI news](https://openai.com/news/), [Vercel blog](https://vercel.com/blog), [TestingCatalog](https://www.testingcatalog.com/), [Hacker News](https://news.ycombinator.com/), [TechCrunch](https://techcrunch.com/category/artificial-intelligence/), [TechCrunch by competitor](https://techcrunch.com/tag/replit/), [The Verge](https://www.theverge.com/ai-artificial-intelligence).
 
 ## Act now
 
@@ -12,18 +12,21 @@ Do not rely on this page after Sat 19 Dec 2026, 04:22. Then check the sources: [
 - **Lovable: Chat connectors: Instagram** (Fri 18 Dec 22:40 IL)
   - Next: Read the source for "Lovable: Chat connectors: Instagram", then decide today whether Brightloop should respond.
   - Confidence 90%, impact high, relevance high. Source: [docs.​lovable.​dev/changelog](https://docs.lovable.dev/changelog#dec-18-2026)
-- **Lovable: Create videos and images from templates** (Fri 18 Dec 00:06 IL)
-  - Next: Read the source for "Lovable: Create videos and images from templates", then decide today whether Brightloop should respond.
-  - Confidence 90%, impact high, relevance high. Source: [docs.​lovable.​dev/changelog](https://docs.lovable.dev/changelog#dec-17-2026)
 - **Replit Cloud Agents now keep your apps safe with OpenAI Daybreak Trusted Access** (Thu 17 Dec 18:00 IL)
   - Next: Read the source for "Replit Cloud Agents now keep your apps safe with OpenAI Daybreak Trusted Access", then decide today whether Brightloop should respond.
   - Confidence 90%, impact high, relevance high. Source: [replit.​com/blog/openai-daybreak-early-access](https://replit.com/blog/openai-daybreak-early-access)
+- **Codex CLI 0.178.0: New chats default to GPT-6.3 Astra for eligible consumer and business accounts with no model configured** (Wed 16 Dec 00:19 IL)
+  - Next: Read the source for "Codex CLI 0.178.0: New chats default to GPT-6.3 Astra for eligible consumer and business accounts with no model configured", then decide today whether Brightloop should respond.
+  - Confidence 90%, impact high, relevance high. Source: [learn.​chatgpt.​com/docs/changelog](https://learn.chatgpt.com/docs/changelog#github-release-483942721)
 
 ## This week
 
 - **Lovable: Single sign-on and verified domains on every plan** (Fri 18 Dec 00:06 IL)
   - Next: Add "Lovable: Single sign-on and verified domains on every plan" to this week's competitor notes.
   - Confidence 90%, impact medium, relevance medium. Source: [docs.​lovable.​dev/changelog](https://docs.lovable.dev/changelog#dec-16-2026)
+- **Lovable: Create videos and images from templates** (Fri 18 Dec 00:06 IL)
+  - Next: Add "Lovable: Create videos and images from templates" to this week's competitor notes.
+  - Confidence 90%, impact high, relevance low. Source: [docs.​lovable.​dev/changelog](https://docs.lovable.dev/changelog#dec-17-2026)
 - **Codex CLI 0.177.3: GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI** (Sat 12 Dec 01:31 IL)
   - Next: Add "Codex CLI 0.177.3: GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI" to this week's competitor notes.
   - Confidence 90%, impact high, relevance high. Source: [learn.​chatgpt.​com/docs/changelog](https://learn.chatgpt.com/docs/changelog#github-release-478976751)
@@ -52,4 +55,4 @@ Do not rely on this page after Sat 19 Dec 2026, 04:22. Then check the sources: [
   - Next: Check the Codex changelog (https://learn.chatgpt.com/docs/changelog) for "Codex: OpenAI prepares model preview waitlist under Trusted Access" before using it. Do not post about it yet.
   - Confidence 40%, impact unverified, relevance medium. Source: [www.​testingcatalog.​com/openai-prepares-model-preview-waitlist-under-trusted-access/](https://www.testingcatalog.com/openai-prepares-model-preview-waitlist-under-trusted-access/)
 
-Not shown from the last 7 days: 115 routine, 6 rumour.
+Not shown from the last 7 days: 114 routine, 6 rumour.

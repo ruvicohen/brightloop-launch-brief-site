@@ -1434,7 +1434,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Tue 15 Dec 16:27 IL). First collected 2026-12-17T22:22:20Z. Compared with stored events and this run's reports by text and time rules.",
@@ -1443,11 +1443,12 @@
   "first_seen_at": "2026-12-17T22:22:20.900971+00:00",
   "last_updated_at": "2026-12-17T22:22:20.900971+00:00",
   "field_sources": {
-   "event_type": "rule"
+   "event_type": "rule",
+   "relevance": "llm"
   },
-  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
+  "skip_reason": "small release: feature, low relevance",
   "rules": "fad20d164a4a",
-  "topic": "app",
+  "topic": null,
   "evidence": [
    {
     "id": "lovable:fdf4ae5ab58f452a#record-your-voice-for-a-voiceover",
@@ -1474,7 +1475,9 @@
   },
   "release_stage": null,
   "date_note": null,
-  "interpretation": [],
+  "interpretation": [
+   "relevance"
+  ],
   "related": []
  },
  {
@@ -1491,20 +1494,21 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "high",
-  "relevance": "high",
-  "status": "act_now",
-  "action": "Read the source for \"Lovable: Create videos and images from templates\", then decide today whether Brightloop should respond.",
+  "relevance": "low",
+  "status": "this_week",
+  "action": "Add \"Lovable: Create videos and images from templates\" to this week's competitor notes.",
   "why": "One report: docs.lovable.dev/changelog (official, Fri 18 Dec 00:06 IL). First collected 2026-12-17T22:22:20Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-17T22:06:49Z",
   "reported_local": "Fri 18 Dec 00:06 IL",
   "first_seen_at": "2026-12-17T22:22:20.900971+00:00",
   "last_updated_at": "2026-12-17T22:22:20.900971+00:00",
   "field_sources": {
-   "event_type": "rule"
+   "event_type": "rule",
+   "relevance": "llm"
   },
   "skip_reason": null,
   "rules": "fad20d164a4a",
-  "topic": "app",
+  "topic": null,
   "evidence": [
    {
     "id": "lovable:3b557d8e99fca144#create-videos-and-images-from-templates",
@@ -1531,7 +1535,9 @@
   },
   "release_stage": null,
   "date_note": null,
-  "interpretation": [],
+  "interpretation": [
+   "relevance"
+  ],
   "related": []
  },
  {
@@ -1622,7 +1628,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "low",
+  "relevance": "medium",
   "status": "routine",
   "action": "No action needed.",
   "why": "2 reports merged: docs.lovable.dev/changelog (official, Thu 17 Dec 18:08 IL); docs.lovable.dev/changelog (official, Fri 18 Dec 00:06 IL). They come from 1 independent origin; copies add no weight. First collected 2026-12-17T16:22:21Z. Compared with stored events and this run's reports by text and time rules.",
@@ -1631,11 +1637,12 @@
   "first_seen_at": "2026-12-17T16:22:21.748427+00:00",
   "last_updated_at": "2026-12-17T16:22:21.748427+00:00",
   "field_sources": {
-   "event_type": "rule"
+   "event_type": "rule",
+   "relevance": "llm"
   },
-  "skip_reason": "small release: feature, low relevance",
+  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
   "rules": "fad20d164a4a",
-  "topic": null,
+  "topic": "agent",
   "evidence": [
    {
     "id": "lovable:3e92cb3c0668bb44#extended-retention-models-are-enabled-in-enterprise-workspaces",
@@ -1677,7 +1684,9 @@
   },
   "release_stage": null,
   "date_note": null,
-  "interpretation": [],
+  "interpretation": [
+   "relevance"
+  ],
   "related": []
  },
  {
@@ -1997,10 +2006,10 @@
   ],
   "target_audience": null,
   "confidence": 0.9,
-  "impact": "low",
-  "relevance": "low",
-  "status": "routine",
-  "action": "No action needed.",
+  "impact": "high",
+  "relevance": "high",
+  "status": "act_now",
+  "action": "Read the source for \"Codex CLI 0.178.0: New chats default to GPT-6.3 Astra for eligible consumer and business accounts with no model configured\", then decide today whether Brightloop should respond.",
   "why": "One report: learn.chatgpt.com/docs/changelog (official, Wed 16 Dec 00:19 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-15T22:19:09Z",
   "reported_local": "Wed 16 Dec 00:19 IL",
@@ -2010,11 +2019,13 @@
    "product": "rule",
    "event_type": "rule",
    "integrations": "rule",
-   "capabilities": "rule"
+   "capabilities": "rule",
+   "impact": "llm",
+   "relevance": "llm"
   },
-  "skip_reason": "small release: model_support, low relevance",
+  "skip_reason": null,
   "rules": "fad20d164a4a",
-  "topic": null,
+  "topic": "agent",
   "evidence": [
    {
     "id": "@openai/codex@0.178.0",
@@ -2041,7 +2052,10 @@
   },
   "release_stage": null,
   "date_note": null,
-  "interpretation": [],
+  "interpretation": [
+   "impact",
+   "relevance"
+  ],
   "related": [
    {
     "id": "evt-lovable-6c0217e9",
@@ -2968,7 +2982,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "2 reports merged: github.com/anthropics/claude-code/blob/main/CHANGELOG.md (official, Wed 16 Dec 17:17 IL); news.ycombinator.com/item?id=50941680 (anonymous, Thu 17 Dec 22:01 IL). They come from 1 independent origin; copies add no weight. First collected 2026-12-16T21:08:58Z. Compared with stored events and this run's reports by text and time rules.",
@@ -2981,11 +2995,12 @@
    "event_type": "rule",
    "availability": "rule",
    "integrations": "rule",
-   "capabilities": "rule"
+   "capabilities": "rule",
+   "relevance": "llm"
   },
-  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
+  "skip_reason": "small release: feature, low relevance",
   "rules": "fad20d164a4a",
-  "topic": "availability",
+  "topic": null,
   "evidence": [
    {
     "id": "@anthropic-ai/claude-code@2.1.349",
@@ -3027,7 +3042,9 @@
   },
   "release_stage": "gated_beta",
   "date_note": null,
-  "interpretation": [],
+  "interpretation": [
+   "relevance"
+  ],
   "related": []
  },
  {

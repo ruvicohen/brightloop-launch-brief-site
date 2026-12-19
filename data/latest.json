@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-19T00:22:24.661695+00:00",
+ "generated_at": "2026-12-19T01:22:37.521354+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261219T002224662032Z",
+  "id": "live-20261219T012237521988Z",
   "trigger": "timer",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-19T00:22:24.662032+00:00",
-  "finished_at": "2026-12-19T00:22:40.112134+00:00",
+  "started_at": "2026-12-19T01:22:37.521988+00:00",
+  "finished_at": "2026-12-19T01:22:54.128931+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -23,7 +23,7 @@
     "signals": 13,
     "complete": 1.0,
     "considered": 13,
-    "shown": 1
+    "shown": 2
    },
    "Lovable": {
     "status": "unchanged",
@@ -47,7 +47,7 @@
     "shown": 0
    },
    "v0": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -126,12 +126,12 @@
    "events": 0,
    "events_by_status": {}
   },
-  "cost_usd": 0.081,
+  "cost_usd": 0.0938,
   "errors": [
-   "the model was not asked or gave no answer for 108 reports (older ones, at most 20 a run; the next runs go on); the rules decided"
+   "the model was not asked or gave no answer for 88 reports (older ones, at most 20 a run; the next runs go on); the rules decided"
   ]
  },
- "last_success_at": "2026-12-19T00:22:40.112134+00:00",
+ "last_success_at": "2026-12-19T01:22:54.128931+00:00",
  "inbox": [
   "evt-claude-code-724af850",
   "evt-lovable-98a4ef86",
@@ -139,6 +139,7 @@
   "evt-lovable-ee12d7ce",
   "evt-replit-4f28fadd",
   "evt-claude-code-1a34b7bb",
+  "evt-codex-0e6012fd",
   "evt-codex-ccc05fdc",
   "evt-codex-d0709e96",
   "evt-replit-d450dbdf",
@@ -148,7 +149,7 @@
   "evt-lovable-89c363e3"
  ],
  "filtered": {
-  "routine": 115,
+  "routine": 114,
   "rumour": 6
  },
  "saved": {
@@ -180,5 +181,5 @@
   "to": 24,
   "every": 1
  },
- "next_run_at": "2026-12-19T01:22:00+00:00"
+ "next_run_at": "2026-12-19T02:22:00+00:00"
 }
