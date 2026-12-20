@@ -1,5 +1,307 @@
 [
  {
+  "id": "evt-replit-befa2448",
+  "competitor": "Replit",
+  "product": null,
+  "title": "Replit: Use updated light and dark themes across web, Mobile App, and Desktop App",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "low",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.replit.com/updates/2026/12/18/changelog (official, Fri 18 Dec (day only)). First collected 2026-12-20T10:22:26Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-18",
+  "reported_local": "Fri 18 Dec (day only)",
+  "first_seen_at": "2026-12-20T10:22:26.481970+00:00",
+  "last_updated_at": "2026-12-20T10:22:26.481970+00:00",
+  "field_sources": {
+   "event_type": "rule",
+   "relevance": "llm"
+  },
+  "skip_reason": "small release: feature, low relevance",
+  "rules": "e117e869378c",
+  "topic": null,
+  "evidence": [
+   {
+    "id": "replit:2026-12-18#use-updated-light-and-dark-themes-across-web-mobile-app-and-desktop-app",
+    "source": "docs.replit.com/updates/2026/12/18/changelog",
+    "url": "https://docs.replit.com/updates/2026/12/18/changelog#use-updated-light-and-dark-themes-across-web-mobile-app-and-desktop-app",
+    "ts_original": "2026-12-18",
+    "ts_utc": "2026-12-18",
+    "ts_precision": "day",
+    "collected_at": "2026-12-20T10:22:26Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "official",
+    "origin_key": "official:replit",
+    "independent": true,
+    "quote": "Use updated light and dark themes across web, Mobile App, and Desktop App\nLight and dark themes across web, Mobile App, and Desktop App now use updated color palettes for cleaner contrast and readability throughout Replit."
+   }
+  ],
+  "lead": {
+   "order": "official_only",
+   "unofficial_at": null,
+   "unofficial_source": null,
+   "official_at": "2026-12-18",
+   "minutes_before_official": null
+  },
+  "release_stage": null,
+  "date_note": null,
+  "interpretation": [
+   "relevance"
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-replit-bf06614e",
+  "competitor": "Replit",
+  "product": null,
+  "title": "Replit: Open a new chat faster with Cmd+K then Enter",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "low",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.replit.com/updates/2026/12/18/changelog (official, Fri 18 Dec (day only)). First collected 2026-12-20T10:22:26Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-18",
+  "reported_local": "Fri 18 Dec (day only)",
+  "first_seen_at": "2026-12-20T10:22:26.481970+00:00",
+  "last_updated_at": "2026-12-20T10:22:26.481970+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": "small release: feature, low relevance",
+  "rules": "e117e869378c",
+  "topic": null,
+  "evidence": [
+   {
+    "id": "replit:2026-12-18#open-a-new-chat-faster-with-cmd-k-then-enter",
+    "source": "docs.replit.com/updates/2026/12/18/changelog",
+    "url": "https://docs.replit.com/updates/2026/12/18/changelog#open-a-new-chat-faster-with-cmd-k-then-enter",
+    "ts_original": "2026-12-18",
+    "ts_utc": "2026-12-18",
+    "ts_precision": "day",
+    "collected_at": "2026-12-20T10:22:26Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "official",
+    "origin_key": "official:replit",
+    "independent": true,
+    "quote": "Open a new chat faster with Cmd+K then Enter\nPress Cmd+K (Mac) or Ctrl+K (Windows and Linux), then Enter, to open New chat right away without waiting for search results to load."
+   }
+  ],
+  "lead": {
+   "order": "official_only",
+   "unofficial_at": null,
+   "unofficial_source": null,
+   "official_at": "2026-12-18",
+   "minutes_before_official": null
+  },
+  "release_stage": null,
+  "date_note": null,
+  "interpretation": [],
+  "related": []
+ },
+ {
+  "id": "evt-replit-c2546a89",
+  "competitor": "Replit",
+  "product": "Database",
+  "title": "Replit: Validate database migrations and monitor production queries",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [
+   "Opt out of publish migrations: Apps that manage their own schema changes can turn off Replit-managed migrations during publish.",
+   "Production Monitoring tab: Inspect live Active queries and Query performance stats for any production database in the Database tool."
+  ],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "low",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.replit.com/updates/2026/12/18/changelog (official, Fri 18 Dec (day only)). First collected 2026-12-20T10:22:26Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-18",
+  "reported_local": "Fri 18 Dec (day only)",
+  "first_seen_at": "2026-12-20T10:22:26.481970+00:00",
+  "last_updated_at": "2026-12-20T10:22:26.481970+00:00",
+  "field_sources": {
+   "product": "rule",
+   "event_type": "rule",
+   "capabilities": "rule"
+  },
+  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
+  "rules": "e117e869378c",
+  "topic": "backend",
+  "evidence": [
+   {
+    "id": "replit:2026-12-18#validate-database-migrations-and-monitor-production-queries",
+    "source": "docs.replit.com/updates/2026/12/18/changelog",
+    "url": "https://docs.replit.com/updates/2026/12/18/changelog#validate-database-migrations-and-monitor-production-queries",
+    "ts_original": "2026-12-18",
+    "ts_utc": "2026-12-18",
+    "ts_precision": "day",
+    "collected_at": "2026-12-20T10:22:26Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "official",
+    "origin_key": "official:replit",
+    "independent": true,
+    "quote": "Validate database migrations and monitor production queries\nReplit Database now includes an upgraded migration engine, stronger Replit guardrails, and more reliable backups and point-in-time recovery (PITR). It also adds these publishing and monitoring features:\n* Schema migration validation: Replit"
+   }
+  ],
+  "lead": {
+   "order": "official_only",
+   "unofficial_at": null,
+   "unofficial_source": null,
+   "official_at": "2026-12-18",
+   "minutes_before_official": null
+  },
+  "release_stage": null,
+  "date_note": null,
+  "interpretation": [],
+  "related": []
+ },
+ {
+  "id": "evt-replit-c7e1e6b8",
+  "competitor": "Replit",
+  "product": null,
+  "title": "Dictate anywhere with Replit Voice (Beta) on the Replit Desktop App",
+  "summary": null,
+  "event_type": "availability_change",
+  "availability": "beta",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "high",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.replit.com/updates/2026/12/18/changelog (official, Fri 18 Dec (day only)). First collected 2026-12-20T10:22:26Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-18",
+  "reported_local": "Fri 18 Dec (day only)",
+  "first_seen_at": "2026-12-20T10:22:26.481970+00:00",
+  "last_updated_at": "2026-12-20T10:22:26.481970+00:00",
+  "field_sources": {
+   "event_type": "rule",
+   "availability": "rule",
+   "impact": "llm",
+   "relevance": "llm"
+  },
+  "skip_reason": "lower priority: low relevance, and this week's list has no room for it",
+  "rules": "e117e869378c",
+  "topic": null,
+  "evidence": [
+   {
+    "id": "replit:2026-12-18#dictate-anywhere-with-replit-voice-beta-on-the-replit-desktop-app",
+    "source": "docs.replit.com/updates/2026/12/18/changelog",
+    "url": "https://docs.replit.com/updates/2026/12/18/changelog#dictate-anywhere-with-replit-voice-beta-on-the-replit-desktop-app",
+    "ts_original": "2026-12-18",
+    "ts_utc": "2026-12-18",
+    "ts_precision": "day",
+    "collected_at": "2026-12-20T10:22:26Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "official",
+    "origin_key": "official:replit",
+    "independent": true,
+    "quote": "Dictate anywhere with Replit Voice (Beta) on the Replit Desktop App\nReplit Voice is now available in Beta on the Replit Desktop App v1.1.37 for Mac and Windows. Use system-wide voice dictation from any app with a customizable keyboard shortcut, or use Send to Replit to start a new chat from anywhere"
+   }
+  ],
+  "lead": {
+   "order": "official_only",
+   "unofficial_at": null,
+   "unofficial_source": null,
+   "official_at": "2026-12-18",
+   "minutes_before_official": null
+  },
+  "release_stage": "gated_beta",
+  "date_note": null,
+  "interpretation": [
+   "impact",
+   "relevance"
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-replit-eb898e64",
+  "competitor": "Replit",
+  "product": null,
+  "title": "Replit: Control outbound internet access with Network Policies",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [
+   "Built-in Replit presets: Attach read-only presets managed by Replit, including Replit Core, Source Control & Connectors, Replit Databases, and Replit Tunnels."
+  ],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "low",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.replit.com/updates/2026/12/18/changelog (official, Fri 18 Dec (day only)). First collected 2026-12-20T10:22:26Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-18",
+  "reported_local": "Fri 18 Dec (day only)",
+  "first_seen_at": "2026-12-20T10:22:26.481970+00:00",
+  "last_updated_at": "2026-12-20T10:22:26.481970+00:00",
+  "field_sources": {
+   "event_type": "rule",
+   "capabilities": "rule"
+  },
+  "skip_reason": "small release: feature, low relevance",
+  "rules": "e117e869378c",
+  "topic": null,
+  "evidence": [
+   {
+    "id": "replit:2026-12-18#control-outbound-internet-access-with-network-policies",
+    "source": "docs.replit.com/updates/2026/12/18/changelog",
+    "url": "https://docs.replit.com/updates/2026/12/18/changelog#control-outbound-internet-access-with-network-policies",
+    "ts_original": "2026-12-18",
+    "ts_utc": "2026-12-18",
+    "ts_precision": "day",
+    "collected_at": "2026-12-20T10:22:26Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "official",
+    "origin_key": "official:replit",
+    "independent": true,
+    "quote": "Control outbound internet access with Network Policies\nSandbox Network Policies are now live for Enterprise workspaces to control outbound internet access for Development Environments and Projects. Set each Development Environment or Project to Full access or Limited (which defaults to denying outbo"
+   }
+  ],
+  "lead": {
+   "order": "official_only",
+   "unofficial_at": null,
+   "unofficial_source": null,
+   "official_at": "2026-12-18",
+   "minutes_before_official": null
+  },
+  "release_stage": null,
+  "date_note": null,
+  "interpretation": [],
+  "related": []
+ },
+ {
   "id": "evt-lovable-191ae133",
   "competitor": "Lovable",
   "product": null,
@@ -1900,7 +2202,7 @@
   "relevance": "high",
   "status": "act_now",
   "action": "Read the source for \"Replit Cloud Agents now keep your apps safe with OpenAI Daybreak Trusted Access\", then decide today whether Brightloop should respond.",
-  "why": "One report: replit.com/blog/openai-daybreak-early-access (official, Thu 17 Dec 18:00 IL). One report gives a time later than the moment we read it, so its date may be wrong. First collected 2026-12-17T07:58:34Z. Compared with stored events and this run's reports by text and time rules.",
+  "why": "2 reports merged: replit.com/blog/openai-daybreak-early-access (official, Thu 17 Dec 18:00 IL); docs.replit.com/updates/2026/12/18/changelog (official, Fri 18 Dec (day only)). They come from 1 independent origin; copies add no weight. One report gives a time later than the moment we read it, so its date may be wrong. First collected 2026-12-17T07:58:34Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-17T16:00:00Z",
   "reported_local": "Thu 17 Dec 18:00 IL",
   "first_seen_at": "2026-12-17T07:58:34.783774+00:00",
@@ -1928,13 +2230,31 @@
     "origin_key": "official:replit",
     "independent": true,
     "quote": "Replit Cloud Agents now keep your apps safe with OpenAI Daybreak Trusted Access\nIn October, critical vulnerabilities surfaced across software that much of the internet depends on. AI is making flaws faster to find and faster to exploit, and every company now faces the same two questions about its ow"
+   },
+   {
+    "id": "replit:2026-12-18#join-the-openai-daybreak-security-scanning-early-access-waitlist",
+    "source": "docs.replit.com/updates/2026/12/18/changelog",
+    "url": "https://docs.replit.com/updates/2026/12/18/changelog#join-the-openai-daybreak-security-scanning-early-access-waitlist",
+    "ts_original": "2026-12-18",
+    "ts_utc": "2026-12-18",
+    "ts_precision": "day",
+    "collected_at": "2026-12-20T10:22:26Z",
+    "flags": [
+     "joined_by_model",
+     "rule_group:448488e6"
+    ],
+    "previous_text": null,
+    "tier": "official",
+    "origin_key": "official:replit",
+    "independent": false,
+    "quote": "Join the OpenAI Daybreak security scanning early access waitlist\nEnterprise customers can now join the early access waitlist for security scanning in Replit Cloud Agents powered by OpenAI Daybreak Trusted Access. Authorized members start a scan with /scan in a Cloud Agents chat to review source code"
    }
   ],
   "lead": {
    "order": "official_only",
    "unofficial_at": null,
    "unofficial_source": null,
-   "official_at": "2026-12-17T16:00:00Z",
+   "official_at": "2026-12-18",
    "minutes_before_official": null
   },
   "release_stage": null,
@@ -2923,21 +3243,25 @@
   "availability": "unknown",
   "capabilities": [],
   "affected_plans": [],
-  "integrations": [],
+  "integrations": [
+   "GitHub",
+   "GitLab"
+  ],
   "target_audience": null,
   "confidence": 0.9,
   "impact": "medium",
   "relevance": "medium",
   "status": "this_week",
   "action": "Add \"Replit Cloud Agents can now review pull requests\" to this week's competitor notes.",
-  "why": "One report: replit.com/blog/cloud-agents-code-review (official, Wed 16 Dec 19:00 IL). First collected 2026-12-17T02:30:39Z. Compared with stored events and this run's reports by text and time rules.",
+  "why": "2 reports merged: replit.com/blog/cloud-agents-code-review (official, Wed 16 Dec 19:00 IL); docs.replit.com/updates/2026/12/18/changelog (official, Fri 18 Dec (day only)). They come from 1 independent origin; copies add no weight. First collected 2026-12-17T02:30:39Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-16T17:00:00Z",
   "reported_local": "Wed 16 Dec 19:00 IL",
   "first_seen_at": "2026-12-17T02:30:39.896726+00:00",
   "last_updated_at": "2026-12-17T02:30:39.896726+00:00",
   "field_sources": {
    "product": "rule",
-   "event_type": "rule"
+   "event_type": "rule",
+   "integrations": "rule"
   },
   "skip_reason": null,
   "rules": "e117e869378c",
@@ -2957,6 +3281,21 @@
     "origin_key": "official:replit",
     "independent": true,
     "quote": "Replit Cloud Agents can now review pull requests\nSoftware development is moving to the cloud. A coding agent needs more than a copy of your code. It needs the right dependencies, a database and the services your app runs on. Run several agents at once and each needs room to build and test changes wi"
+   },
+   {
+    "id": "replit:2026-12-18#review-pull-requests-with-replit-code-reviewer-for-cloud-agents",
+    "source": "docs.replit.com/updates/2026/12/18/changelog",
+    "url": "https://docs.replit.com/updates/2026/12/18/changelog#review-pull-requests-with-replit-code-reviewer-for-cloud-agents",
+    "ts_original": "2026-12-18",
+    "ts_utc": "2026-12-18",
+    "ts_precision": "day",
+    "collected_at": "2026-12-20T10:22:26Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "official",
+    "origin_key": "official:replit",
+    "independent": false,
+    "quote": "Review pull requests with Replit Code Reviewer for Cloud Agents\nReplit Code Reviewer is now live for Cloud Agents workspaces on Replit Enterprise. When someone opens or updates a GitHub pull request or GitLab merge request in a connected repository, Replit reviews a read-only copy of the code automa"
    }
   ],
   "lead": {

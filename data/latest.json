@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-20T09:22:25.300021+00:00",
+ "generated_at": "2026-12-20T10:22:26.481970+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261220T092225300407Z",
+  "id": "live-20261220T102226482460Z",
   "trigger": "timer",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-20T09:22:25.300407+00:00",
-  "finished_at": "2026-12-20T09:22:34.718912+00:00",
+  "started_at": "2026-12-20T10:22:26.482460+00:00",
+  "finished_at": "2026-12-20T10:22:39.477045+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -40,11 +40,11 @@
     "shown": 1
    },
    "Replit": {
-    "status": "unchanged",
-    "signals": 7,
+    "status": "changed",
+    "signals": 14,
     "complete": 1.0,
-    "considered": 7,
-    "shown": 0
+    "considered": 14,
+    "shown": 2
    },
    "v0": {
     "status": "unchanged",
@@ -127,16 +127,20 @@
    }
   },
   "counts": {
-   "signals": 102,
+   "signals": 109,
    "items": 0,
-   "skipped": 102,
-   "events": 0,
-   "events_by_status": {}
+   "skipped": 109,
+   "events": 7,
+   "events_by_status": {
+    "act_now": 1,
+    "routine": 5,
+    "this_week": 1
+   }
   },
-  "cost_usd": 0.0,
+  "cost_usd": 0.026515,
   "errors": []
  },
- "last_success_at": "2026-12-20T09:22:34.718912+00:00",
+ "last_success_at": "2026-12-20T10:22:39.477045+00:00",
  "inbox": [
   "evt-codex-a3bd279c",
   "evt-claude-code-724af850",
@@ -155,7 +159,7 @@
   "evt-lovable-89c363e3"
  ],
  "filtered": {
-  "routine": 115,
+  "routine": 120,
   "rumour": 6
  },
  "saved": {
@@ -187,5 +191,5 @@
   "to": 24,
   "every": 1
  },
- "next_run_at": "2026-12-20T10:22:00+00:00"
+ "next_run_at": "2026-12-20T11:22:00+00:00"
 }

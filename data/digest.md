@@ -1,8 +1,8 @@
 # Launch brief for Noa
 
-Last good update: Sun 20 Dec 2026, 11:22 (Israel time).
+Last good update: Sun 20 Dec 2026, 12:22 (Israel time).
 
-Do not rely on this page after Sun 20 Dec 2026, 13:22. Then check the sources: [Claude Code](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md), [Codex](https://learn.chatgpt.com/docs/changelog), [Lovable](https://docs.lovable.dev/changelog), [Bolt](https://support.bolt.new/release-notes), [Replit](https://docs.replit.com/updates), [v0](https://v0.app/changelog), [Lovable blog](https://lovable.dev/blog), [Replit blog](https://replit.com/blog), [Bolt blog](https://bolt.new/blog/category/product), [OpenAI news](https://openai.com/news/), [Vercel blog](https://vercel.com/blog), [TestingCatalog](https://www.testingcatalog.com/), [Hacker News](https://news.ycombinator.com/), [TechCrunch](https://techcrunch.com/category/artificial-intelligence/), [TechCrunch by competitor](https://techcrunch.com/tag/replit/), [The Verge](https://www.theverge.com/ai-artificial-intelligence), [simonwillison.net](https://simonwillison.net/atom/everything/).
+Do not rely on this page after Sun 20 Dec 2026, 14:22. Then check the sources: [Claude Code](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md), [Codex](https://learn.chatgpt.com/docs/changelog), [Lovable](https://docs.lovable.dev/changelog), [Bolt](https://support.bolt.new/release-notes), [Replit](https://docs.replit.com/updates), [v0](https://v0.app/changelog), [Lovable blog](https://lovable.dev/blog), [Replit blog](https://replit.com/blog), [Bolt blog](https://bolt.new/blog/category/product), [OpenAI news](https://openai.com/news/), [Vercel blog](https://vercel.com/blog), [TestingCatalog](https://www.testingcatalog.com/), [Hacker News](https://news.ycombinator.com/), [TechCrunch](https://techcrunch.com/category/artificial-intelligence/), [TechCrunch by competitor](https://techcrunch.com/tag/replit/), [The Verge](https://www.theverge.com/ai-artificial-intelligence), [simonwillison.net](https://simonwillison.net/atom/everything/).
 
 ## Act now
 
@@ -17,7 +17,7 @@ Do not rely on this page after Sun 20 Dec 2026, 13:22. Then check the sources: [
   - Confidence 90%, impact high, relevance high. Source: [docs.​lovable.​dev/changelog](https://docs.lovable.dev/changelog#dec-16-2026)
 - **Replit Cloud Agents now keep your apps safe with OpenAI Daybreak Trusted Access** (Thu 17 Dec 18:00 IL)
   - Next: Read the source for "Replit Cloud Agents now keep your apps safe with OpenAI Daybreak Trusted Access", then decide today whether Brightloop should respond.
-  - Confidence 90%, impact high, relevance high. Source: [replit.​com/blog/openai-daybreak-early-access](https://replit.com/blog/openai-daybreak-early-access)
+  - Confidence 90%, impact high, relevance high. Source: [replit.​com/blog/openai-daybreak-early-access](https://replit.com/blog/openai-daybreak-early-access), [docs.​replit.​com/updates/2026/12/18/changelog](https://docs.replit.com/updates/2026/12/18/changelog#join-the-openai-daybreak-security-scanning-early-access-waitlist)
 - **Codex: Chat and Work are now in one place** (Mon 14 Dec (day only))
   - Next: Read the source for "Codex: Chat and Work are now in one place", then decide today whether Brightloop should respond.
   - Confidence 90%, impact high, relevance high. Source: [learn.​chatgpt.​com/docs/changelog](https://learn.chatgpt.com/docs/changelog#codex-2026-12-14-chat-and-work)
@@ -35,7 +35,7 @@ Do not rely on this page after Sun 20 Dec 2026, 13:22. Then check the sources: [
   - Confidence 90%, impact high, relevance high. Source: [learn.​chatgpt.​com/docs/changelog](https://learn.chatgpt.com/docs/changelog#github-release-478976751)
 - **Replit Cloud Agents can now review pull requests** (Wed 16 Dec 19:00 IL)
   - Next: Add "Replit Cloud Agents can now review pull requests" to this week's competitor notes.
-  - Confidence 90%, impact medium, relevance medium. Source: [replit.​com/blog/cloud-agents-code-review](https://replit.com/blog/cloud-agents-code-review)
+  - Confidence 90%, impact medium, relevance medium. Source: [replit.​com/blog/cloud-agents-code-review](https://replit.com/blog/cloud-agents-code-review), [docs.​replit.​com/updates/2026/12/18/changelog](https://docs.replit.com/updates/2026/12/18/changelog#review-pull-requests-with-replit-code-reviewer-for-cloud-agents)
 - **Bolt database tables are now private by default** (Mon 14 Dec to Sun 20 Dec (week only))
   - Next: Add "Bolt database tables are now private by default" to this week's competitor notes.
   - Confidence 90%, impact medium, relevance medium. Source: [support.​bolt.​new/release-notes](https://support.bolt.new/release-notes#dec-14-20)
@@ -58,4 +58,4 @@ Do not rely on this page after Sun 20 Dec 2026, 13:22. Then check the sources: [
   - Next: Check the Codex changelog (https://learn.chatgpt.com/docs/changelog) for "Codex: OpenAI prepares model preview waitlist under Trusted Access" before using it. Do not post about it yet.
   - Confidence 40%, impact unverified, relevance medium. Source: [www.​testingcatalog.​com/openai-prepares-model-preview-waitlist-under-trusted-access/](https://www.testingcatalog.com/openai-prepares-model-preview-waitlist-under-trusted-access/)
 
-Not shown from the last 7 days: 115 routine, 6 rumour.
+Not shown from the last 7 days: 120 routine, 6 rumour.
