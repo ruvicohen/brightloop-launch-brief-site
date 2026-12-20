@@ -7,7 +7,7 @@
   "this_week": "digest",
   "unconfirmed": "digest"
  },
- "last_sent_at": "2026-12-17T11:10:57.998724+00:00",
- "outcome": "alert sent",
+ "last_sent_at": "2026-12-20T06:22:35.093402+00:00",
+ "outcome": "sent",
  "service": "https://launch-brief-mcp.onrender.com"
 }
