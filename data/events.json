@@ -1,5 +1,62 @@
 [
  {
+  "id": "evt-lovable-c5147a75",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Connect your app to Holded",
+  "summary": null,
+  "event_type": "integration",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "low",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Sun 20 Dec 23:50 IL). First collected 2026-12-20T22:18:40Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-20T21:50:27Z",
+  "reported_local": "Sun 20 Dec 23:50 IL",
+  "first_seen_at": "2026-12-20T22:18:40.199571+00:00",
+  "last_updated_at": "2026-12-20T22:18:40.199571+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": "lower priority: docs.lovable.dev already has 3 items this week",
+  "rules": "e117e869378c",
+  "topic": "backend",
+  "evidence": [
+   {
+    "id": "lovable:e03a6dc4eed66f5e#connect-your-app-to-holded",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-20-2026",
+    "ts_original": "Sun, 20 Dec 2026 21:50:27 GMT",
+    "ts_utc": "2026-12-20T21:50:27Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-20T22:18:40Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "official",
+    "origin_key": "official:lovable",
+    "independent": true,
+    "quote": "Connect your app to Holded\nYou can now connect your Lovable app to Holded , the invoicing, accounting, and ERP software. Your app can look up, create, and update contacts, list and create invoices, and read estimates and products. It fits invoice dashboards, customer intake forms, and internal tools"
+   }
+  ],
+  "lead": {
+   "order": "official_only",
+   "unofficial_at": null,
+   "unofficial_source": null,
+   "official_at": "2026-12-20T21:50:27Z",
+   "minutes_before_official": null
+  },
+  "release_stage": null,
+  "date_note": null,
+  "interpretation": [],
+  "related": []
+ },
+ {
   "id": "evt-replit-befa2448",
   "competitor": "Replit",
   "product": null,

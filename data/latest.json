@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-20T21:22:21.725568+00:00",
+ "generated_at": "2026-12-20T22:18:40.199571+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261220T212221725863Z",
-  "trigger": "timer",
+  "id": "live-20261220T221840199867Z",
+  "trigger": "schedule",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-20T21:22:21.725863+00:00",
-  "finished_at": "2026-12-20T21:22:27.913437+00:00",
+  "started_at": "2026-12-20T22:18:40.199867+00:00",
+  "finished_at": "2026-12-20T22:18:50.176052+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -26,10 +26,10 @@
     "shown": 2
    },
    "Lovable": {
-    "status": "unchanged",
-    "signals": 49,
+    "status": "changed",
+    "signals": 50,
     "complete": 1.0,
-    "considered": 49,
+    "considered": 50,
     "shown": 5
    },
    "Bolt": {
@@ -85,7 +85,7 @@
     "shown": 0
    },
    "TestingCatalog": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 5,
     "complete": 1.0,
     "considered": 2,
@@ -93,9 +93,9 @@
    },
    "Hacker News": {
     "status": "changed",
-    "signals": 6,
+    "signals": 5,
     "complete": 1.0,
-    "considered": 6,
+    "considered": 5,
     "shown": 0
    },
    "TechCrunch": {
@@ -105,7 +105,7 @@
     "shown": 0
    },
    "TechCrunch by competitor": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 1,
     "complete": 1.0,
     "considered": 1,
@@ -130,13 +130,15 @@
    "signals": 109,
    "items": 0,
    "skipped": 109,
-   "events": 0,
-   "events_by_status": {}
+   "events": 1,
+   "events_by_status": {
+    "routine": 1
+   }
   },
-  "cost_usd": 0.0,
+  "cost_usd": 0.003902,
   "errors": []
  },
- "last_success_at": "2026-12-20T21:22:27.913437+00:00",
+ "last_success_at": "2026-12-20T22:18:50.176052+00:00",
  "inbox": [
   "evt-codex-a3bd279c",
   "evt-claude-code-724af850",
@@ -155,7 +157,7 @@
   "evt-lovable-89c363e3"
  ],
  "filtered": {
-  "routine": 120,
+  "routine": 121,
   "rumour": 6
  },
  "saved": {
