@@ -1,8 +1,8 @@
 # Launch brief for Noa
 
-Last good update: Sun 20 Dec 2026, 05:22 (Israel time).
+Last good update: Sun 20 Dec 2026, 06:22 (Israel time).
 
-Do not rely on this page after Sun 20 Dec 2026, 07:22. Then check the sources: [Claude Code](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md), [Codex](https://learn.chatgpt.com/docs/changelog), [Lovable](https://docs.lovable.dev/changelog), [Bolt](https://support.bolt.new/release-notes), [Replit](https://docs.replit.com/updates), [v0](https://v0.app/changelog), [Lovable blog](https://lovable.dev/blog), [Replit blog](https://replit.com/blog), [Bolt blog](https://bolt.new/blog/category/product), [OpenAI news](https://openai.com/news/), [Vercel blog](https://vercel.com/blog), [TestingCatalog](https://www.testingcatalog.com/), [Hacker News](https://news.ycombinator.com/), [TechCrunch](https://techcrunch.com/category/artificial-intelligence/), [TechCrunch by competitor](https://techcrunch.com/tag/replit/), [The Verge](https://www.theverge.com/ai-artificial-intelligence), [simonwillison.net](https://simonwillison.net/atom/everything/).
+Do not rely on this page after Sun 20 Dec 2026, 08:22. Then check the sources: [Claude Code](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md), [Codex](https://learn.chatgpt.com/docs/changelog), [Lovable](https://docs.lovable.dev/changelog), [Bolt](https://support.bolt.new/release-notes), [Replit](https://docs.replit.com/updates), [v0](https://v0.app/changelog), [Lovable blog](https://lovable.dev/blog), [Replit blog](https://replit.com/blog), [Bolt blog](https://bolt.new/blog/category/product), [OpenAI news](https://openai.com/news/), [Vercel blog](https://vercel.com/blog), [TestingCatalog](https://www.testingcatalog.com/), [Hacker News](https://news.ycombinator.com/), [TechCrunch](https://techcrunch.com/category/artificial-intelligence/), [TechCrunch by competitor](https://techcrunch.com/tag/replit/), [The Verge](https://www.theverge.com/ai-artificial-intelligence), [simonwillison.net](https://simonwillison.net/atom/everything/).
 
 ## Act now
 
@@ -21,6 +21,9 @@ Do not rely on this page after Sun 20 Dec 2026, 07:22. Then check the sources: [
 - **Codex: Chat and Work are now in one place** (Mon 14 Dec (day only))
   - Next: Read the source for "Codex: Chat and Work are now in one place", then decide today whether Brightloop should respond.
   - Confidence 90%, impact high, relevance high. Source: [learn.​chatgpt.​com/docs/changelog](https://learn.chatgpt.com/docs/changelog#codex-2026-12-14-chat-and-work)
+- **Lovable: Do marketing work from your AI client** (Tue 15 Dec 08:45 IL)
+  - Next: Read the source for "Lovable: Do marketing work from your AI client", then decide today whether Brightloop should respond.
+  - Confidence 90%, impact high, relevance high. Source: [docs.​lovable.​dev/changelog](https://docs.lovable.dev/changelog#dec-13-2026)
 
 ## This week
 
@@ -39,9 +42,9 @@ Do not rely on this page after Sun 20 Dec 2026, 07:22. Then check the sources: [
 - **Claude Code 2.1.345: Added a way to resume workflows that failed or that you stopped: press \`p\` in \`/workflows\`** (Thu 10 Dec 21:01 IL)
   - Next: Add "Claude Code 2.1.345: Added a way to resume workflows that failed or that you stopped: press \`p\` in \`/workflows\`" to this week's competitor notes.
   - Confidence 90%, impact low, relevance low. Source: [github.​com/anthropics/claude-code/blob/main/CHANGELOG.​md](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21345)
-- **Lovable: Do marketing work from your AI client** (Tue 15 Dec 08:45 IL)
-  - Next: Add "Lovable: Do marketing work from your AI client" to this week's competitor notes.
-  - Confidence 90%, impact medium, relevance high. Source: [docs.​lovable.​dev/changelog](https://docs.lovable.dev/changelog#dec-13-2026)
+- **Let Lovable browse websites for you** (Fri 11 Dec 16:44 IL)
+  - Next: Add "Let Lovable browse websites for you" to this week's competitor notes.
+  - Confidence 90%, impact high, relevance low. Source: [docs.​lovable.​dev/changelog](https://docs.lovable.dev/changelog#dec-11-2026)
 
 ## Unconfirmed: check before using
 
@@ -55,4 +58,4 @@ Do not rely on this page after Sun 20 Dec 2026, 07:22. Then check the sources: [
   - Next: Check the Codex changelog (https://learn.chatgpt.com/docs/changelog) for "Codex: OpenAI prepares model preview waitlist under Trusted Access" before using it. Do not post about it yet.
   - Confidence 40%, impact unverified, relevance medium. Source: [www.​testingcatalog.​com/openai-prepares-model-preview-waitlist-under-trusted-access/](https://www.testingcatalog.com/openai-prepares-model-preview-waitlist-under-trusted-access/)
 
-Not shown from the last 7 days: 116 routine, 6 rumour.
+Not shown from the last 7 days: 115 routine, 6 rumour.

@@ -5898,8 +5898,8 @@
   ],
   "target_audience": null,
   "confidence": 0.9,
-  "impact": "low",
-  "relevance": "medium",
+  "impact": "high",
+  "relevance": "high",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Fri 4 Dec 18:17 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -5909,7 +5909,8 @@
   "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
   "field_sources": {
    "event_type": "rule",
-   "integrations": "rule"
+   "integrations": "rule",
+   "impact": "llm"
   },
   "skip_reason": "older than 7 days",
   "rules": "e117e869378c",
@@ -5940,7 +5941,9 @@
   },
   "release_stage": null,
   "date_note": null,
-  "interpretation": [],
+  "interpretation": [
+   "impact"
+  ],
   "related": []
  },
  {
@@ -6014,7 +6017,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Fri 11 Dec 14:13 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -6023,11 +6026,12 @@
   "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
   "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
   "field_sources": {
-   "event_type": "rule"
+   "event_type": "rule",
+   "relevance": "llm"
   },
-  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
+  "skip_reason": "small release: feature, low relevance",
   "rules": "e117e869378c",
-  "topic": "app",
+  "topic": null,
   "evidence": [
    {
     "id": "lovable:50aee32fb1dd2062#redesigned-faster-lovable-mobile-app-on-android",
@@ -6054,7 +6058,9 @@
   },
   "release_stage": null,
   "date_note": null,
-  "interpretation": [],
+  "interpretation": [
+   "relevance"
+  ],
   "related": []
  },
  {
@@ -6262,21 +6268,23 @@
   "integrations": [],
   "target_audience": null,
   "confidence": 0.9,
-  "impact": "low",
-  "relevance": "medium",
-  "status": "routine",
-  "action": "No action needed.",
+  "impact": "high",
+  "relevance": "low",
+  "status": "this_week",
+  "action": "Add \"Let Lovable browse websites for you\" to this week's competitor notes.",
   "why": "One report: docs.lovable.dev/changelog (official, Fri 11 Dec 16:44 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-11T14:44:18Z",
   "reported_local": "Fri 11 Dec 16:44 IL",
   "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
   "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
   "field_sources": {
-   "event_type": "rule"
+   "event_type": "rule",
+   "impact": "llm",
+   "relevance": "llm"
   },
-  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
+  "skip_reason": null,
   "rules": "e117e869378c",
-  "topic": "app",
+  "topic": null,
   "evidence": [
    {
     "id": "lovable:e34786f4b0c2b11d#let-lovable-browse-websites-for-you",
@@ -6303,7 +6311,10 @@
   },
   "release_stage": null,
   "date_note": null,
-  "interpretation": [],
+  "interpretation": [
+   "impact",
+   "relevance"
+  ],
   "related": []
  },
  {
@@ -6442,10 +6453,10 @@
   "integrations": [],
   "target_audience": null,
   "confidence": 0.9,
-  "impact": "medium",
+  "impact": "high",
   "relevance": "high",
-  "status": "this_week",
-  "action": "Add \"Lovable: Do marketing work from your AI client\" to this week's competitor notes.",
+  "status": "act_now",
+  "action": "Read the source for \"Lovable: Do marketing work from your AI client\", then decide today whether Brightloop should respond.",
   "why": "One report: docs.lovable.dev/changelog (official, Tue 15 Dec 08:45 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-15T06:45:55Z",
   "reported_local": "Tue 15 Dec 08:45 IL",
@@ -6453,7 +6464,8 @@
   "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
   "field_sources": {
    "event_type": "rule",
-   "capabilities": "rule"
+   "capabilities": "rule",
+   "impact": "llm"
   },
   "skip_reason": null,
   "rules": "e117e869378c",
@@ -6484,7 +6496,9 @@
   },
   "release_stage": null,
   "date_note": null,
-  "interpretation": [],
+  "interpretation": [
+   "impact"
+  ],
   "related": []
  },
  {
