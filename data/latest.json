@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-20T20:22:26.094635+00:00",
+ "generated_at": "2026-12-20T21:22:21.725568+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261220T202226095006Z",
+  "id": "live-20261220T212221725863Z",
   "trigger": "timer",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-20T20:22:26.095006+00:00",
-  "finished_at": "2026-12-20T20:22:34.425664+00:00",
+  "started_at": "2026-12-20T21:22:21.725863+00:00",
+  "finished_at": "2026-12-20T21:22:27.913437+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -26,7 +26,7 @@
     "shown": 2
    },
    "Lovable": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 49,
     "complete": 1.0,
     "considered": 49,
@@ -47,7 +47,7 @@
     "shown": 2
    },
    "v0": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -99,7 +99,7 @@
     "shown": 0
    },
    "TechCrunch": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -136,7 +136,7 @@
   "cost_usd": 0.0,
   "errors": []
  },
- "last_success_at": "2026-12-20T20:22:34.425664+00:00",
+ "last_success_at": "2026-12-20T21:22:27.913437+00:00",
  "inbox": [
   "evt-codex-a3bd279c",
   "evt-claude-code-724af850",
@@ -187,5 +187,5 @@
   "to": 24,
   "every": 1
  },
- "next_run_at": "2026-12-20T21:22:00+00:00"
+ "next_run_at": "2026-12-20T22:22:00+00:00"
 }
