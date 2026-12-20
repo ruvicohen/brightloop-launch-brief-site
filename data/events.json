@@ -2090,11 +2090,11 @@
     "ts_precision": "exact",
     "collected_at": "2026-12-20T01:22:26Z",
     "flags": [],
-    "previous_text": null,
+    "previous_text": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) I behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube , datasette , baked-data",
     "tier": "third_party",
     "origin_key": "simonwillison.net",
     "independent": true,
-    "quote": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) I behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also T"
+    "quote": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also T"
    }
   ],
   "lead": {

@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-20T22:22:23.122950+00:00",
+ "generated_at": "2026-12-20T23:22:24.091145+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261220T222223123414Z",
+  "id": "live-20261220T232224091643Z",
   "trigger": "timer",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-20T22:22:23.123414+00:00",
-  "finished_at": "2026-12-20T22:22:31.035858+00:00",
+  "started_at": "2026-12-20T23:22:24.091643+00:00",
+  "finished_at": "2026-12-20T23:22:30.596916+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -19,7 +19,7 @@
     "shown": 2
    },
    "Codex": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 13,
     "complete": 1.0,
     "considered": 13,
@@ -85,7 +85,7 @@
     "shown": 0
    },
    "TestingCatalog": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 5,
     "complete": 1.0,
     "considered": 2,
@@ -118,7 +118,7 @@
     "shown": 0
    },
    "simonwillison.net": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 2,
     "url": "https://simonwillison.net/atom/everything/",
     "complete": 1.0,
@@ -130,13 +130,15 @@
    "signals": 109,
    "items": 0,
    "skipped": 109,
-   "events": 0,
-   "events_by_status": {}
+   "events": 1,
+   "events_by_status": {
+    "routine": 1
+   }
   },
   "cost_usd": 0.0,
   "errors": []
  },
- "last_success_at": "2026-12-20T22:22:31.035858+00:00",
+ "last_success_at": "2026-12-20T23:22:30.596916+00:00",
  "inbox": [
   "evt-codex-a3bd279c",
   "evt-claude-code-724af850",
@@ -187,5 +189,5 @@
   "to": 24,
   "every": 1
  },
- "next_run_at": "2026-12-20T23:22:00+00:00"
+ "next_run_at": "2026-12-21T00:22:00+00:00"
 }
