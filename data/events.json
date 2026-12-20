@@ -195,7 +195,7 @@
   "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
-  "why": "One report: docs.replit.com/updates/2026/12/18/changelog (official, Fri 18 Dec (day only)). First collected 2026-12-20T10:22:26Z. Compared with the other reports in this input by text and time rules.",
+  "why": "One report: docs.replit.com/updates/2026/12/18/changelog (official, Fri 18 Dec (day only)). First collected 2026-12-20T10:22:26Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-18",
   "reported_local": "Fri 18 Dec (day only)",
   "first_seen_at": "2026-12-20T10:22:26.481970+00:00",
