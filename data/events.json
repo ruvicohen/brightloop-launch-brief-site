@@ -1555,7 +1555,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Tue 15 Dec 16:27 IL). First collected 2026-12-17T22:22:20Z. Compared with stored events and this run's reports by text and time rules.",
@@ -1564,11 +1564,12 @@
   "first_seen_at": "2026-12-17T22:22:20.900971+00:00",
   "last_updated_at": "2026-12-17T22:22:20.900971+00:00",
   "field_sources": {
-   "event_type": "rule"
+   "event_type": "rule",
+   "relevance": "llm"
   },
-  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
+  "skip_reason": "small release: feature, low relevance",
   "rules": "e117e869378c",
-  "topic": "app",
+  "topic": null,
   "evidence": [
    {
     "id": "lovable:fdf4ae5ab58f452a#record-your-voice-for-a-voiceover",
@@ -1595,7 +1596,9 @@
   },
   "release_stage": null,
   "date_note": null,
-  "interpretation": [],
+  "interpretation": [
+   "relevance"
+  ],
   "related": []
  },
  {
@@ -1612,20 +1615,21 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "high",
-  "relevance": "high",
-  "status": "act_now",
-  "action": "Read the source for \"Lovable: Create videos and images from templates\", then decide today whether Brightloop should respond.",
+  "relevance": "low",
+  "status": "this_week",
+  "action": "Add \"Lovable: Create videos and images from templates\" to this week's competitor notes.",
   "why": "One report: docs.lovable.dev/changelog (official, Fri 18 Dec 00:06 IL). First collected 2026-12-17T22:22:20Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-17T22:06:49Z",
   "reported_local": "Fri 18 Dec 00:06 IL",
   "first_seen_at": "2026-12-17T22:22:20.900971+00:00",
   "last_updated_at": "2026-12-17T22:22:20.900971+00:00",
   "field_sources": {
-   "event_type": "rule"
+   "event_type": "rule",
+   "relevance": "llm"
   },
   "skip_reason": null,
   "rules": "e117e869378c",
-  "topic": "app",
+  "topic": null,
   "evidence": [
    {
     "id": "lovable:3b557d8e99fca144#create-videos-and-images-from-templates",
@@ -1652,7 +1656,9 @@
   },
   "release_stage": null,
   "date_note": null,
-  "interpretation": [],
+  "interpretation": [
+   "relevance"
+  ],
   "related": []
  },
  {
@@ -1681,12 +1687,12 @@
    "Slack"
   ],
   "target_audience": null,
-  "confidence": 0.9,
+  "confidence": 0.95,
   "impact": "low",
   "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
-  "why": "One report: github.com/anthropics/claude-code/blob/main/CHANGELOG.md (official, Thu 17 Dec 17:32 IL). First collected 2026-12-17T19:22:21Z. Compared with stored events and this run's reports by text and time rules.",
+  "why": "2 reports merged: github.com/anthropics/claude-code/blob/main/CHANGELOG.md (official, Thu 17 Dec 17:32 IL); simonwillison.net/atom/everything (third party, Sun 20 Dec 01:56 IL). First collected 2026-12-17T19:22:21Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-17T15:32:57Z",
   "reported_local": "Thu 17 Dec 17:32 IL",
   "first_seen_at": "2026-12-17T19:22:21.273505+00:00",
@@ -1715,14 +1721,29 @@
     "origin_key": "official:claude code",
     "independent": true,
     "quote": "Claude Code 2.1.352\n- Added `/code-review --stack` to review a branch and those it is stacked on in one run, with findings grouped by branch. With `--comment`, each finding goes to its own branch's pull request\n- Added support in settings files for deny and ask rules on one parameter of an MCP tool,"
+   },
+   {
+    "id": "added:https://simonwillison.net/2026/Dec/19/datasette-io/#claude-code",
+    "source": "simonwillison.net/atom/everything",
+    "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+    "ts_original": "2026-12-19T23:56:01+00:00",
+    "ts_utc": "2026-12-19T23:56:01Z",
+    "ts_precision": "exact",
+    "collected_at": "2026-12-20T01:22:26Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "third_party",
+    "origin_key": "simonwillison.net",
+    "independent": true,
+    "quote": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) I behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also T"
    }
   ],
   "lead": {
-   "order": "official_only",
-   "unofficial_at": null,
-   "unofficial_source": null,
+   "order": "official",
+   "unofficial_at": "2026-12-19T23:56:01Z",
+   "unofficial_source": "simonwillison.net/atom/everything",
    "official_at": "2026-12-17T15:32:57Z",
-   "minutes_before_official": null
+   "minutes_before_official": -3383
   },
   "release_stage": null,
   "date_note": null,
@@ -1743,7 +1764,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "low",
+  "relevance": "medium",
   "status": "routine",
   "action": "No action needed.",
   "why": "2 reports merged: docs.lovable.dev/changelog (official, Thu 17 Dec 18:08 IL); docs.lovable.dev/changelog (official, Fri 18 Dec 00:06 IL). They come from 1 independent origin; copies add no weight. First collected 2026-12-17T16:22:21Z. Compared with stored events and this run's reports by text and time rules.",
@@ -1752,11 +1773,12 @@
   "first_seen_at": "2026-12-17T16:22:21.748427+00:00",
   "last_updated_at": "2026-12-17T16:22:21.748427+00:00",
   "field_sources": {
-   "event_type": "rule"
+   "event_type": "rule",
+   "relevance": "llm"
   },
-  "skip_reason": "small release: feature, low relevance",
+  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
   "rules": "e117e869378c",
-  "topic": null,
+  "topic": "agent",
   "evidence": [
    {
     "id": "lovable:3e92cb3c0668bb44#extended-retention-models-are-enabled-in-enterprise-workspaces",
@@ -1798,7 +1820,9 @@
   },
   "release_stage": null,
   "date_note": null,
-  "interpretation": [],
+  "interpretation": [
+   "relevance"
+  ],
   "related": []
  },
  {
@@ -2119,7 +2143,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "low",
+  "relevance": "medium",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: learn.chatgpt.com/docs/changelog (official, Wed 16 Dec 00:19 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -2131,11 +2155,12 @@
    "product": "rule",
    "event_type": "rule",
    "integrations": "rule",
-   "capabilities": "rule"
+   "capabilities": "rule",
+   "relevance": "llm"
   },
-  "skip_reason": "small release: model_support, low relevance",
+  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
   "rules": "e117e869378c",
-  "topic": null,
+  "topic": "agent",
   "evidence": [
    {
     "id": "@openai/codex@0.178.0",
@@ -2162,7 +2187,9 @@
   },
   "release_stage": null,
   "date_note": null,
-  "interpretation": [],
+  "interpretation": [
+   "relevance"
+  ],
   "related": [
    {
     "id": "evt-lovable-6c0217e9",
