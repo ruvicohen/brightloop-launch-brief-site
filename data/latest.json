@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-21T20:22:40.718564+00:00",
+ "generated_at": "2026-12-21T21:22:43.272362+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261221T202240718884Z",
+  "id": "live-20261221T212243272680Z",
   "trigger": "timer",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-21T20:22:40.718884+00:00",
-  "finished_at": "2026-12-21T20:22:48.664791+00:00",
-  "outcome": "ok",
+  "started_at": "2026-12-21T21:22:43.272680+00:00",
+  "finished_at": "2026-12-21T21:22:54.176095+00:00",
+  "outcome": "partial",
   "sources": {
    "Claude Code": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 12,
     "complete": 1.0,
     "considered": 12,
@@ -33,7 +33,7 @@
     "shown": 5
    },
    "Bolt": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 3,
     "complete": 1.0,
     "considered": 3,
@@ -74,7 +74,8 @@
    },
    "OpenAI news": {
     "status": "changed",
-    "signals": 0,
+    "signals": 1,
+    "complete": 1.0,
     "considered": 0,
     "shown": 0
    },
@@ -85,7 +86,7 @@
     "shown": 0
    },
    "TestingCatalog": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 5,
     "complete": 1.0,
     "considered": 3,
@@ -105,7 +106,7 @@
     "shown": 0
    },
    "TechCrunch by competitor": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 1,
     "complete": 1.0,
     "considered": 1,
@@ -118,27 +119,23 @@
     "shown": 0
    },
    "simonwillison.net": {
-    "status": "unchanged",
-    "signals": 2,
-    "url": "https://simonwillison.net/atom/everything/",
-    "complete": 1.0,
-    "considered": 2,
-    "shown": 1
+    "status": "failed",
+    "error": "the page is 41% shorter than last time, so it may be an error page"
    }
   },
   "counts": {
-   "signals": 109,
-   "items": 1,
-   "skipped": 108,
-   "events": 1,
-   "events_by_status": {
-    "act_now": 1
-   }
+   "signals": 107,
+   "items": 0,
+   "skipped": 107,
+   "events": 0,
+   "events_by_status": {}
   },
-  "cost_usd": 5e-06,
-  "errors": []
+  "cost_usd": 0.0073,
+  "errors": [
+   "source simonwillison.net failed: the page is 41% shorter than last time, so it may be an error page"
+  ]
  },
- "last_success_at": "2026-12-21T20:22:48.664791+00:00",
+ "last_success_at": "2026-12-21T21:22:54.176095+00:00",
  "inbox": [
   "evt-claude-code-149c83be",
   "evt-codex-704cf8ec",
@@ -191,5 +188,5 @@
   "to": 24,
   "every": 1
  },
- "next_run_at": "2026-12-21T21:22:00+00:00"
+ "next_run_at": "2026-12-21T22:22:00+00:00"
 }
