@@ -1,5 +1,63 @@
 [
  {
+  "id": "evt-codex-ae951f2b",
+  "competitor": "Codex",
+  "product": "Codex",
+  "title": "Scan for Vulnerable Dependencies with Codex Security",
+  "summary": null,
+  "event_type": "other",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.15,
+  "impact": "unverified",
+  "relevance": "low",
+  "status": "rumour",
+  "action": "Do not use \"Scan for Vulnerable Dependencies with Codex Security\": nobody reliable has confirmed it.",
+  "why": "One report: news.ycombinator.com/item?id=50993716 (anonymous, Mon 21 Dec 19:28 IL). No official source among them. First collected 2026-12-21T18:22:26Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-21T17:28:54Z",
+  "reported_local": "Mon 21 Dec 19:28 IL",
+  "first_seen_at": "2026-12-21T18:22:26.603388+00:00",
+  "last_updated_at": "2026-12-21T18:22:26.603388+00:00",
+  "field_sources": {
+   "product": "rule",
+   "event_type": "rule"
+  },
+  "skip_reason": "unverified rumour from news.ycombinator.com/item?id=50993716; no official confirmation",
+  "rules": "e117e869378c",
+  "topic": null,
+  "evidence": [
+   {
+    "id": "hn:50993716#codex",
+    "source": "news.ycombinator.com/item?id=50993716",
+    "url": "https://news.ycombinator.com/item?id=50993716",
+    "ts_original": "2026-12-21T17:28:54Z",
+    "ts_utc": "2026-12-21T17:28:54Z",
+    "ts_precision": "exact",
+    "collected_at": "2026-12-21T18:22:26Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "anonymous",
+    "origin_key": "official:codex",
+    "independent": true,
+    "quote": "Scan for Vulnerable Dependencies with Codex Security\nhttps://github.com/openai/codex-security/blob/npm-v0.15.0/sdk/typescript/docs/dependency-scans.md"
+   }
+  ],
+  "lead": {
+   "order": "unofficial_only",
+   "unofficial_at": null,
+   "unofficial_source": null,
+   "official_at": null,
+   "minutes_before_official": null
+  },
+  "release_stage": null,
+  "date_note": null,
+  "interpretation": [],
+  "related": []
+ },
+ {
   "id": "evt-codex-704cf8ec",
   "competitor": "Codex",
   "product": "Codex",

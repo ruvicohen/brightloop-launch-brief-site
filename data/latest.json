@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-21T17:22:25.108685+00:00",
+ "generated_at": "2026-12-21T18:22:26.603388+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261221T172225109209Z",
+  "id": "live-20261221T182226603726Z",
   "trigger": "timer",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-21T17:22:25.109209+00:00",
-  "finished_at": "2026-12-21T17:22:31.402537+00:00",
+  "started_at": "2026-12-21T18:22:26.603726+00:00",
+  "finished_at": "2026-12-21T18:22:36.558907+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 12,
     "complete": 1.0,
     "considered": 12,
@@ -26,7 +26,7 @@
     "shown": 2
    },
    "Lovable": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 50,
     "complete": 1.0,
     "considered": 50,
@@ -79,7 +79,7 @@
     "shown": 0
    },
    "Vercel blog": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -93,9 +93,9 @@
    },
    "Hacker News": {
     "status": "changed",
-    "signals": 6,
+    "signals": 7,
     "complete": 1.0,
-    "considered": 6,
+    "considered": 7,
     "shown": 0
    },
    "TechCrunch": {
@@ -105,7 +105,7 @@
     "shown": 0
    },
    "TechCrunch by competitor": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 1,
     "complete": 1.0,
     "considered": 1,
@@ -127,16 +127,18 @@
    }
   },
   "counts": {
-   "signals": 108,
+   "signals": 109,
    "items": 0,
-   "skipped": 108,
-   "events": 0,
-   "events_by_status": {}
+   "skipped": 109,
+   "events": 1,
+   "events_by_status": {
+    "rumour": 1
+   }
   },
-  "cost_usd": 0.0,
+  "cost_usd": 1e-06,
   "errors": []
  },
- "last_success_at": "2026-12-21T17:22:31.402537+00:00",
+ "last_success_at": "2026-12-21T18:22:36.558907+00:00",
  "inbox": [
   "evt-codex-704cf8ec",
   "evt-codex-a3bd279c",
@@ -156,7 +158,7 @@
   "evt-lovable-89c363e3"
  ],
  "filtered": {
-  "rumour": 7,
+  "rumour": 8,
   "routine": 121
  },
  "saved": {
@@ -188,5 +190,5 @@
   "to": 24,
   "every": 1
  },
- "next_run_at": "2026-12-21T18:22:00+00:00"
+ "next_run_at": "2026-12-21T19:22:00+00:00"
 }
