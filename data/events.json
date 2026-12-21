@@ -1,5 +1,78 @@
 [
  {
+  "id": "evt-claude-code-149c83be",
+  "competitor": "Claude Code",
+  "product": "Claude Code",
+  "title": "Claude Code 2.1.354: Added Claude Opus 5.6 (`claude-opus-5-6`), now the default Opus model on most plans and providers — 1M context, $4/$20…",
+  "summary": null,
+  "event_type": "model_support",
+  "availability": "unknown",
+  "capabilities": [
+   "Added Claude Opus 5.6 (`claude-opus-5-6`), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok",
+   "Added Claude Sonnet 5.6 (`claude-sonnet-5-6`), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok",
+   "Opus 5.6 and Sonnet 5.6 aren't available yet on Amazon Bedrock's Mantle endpoint (`bedrock-mantle`)",
+   "Added fast mode for Opus 5.6 on Google Cloud's Agent Platform (Vertex) and Claude Models on Google Cloud (Anthropic managed)",
+   "Changed the default model on Microsoft Foundry to Sonnet 5.6. Deploy `claude-sonnet-5-6`, or set `ANTHROPIC_DEFAULT_SONNET_MODEL` to a model you have deployed",
+   "Added `sandbox.filesystem.ask`: paths that sandboxed commands can't open until you allow them on a prompt",
+   "Added a start-up warning and a `/status` line when auto memory's `MEMORY.md` is over its 200-line or 25KB load limit",
+   "Added image thumbnails to the fullscreen transcript in iTerm2 3.7.9 and later, except in tmux and on third-party providers",
+   "Fixed `claude -p --json-schema` and workflow agents with a schema reporting success when the content filter stopped the reply (regression in 2.1.353)",
+   "Fixed updates through npm failing on Linux and macOS when the home folder's path has a backslash (regression in 2.1.353)"
+  ],
+  "affected_plans": [
+   "Enterprise"
+  ],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "high",
+  "relevance": "high",
+  "status": "act_now",
+  "action": "Read the source for \"Claude Code 2.1.354: Added Claude Opus 5.6 (`claude-opus-5-6`), now the default Opus model on most plans and providers — 1M context, $4/$20…\", then decide today whether Brightloop should respond.",
+  "why": "One report: github.com/anthropics/claude-code/blob/main/CHANGELOG.md (official, Mon 21 Dec 20:16 IL). First collected 2026-12-21T20:22:40Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-21T18:16:34Z",
+  "reported_local": "Mon 21 Dec 20:16 IL",
+  "first_seen_at": "2026-12-21T20:22:40.718564+00:00",
+  "last_updated_at": "2026-12-21T20:22:40.718564+00:00",
+  "field_sources": {
+   "product": "rule",
+   "event_type": "rule",
+   "affected_plans": "rule",
+   "capabilities": "rule"
+  },
+  "skip_reason": null,
+  "rules": "e117e869378c",
+  "topic": "agent",
+  "evidence": [
+   {
+    "id": "@anthropic-ai/claude-code@2.1.354",
+    "source": "github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+    "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21354",
+    "ts_original": "2026-12-21T18:16:34.665Z",
+    "ts_utc": "2026-12-21T18:16:34Z",
+    "ts_precision": "exact",
+    "collected_at": "2026-12-21T20:22:40Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "official",
+    "origin_key": "official:claude code",
+    "independent": true,
+    "quote": "Claude Code 2.1.354\n- Added Claude Opus 5.6 (`claude-opus-5-6`), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok\n- Added Claude Sonnet 5.6 (`claude-sonnet-5-6`), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok\n- Changed Opus"
+   }
+  ],
+  "lead": {
+   "order": "official_only",
+   "unofficial_at": null,
+   "unofficial_source": null,
+   "official_at": "2026-12-21T18:16:34Z",
+   "minutes_before_official": null
+  },
+  "release_stage": null,
+  "date_note": null,
+  "interpretation": [],
+  "related": []
+ },
+ {
   "id": "evt-codex-ae951f2b",
   "competitor": "Codex",
   "product": "Codex",
