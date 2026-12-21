@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-21T21:22:43.272362+00:00",
+ "generated_at": "2026-12-21T22:22:25.842335+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261221T212243272680Z",
+  "id": "live-20261221T222225842840Z",
   "trigger": "timer",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-21T21:22:43.272680+00:00",
-  "finished_at": "2026-12-21T21:22:54.176095+00:00",
+  "started_at": "2026-12-21T22:22:25.842840+00:00",
+  "finished_at": "2026-12-21T22:22:38.427659+00:00",
   "outcome": "partial",
   "sources": {
    "Claude Code": {
@@ -27,9 +27,9 @@
    },
    "Lovable": {
     "status": "changed",
-    "signals": 50,
+    "signals": 54,
     "complete": 1.0,
-    "considered": 50,
+    "considered": 54,
     "shown": 5
    },
    "Bolt": {
@@ -86,7 +86,7 @@
     "shown": 0
    },
    "TestingCatalog": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 5,
     "complete": 1.0,
     "considered": 3,
@@ -113,7 +113,7 @@
     "shown": 0
    },
    "The Verge": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -124,18 +124,20 @@
    }
   },
   "counts": {
-   "signals": 107,
+   "signals": 111,
    "items": 0,
-   "skipped": 107,
-   "events": 0,
-   "events_by_status": {}
+   "skipped": 111,
+   "events": 4,
+   "events_by_status": {
+    "routine": 4
+   }
   },
-  "cost_usd": 0.0073,
+  "cost_usd": 0.0161,
   "errors": [
    "source simonwillison.net failed: the page is 41% shorter than last time, so it may be an error page"
   ]
  },
- "last_success_at": "2026-12-21T21:22:54.176095+00:00",
+ "last_success_at": "2026-12-21T22:22:38.427659+00:00",
  "inbox": [
   "evt-claude-code-149c83be",
   "evt-codex-704cf8ec",
@@ -156,8 +158,8 @@
   "evt-lovable-89c363e3"
  ],
  "filtered": {
-  "rumour": 8,
-  "routine": 121
+  "routine": 125,
+  "rumour": 8
  },
  "saved": {
   "evt-codex-0e6012fd": "2026-12-18T10:56:45+00:00",
@@ -188,5 +190,5 @@
   "to": 24,
   "every": 1
  },
- "next_run_at": "2026-12-21T22:22:00+00:00"
+ "next_run_at": "2026-12-21T23:22:00+00:00"
 }
