@@ -1,5 +1,63 @@
 [
  {
+  "id": "evt-claude-code-c18fc7d0",
+  "competitor": "Claude Code",
+  "product": "Claude Code",
+  "title": "Claude Code now has an env var to disable subagent progress summaries",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.15,
+  "impact": "unverified",
+  "relevance": "medium",
+  "status": "rumour",
+  "action": "Do not use \"Claude Code now has an env var to disable subagent progress summaries\": nobody reliable has confirmed it.",
+  "why": "One report: news.ycombinator.com/item?id=51001321 (anonymous, Tue 22 Dec 05:19 IL). No official source among them. First collected 2026-12-22T03:22:22Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-22T03:19:04Z",
+  "reported_local": "Tue 22 Dec 05:19 IL",
+  "first_seen_at": "2026-12-22T03:22:22.142452+00:00",
+  "last_updated_at": "2026-12-22T03:22:22.142452+00:00",
+  "field_sources": {
+   "product": "rule",
+   "event_type": "rule"
+  },
+  "skip_reason": "unverified rumour from news.ycombinator.com/item?id=51001321; no official confirmation",
+  "rules": "e117e869378c",
+  "topic": "agent",
+  "evidence": [
+   {
+    "id": "hn:51001321#claude-code",
+    "source": "news.ycombinator.com/item?id=51001321",
+    "url": "https://news.ycombinator.com/item?id=51001321",
+    "ts_original": "2026-12-22T03:19:04Z",
+    "ts_utc": "2026-12-22T03:19:04Z",
+    "ts_precision": "exact",
+    "collected_at": "2026-12-22T03:22:22Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "anonymous",
+    "origin_key": "news.ycombinator.com/item?id=51001321",
+    "independent": true,
+    "quote": "Claude Code now has an env var to disable subagent progress summaries\nhttps://github.com/anthropics/claude-code/issues/86879"
+   }
+  ],
+  "lead": {
+   "order": "unofficial_only",
+   "unofficial_at": "2026-12-22T03:19:04Z",
+   "unofficial_source": "news.ycombinator.com/item?id=51001321",
+   "official_at": null,
+   "minutes_before_official": null
+  },
+  "release_stage": null,
+  "date_note": null,
+  "interpretation": [],
+  "related": []
+ },
+ {
   "id": "evt-lovable-5b9fb6da",
   "competitor": "Lovable",
   "product": null,
