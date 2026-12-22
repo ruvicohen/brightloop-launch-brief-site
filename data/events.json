@@ -1,5 +1,62 @@
 [
  {
+  "id": "evt-lovable-50a46ecd",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Every Lovable preview now runs on OJ",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: lovable.dev/blog/every-preview-runs-on-oj (official, Tue 22 Dec 14:00 IL). First collected 2026-12-22T12:22:27Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-22T12:00:00Z",
+  "reported_local": "Tue 22 Dec 14:00 IL",
+  "first_seen_at": "2026-12-22T12:22:27.051089+00:00",
+  "last_updated_at": "2026-12-22T12:22:27.051089+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": "lower priority: low relevance, and this week's list has no room for it",
+  "rules": "e117e869378c",
+  "topic": null,
+  "evidence": [
+   {
+    "id": "blog:https://lovable.dev/blog/every-preview-runs-on-oj",
+    "source": "lovable.dev/blog/every-preview-runs-on-oj",
+    "url": "https://lovable.dev/blog/every-preview-runs-on-oj",
+    "ts_original": "2026-12-22T12:00:00+00:00",
+    "ts_utc": "2026-12-22T12:00:00Z",
+    "ts_precision": "exact",
+    "collected_at": "2026-12-22T12:22:27Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "official",
+    "origin_key": "official:lovable",
+    "independent": true,
+    "quote": "Every Lovable preview now runs on OJ\nThe migration from Vite to OJ is complete. Every Lovable preview is now served by our Rust-native dev server. Here is how the rollout went, and how OJ is built today."
+   }
+  ],
+  "lead": {
+   "order": "official_only",
+   "unofficial_at": null,
+   "unofficial_source": null,
+   "official_at": "2026-12-22T12:00:00Z",
+   "minutes_before_official": null
+  },
+  "release_stage": null,
+  "date_note": null,
+  "interpretation": [],
+  "related": []
+ },
+ {
   "id": "evt-lovable-1f0e357c",
   "competitor": "Lovable",
   "product": null,
