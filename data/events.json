@@ -1,5 +1,62 @@
 [
  {
+  "id": "evt-lovable-59208524",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Build iPhone and Android Apps with Lovable",
+  "summary": null,
+  "event_type": "other",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.15,
+  "impact": "unverified",
+  "relevance": "low",
+  "status": "rumour",
+  "action": "Do not use \"Build iPhone and Android Apps with Lovable\": nobody reliable has confirmed it.",
+  "why": "One report: news.ycombinator.com/item?id=51013979 (anonymous, Tue 22 Dec 23:32 IL). No official source among them. First collected 2026-12-22T22:22:28Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-22T21:32:13Z",
+  "reported_local": "Tue 22 Dec 23:32 IL",
+  "first_seen_at": "2026-12-22T22:22:28.701853+00:00",
+  "last_updated_at": "2026-12-22T22:22:28.701853+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": "unverified rumour from news.ycombinator.com/item?id=51013979; no official confirmation",
+  "rules": "e117e869378c",
+  "topic": null,
+  "evidence": [
+   {
+    "id": "hn:51013979#lovable",
+    "source": "news.ycombinator.com/item?id=51013979",
+    "url": "https://news.ycombinator.com/item?id=51013979",
+    "ts_original": "2026-12-22T21:32:13Z",
+    "ts_utc": "2026-12-22T21:32:13Z",
+    "ts_precision": "exact",
+    "collected_at": "2026-12-22T22:22:28Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "anonymous",
+    "origin_key": "official:lovable",
+    "independent": true,
+    "quote": "Build iPhone and Android Apps with Lovable\nhttps://docs.lovable.dev/features/mobile-apps"
+   }
+  ],
+  "lead": {
+   "order": "unofficial_only",
+   "unofficial_at": null,
+   "unofficial_source": null,
+   "official_at": null,
+   "minutes_before_official": null
+  },
+  "release_stage": null,
+  "date_note": null,
+  "interpretation": [],
+  "related": []
+ },
+ {
   "id": "evt-claude-code-3dda8fb8",
   "competitor": "Claude Code",
   "product": "Claude Code",
