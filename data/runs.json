@@ -1,5 +1,142 @@
 [
  {
+  "id": "live-20261222T172230692313Z",
+  "trigger": "timer",
+  "mode": "live",
+  "decisions": "rules-llm-raises",
+  "started_at": "2026-12-22T17:22:30.692313+00:00",
+  "finished_at": "2026-12-22T17:22:42.831339+00:00",
+  "outcome": "ok",
+  "sources": {
+   "Claude Code": {
+    "status": "unchanged",
+    "signals": 13,
+    "complete": 1.0,
+    "considered": 13,
+    "shown": 3
+   },
+   "Codex": {
+    "status": "unchanged",
+    "signals": 13,
+    "complete": 1.0,
+    "considered": 13,
+    "shown": 2
+   },
+   "Lovable": {
+    "status": "changed",
+    "signals": 53,
+    "complete": 1.0,
+    "considered": 53,
+    "shown": 5
+   },
+   "Bolt": {
+    "status": "unchanged",
+    "signals": 3,
+    "complete": 1.0,
+    "considered": 3,
+    "shown": 1
+   },
+   "Replit": {
+    "status": "unchanged",
+    "signals": 14,
+    "complete": 1.0,
+    "considered": 14,
+    "shown": 2
+   },
+   "v0": {
+    "status": "unchanged",
+    "signals": 0,
+    "considered": 0,
+    "shown": 0
+   },
+   "Lovable blog": {
+    "status": "changed",
+    "signals": 6,
+    "complete": 1.0,
+    "considered": 4,
+    "shown": 0
+   },
+   "Replit blog": {
+    "status": "unchanged",
+    "signals": 2,
+    "complete": 1.0,
+    "considered": 2,
+    "shown": 2
+   },
+   "Bolt blog": {
+    "status": "unchanged",
+    "signals": 0,
+    "considered": 0,
+    "shown": 0
+   },
+   "OpenAI news": {
+    "status": "changed",
+    "signals": 1,
+    "complete": 1.0,
+    "considered": 0,
+    "shown": 0
+   },
+   "Vercel blog": {
+    "status": "unchanged",
+    "signals": 0,
+    "considered": 0,
+    "shown": 0
+   },
+   "TestingCatalog": {
+    "status": "unchanged",
+    "signals": 5,
+    "complete": 1.0,
+    "considered": 3,
+    "shown": 3
+   },
+   "Hacker News": {
+    "status": "changed",
+    "signals": 8,
+    "complete": 1.0,
+    "considered": 8,
+    "shown": 0
+   },
+   "TechCrunch": {
+    "status": "changed",
+    "signals": 0,
+    "considered": 0,
+    "shown": 0
+   },
+   "TechCrunch by competitor": {
+    "status": "changed",
+    "signals": 1,
+    "complete": 1.0,
+    "considered": 1,
+    "shown": 0
+   },
+   "The Verge": {
+    "status": "unchanged",
+    "signals": 0,
+    "considered": 0,
+    "shown": 0
+   },
+   "simonwillison.net": {
+    "status": "unchanged",
+    "signals": 2,
+    "url": "https://simonwillison.net/atom/everything/",
+    "complete": 1.0,
+    "considered": 2,
+    "shown": 1
+   }
+  },
+  "counts": {
+   "signals": 116,
+   "items": 0,
+   "skipped": 116,
+   "events": 1,
+   "events_by_status": {
+    "routine": 1
+   }
+  },
+  "cost_usd": 0.004001,
+  "errors": []
+ },
+ {
   "id": "live-20261222T162229334215Z",
   "trigger": "timer",
   "mode": "live",

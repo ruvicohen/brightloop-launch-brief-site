@@ -1,5 +1,62 @@
 [
  {
+  "id": "evt-lovable-d46bbaa5",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "How I built my pottery studio's booking system and website with Lovable",
+  "summary": null,
+  "event_type": "other",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: lovable.dev/blog/pottery-studio-booking-system (official, Tue 22 Dec 10:00 IL). First collected 2026-12-22T17:22:30Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-22T08:00:00Z",
+  "reported_local": "Tue 22 Dec 10:00 IL",
+  "first_seen_at": "2026-12-22T17:22:30.691843+00:00",
+  "last_updated_at": "2026-12-22T17:22:30.691843+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": "lower priority: low relevance, and this week's list has no room for it",
+  "rules": "e117e869378c",
+  "topic": null,
+  "evidence": [
+   {
+    "id": "blog:https://lovable.dev/blog/pottery-studio-booking-system",
+    "source": "lovable.dev/blog/pottery-studio-booking-system",
+    "url": "https://lovable.dev/blog/pottery-studio-booking-system",
+    "ts_original": "2026-12-22T08:00:00+00:00",
+    "ts_utc": "2026-12-22T08:00:00Z",
+    "ts_precision": "exact",
+    "collected_at": "2026-12-22T17:22:30Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "official",
+    "origin_key": "official:lovable",
+    "independent": true,
+    "quote": "How I built my pottery studio's booking system and website with Lovable\nOlivia runs Bumii, a pottery studio in Bali. Here's how she built her own pottery studio booking system and website with Lovable, with the prompts she'd share with other small businesses."
+   }
+  ],
+  "lead": {
+   "order": "official_only",
+   "unofficial_at": null,
+   "unofficial_source": null,
+   "official_at": "2026-12-22T08:00:00Z",
+   "minutes_before_official": null
+  },
+  "release_stage": null,
+  "date_note": null,
+  "interpretation": [],
+  "related": []
+ },
+ {
   "id": "evt-lovable-50a46ecd",
   "competitor": "Lovable",
   "product": null,
