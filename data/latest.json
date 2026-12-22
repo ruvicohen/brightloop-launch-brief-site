@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-22T00:22:25.303693+00:00",
+ "generated_at": "2026-12-22T01:22:26.412127+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261222T002225304003Z",
+  "id": "live-20261222T012226412450Z",
   "trigger": "timer",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-22T00:22:25.304003+00:00",
-  "finished_at": "2026-12-22T00:22:36.256021+00:00",
+  "started_at": "2026-12-22T01:22:26.412450+00:00",
+  "finished_at": "2026-12-22T01:22:34.621211+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -19,7 +19,7 @@
     "shown": 3
    },
    "Codex": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 13,
     "complete": 1.0,
     "considered": 13,
@@ -47,7 +47,7 @@
     "shown": 2
    },
    "v0": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -80,13 +80,13 @@
     "shown": 0
    },
    "Vercel blog": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 0,
     "considered": 0,
     "shown": 0
    },
    "TestingCatalog": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 5,
     "complete": 1.0,
     "considered": 3,
@@ -100,7 +100,7 @@
     "shown": 0
    },
    "TechCrunch": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -119,7 +119,7 @@
     "shown": 0
    },
    "simonwillison.net": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 2,
     "url": "https://simonwillison.net/atom/everything/",
     "complete": 1.0,
@@ -137,7 +137,7 @@
   "cost_usd": 0.0,
   "errors": []
  },
- "last_success_at": "2026-12-22T00:22:36.256021+00:00",
+ "last_success_at": "2026-12-22T01:22:34.621211+00:00",
  "inbox": [
   "evt-claude-code-149c83be",
   "evt-codex-704cf8ec",
@@ -190,5 +190,5 @@
   "to": 24,
   "every": 1
  },
- "next_run_at": "2026-12-22T01:22:00+00:00"
+ "next_run_at": "2026-12-22T02:22:00+00:00"
 }
