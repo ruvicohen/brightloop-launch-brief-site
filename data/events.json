@@ -1,5 +1,129 @@
 [
  {
+  "id": "evt-lovable-1f0e357c",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Claude Fable 5.2 for your app's AI features",
+  "summary": null,
+  "event_type": "model_support",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "low",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Tue 22 Dec 13:15 IL). First collected 2026-12-22T11:22:23Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-22T11:15:05Z",
+  "reported_local": "Tue 22 Dec 13:15 IL",
+  "first_seen_at": "2026-12-22T11:22:23.525527+00:00",
+  "last_updated_at": "2026-12-22T11:22:23.525527+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": "lower priority: docs.lovable.dev already has 3 items this week",
+  "rules": "e117e869378c",
+  "topic": "backend",
+  "evidence": [
+   {
+    "id": "lovable:0e06bee7e20ca140#claude-fable-5-2-for-your-app-s-ai-features",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-22-2026",
+    "ts_original": "Tue, 22 Dec 2026 11:15:05 GMT",
+    "ts_utc": "2026-12-22T11:15:05Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-22T11:22:23Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "official",
+    "origin_key": "official:lovable",
+    "independent": true,
+    "quote": "Claude Fable 5.2 for your app's AI features\nAI features in newer TanStack Start apps can now use Claude Fable 5.2 ( anthropic/claude-fable-5-2 ), an Anthropic chat model for demanding reasoning and long-running, multi-step tasks. It costs less than Claude Fable 5.1, and you can ask for fast mode to "
+   }
+  ],
+  "lead": {
+   "order": "official_only",
+   "unofficial_at": null,
+   "unofficial_source": null,
+   "official_at": "2026-12-22T11:15:05Z",
+   "minutes_before_official": null
+  },
+  "release_stage": null,
+  "date_note": null,
+  "interpretation": [],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-244258ab",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Reworked workspace settings",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [
+   "Privacy & security is now Access , and App permissions is now Apps . The Build & deploy group is now Build .",
+   "Data , a new page in the Admin group, has the workspace's data settings, such as Inactive projects and Data protection .",
+   "Workspace domains is now Domains , in the Build group. Branded app URLs moved from the Workspace page to the Publishing section of Domains .",
+   "On Business and Enterprise plans, the Announcement banner setting moved from the Customization group to the Workspace page."
+  ],
+  "affected_plans": [
+   "Business",
+   "Enterprise"
+  ],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "low",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Tue 22 Dec 13:15 IL). First collected 2026-12-22T11:22:23Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-22T11:15:05Z",
+  "reported_local": "Tue 22 Dec 13:15 IL",
+  "first_seen_at": "2026-12-22T11:22:23.525527+00:00",
+  "last_updated_at": "2026-12-22T11:22:23.525527+00:00",
+  "field_sources": {
+   "event_type": "rule",
+   "affected_plans": "rule",
+   "capabilities": "rule"
+  },
+  "skip_reason": "small release: feature, low relevance",
+  "rules": "e117e869378c",
+  "topic": null,
+  "evidence": [
+   {
+    "id": "lovable:0e06bee7e20ca140#reworked-workspace-settings",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-22-2026",
+    "ts_original": "Tue, 22 Dec 2026 11:15:05 GMT",
+    "ts_utc": "2026-12-22T11:15:05Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-22T11:22:23Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "official",
+    "origin_key": "official:lovable",
+    "independent": true,
+    "quote": "Reworked workspace settings\nYour workspace settings have shorter page names, and related settings now share a page:\n- Privacy & security is now Access , and App permissions is now Apps . The Build & deploy group is now Build .\n- Data , a new page in the Admin group, has the workspace's data settings"
+   }
+  ],
+  "lead": {
+   "order": "official_only",
+   "unofficial_at": null,
+   "unofficial_source": null,
+   "official_at": "2026-12-22T11:15:05Z",
+   "minutes_before_official": null
+  },
+  "release_stage": null,
+  "date_note": null,
+  "interpretation": [],
+  "related": []
+ },
+ {
   "id": "evt-claude-code-a726e762",
   "competitor": "Claude Code",
   "product": "Claude Code",
