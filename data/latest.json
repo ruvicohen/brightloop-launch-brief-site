@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-22T03:22:22.142452+00:00",
+ "generated_at": "2026-12-22T04:22:38.513067+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261222T032222142812Z",
+  "id": "live-20261222T042238513356Z",
   "trigger": "timer",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-22T03:22:22.142812+00:00",
-  "finished_at": "2026-12-22T03:22:30.281897+00:00",
+  "started_at": "2026-12-22T04:22:38.513356+00:00",
+  "finished_at": "2026-12-22T04:22:43.807849+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -47,7 +47,7 @@
     "shown": 2
    },
    "v0": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -131,15 +131,13 @@
    "signals": 111,
    "items": 0,
    "skipped": 111,
-   "events": 1,
-   "events_by_status": {
-    "rumour": 1
-   }
+   "events": 0,
+   "events_by_status": {}
   },
-  "cost_usd": 1e-06,
+  "cost_usd": 0.0,
   "errors": []
  },
- "last_success_at": "2026-12-22T03:22:30.281897+00:00",
+ "last_success_at": "2026-12-22T04:22:43.807849+00:00",
  "inbox": [
   "evt-claude-code-149c83be",
   "evt-codex-704cf8ec",
@@ -192,5 +190,5 @@
   "to": 24,
   "every": 1
  },
- "next_run_at": "2026-12-22T04:22:00+00:00"
+ "next_run_at": "2026-12-22T05:22:00+00:00"
 }
