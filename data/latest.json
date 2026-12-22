@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-22T07:22:23.859588+00:00",
+ "generated_at": "2026-12-22T08:22:25.456537+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261222T072223860151Z",
+  "id": "live-20261222T082225457007Z",
   "trigger": "timer",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-22T07:22:23.860151+00:00",
-  "finished_at": "2026-12-22T07:22:29.246379+00:00",
+  "started_at": "2026-12-22T08:22:25.457007+00:00",
+  "finished_at": "2026-12-22T08:22:32.470605+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -19,7 +19,7 @@
     "shown": 3
    },
    "Codex": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 13,
     "complete": 1.0,
     "considered": 13,
@@ -47,14 +47,14 @@
     "shown": 2
    },
    "v0": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
    },
    "Lovable blog": {
     "status": "unchanged",
-    "signals": 6,
+    "signals": 5,
     "complete": 1.0,
     "considered": 2,
     "shown": 0
@@ -137,7 +137,7 @@
   "cost_usd": 0.0,
   "errors": []
  },
- "last_success_at": "2026-12-22T07:22:29.246379+00:00",
+ "last_success_at": "2026-12-22T08:22:32.470605+00:00",
  "inbox": [
   "evt-claude-code-149c83be",
   "evt-codex-704cf8ec",
@@ -190,5 +190,5 @@
   "to": 24,
   "every": 1
  },
- "next_run_at": "2026-12-22T08:22:00+00:00"
+ "next_run_at": "2026-12-22T09:22:00+00:00"
 }
