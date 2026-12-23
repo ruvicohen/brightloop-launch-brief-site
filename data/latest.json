@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-23T19:22:29.606224+00:00",
+ "generated_at": "2026-12-23T20:22:29.728345+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261223T192229606735Z",
+  "id": "live-20261223T202229728703Z",
   "trigger": "timer",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-23T19:22:29.606735+00:00",
-  "finished_at": "2026-12-23T19:22:38.875170+00:00",
+  "started_at": "2026-12-23T20:22:29.728703+00:00",
+  "finished_at": "2026-12-23T20:22:40.351267+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -32,7 +32,7 @@
     "shown": 6
    },
    "Bolt": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 3,
     "complete": 1.0,
     "considered": 3,
@@ -59,11 +59,11 @@
     "shown": 1
    },
    "Replit blog": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 3,
     "complete": 1.0,
     "considered": 3,
-    "shown": 2
+    "shown": 3
    },
    "Bolt blog": {
     "status": "unchanged",
@@ -105,7 +105,7 @@
     "shown": 0
    },
    "TechCrunch by competitor": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 1,
     "complete": 1.0,
     "considered": 1,
@@ -128,16 +128,19 @@
   },
   "counts": {
    "signals": 105,
-   "items": 0,
-   "skipped": 105,
-   "events": 0,
-   "events_by_status": {}
+   "items": 1,
+   "skipped": 104,
+   "events": 1,
+   "events_by_status": {
+    "this_week": 1
+   }
   },
-  "cost_usd": 0.0,
+  "cost_usd": 0.004,
   "errors": []
  },
- "last_success_at": "2026-12-23T19:22:38.875170+00:00",
+ "last_success_at": "2026-12-23T20:22:40.351267+00:00",
  "inbox": [
+  "evt-replit-baf3ce48",
   "evt-claude-code-ac47e676",
   "evt-claude-code-149c83be",
   "evt-codex-704cf8ec",
@@ -156,7 +159,7 @@
   "evt-replit-d450dbdf"
  ],
  "filtered": {
-  "routine": 49,
+  "routine": 48,
   "rumour": 10
  },
  "saved": {
@@ -190,5 +193,5 @@
   "to": 24,
   "every": 1
  },
- "next_run_at": "2026-12-23T20:22:00+00:00"
+ "next_run_at": "2026-12-23T21:22:00+00:00"
 }

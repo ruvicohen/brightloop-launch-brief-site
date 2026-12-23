@@ -1,5 +1,62 @@
 [
  {
+  "id": "evt-replit-baf3ce48",
+  "competitor": "Replit",
+  "product": null,
+  "title": "Replit: Reclaiming the Home-Field Advantage in Cyber Defense",
+  "summary": null,
+  "event_type": "other",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "low",
+  "status": "this_week",
+  "action": "Add \"Replit: Reclaiming the Home-Field Advantage in Cyber Defense\" to this week's competitor notes.",
+  "why": "One report: replit.com/blog/reclaiming-home-field-advantage-cyber-defense (official, Wed 23 Dec 18:00 IL). First collected 2026-12-23T20:22:29Z. This adds to an event you were told about or that was stored earlier. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-23T16:00:00Z",
+  "reported_local": "Wed 23 Dec 18:00 IL",
+  "first_seen_at": "2026-12-23T01:17:41.100066+00:00",
+  "last_updated_at": "2026-12-23T20:22:29.728345+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "rules": "9ea3ac417a8a",
+  "topic": null,
+  "evidence": [
+   {
+    "id": "blog:reclaiming-home-field-advantage-cyber-defense",
+    "source": "replit.com/blog/reclaiming-home-field-advantage-cyber-defense",
+    "url": "https://replit.com/blog/reclaiming-home-field-advantage-cyber-defense",
+    "ts_original": "2026-12-23T16:00:00+00:00",
+    "ts_utc": "2026-12-23T16:00:00Z",
+    "ts_precision": "exact",
+    "collected_at": "2026-12-23T01:17:41Z",
+    "flags": [],
+    "previous_text": "For the first time in the history of cyber conflict, the unit economics of finding and fixing vulnerabilities are beginning to outpace the cost of exploiting them. In DARPA’s AI Cyber Challenge, autonomous defensive systems audited more than 54 million lines of code and uncovered 18 previously unknown real-world flaws, patching 11 of them in an average of 45 minutes at roughly $152 per task. That inflection brings continuous, agentic wargaming, a capability long reserved for the Pentagon’s ...",
+    "tier": "official",
+    "origin_key": "official:replit",
+    "independent": true,
+    "quote": "Reclaiming the Home-Field Advantage in Cyber Defense\nFor the first time in the history of cyber conflict, the unit economics of finding and fixing vulnerabilities are beginning to outpace the cost of exploiting them. In DARPA’s AI Cyber Challenge, autonomous defensive systems audited more than 54 mi"
+   }
+  ],
+  "lead": {
+   "order": "official_only",
+   "unofficial_at": null,
+   "unofficial_source": null,
+   "official_at": "2026-12-23T16:00:00Z",
+   "minutes_before_official": null
+  },
+  "release_stage": null,
+  "date_note": null,
+  "interpretation": [],
+  "related": []
+ },
+ {
   "id": "evt-claude-code-ac47e676",
   "competitor": "Claude Code",
   "product": "Claude Code",
@@ -189,65 +246,6 @@
   },
   "release_stage": null,
   "date_note": null,
-  "interpretation": [],
-  "related": []
- },
- {
-  "id": "evt-replit-baf3ce48",
-  "competitor": "Replit",
-  "product": null,
-  "title": "Replit: Reclaiming the Home-Field Advantage in Cyber Defense",
-  "summary": null,
-  "event_type": "other",
-  "availability": "unknown",
-  "capabilities": [],
-  "affected_plans": [],
-  "integrations": [],
-  "target_audience": null,
-  "confidence": 0.9,
-  "impact": "medium",
-  "relevance": "low",
-  "status": "routine",
-  "action": "No action needed.",
-  "why": "One report: replit.com/blog/reclaiming-home-field-advantage-cyber-defense (official, Wed 23 Dec 18:00 IL). One report gives a time later than the moment we read it, so its date may be wrong. First collected 2026-12-23T01:17:41Z. Compared with the other reports in this input by text and time rules.",
-  "reported_utc": "2026-12-23T16:00:00Z",
-  "reported_local": "Wed 23 Dec 18:00 IL",
-  "first_seen_at": "2026-12-23T01:17:41.100066+00:00",
-  "last_updated_at": "2026-12-23T01:17:41.100066+00:00",
-  "field_sources": {
-   "event_type": "rule"
-  },
-  "skip_reason": "lower priority: low relevance, and this week's list has no room for it",
-  "rules": "9ea3ac417a8a",
-  "topic": null,
-  "evidence": [
-   {
-    "id": "blog:reclaiming-home-field-advantage-cyber-defense",
-    "source": "replit.com/blog/reclaiming-home-field-advantage-cyber-defense",
-    "url": "https://replit.com/blog/reclaiming-home-field-advantage-cyber-defense",
-    "ts_original": "2026-12-23T16:00:00+00:00",
-    "ts_utc": "2026-12-23T16:00:00Z",
-    "ts_precision": "exact",
-    "collected_at": "2026-12-23T01:17:41Z",
-    "flags": [
-     "time_in_future"
-    ],
-    "previous_text": null,
-    "tier": "official",
-    "origin_key": "official:replit",
-    "independent": true,
-    "quote": "Reclaiming the Home-Field Advantage in Cyber Defense\nFor the first time in the history of cyber conflict, the unit economics of finding and fixing vulnerabilities are beginning to outpace the cost of exploiting them. In DARPA’s AI Cyber Challenge, autonomous defensive systems audited more than 54 mi"
-   }
-  ],
-  "lead": {
-   "order": "official_only",
-   "unofficial_at": null,
-   "unofficial_source": null,
-   "official_at": "2026-12-23T16:00:00Z",
-   "minutes_before_official": null
-  },
-  "release_stage": null,
-  "date_note": "One report gives a time later than the moment we read it, so its date may be wrong.",
   "interpretation": [],
   "related": []
  },
