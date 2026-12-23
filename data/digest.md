@@ -1,8 +1,8 @@
 # Launch brief for Noa
 
-Last good update: Wed 23 Dec 2026, 02:22 (Israel time).
+Last good update: Wed 23 Dec 2026, 03:17 (Israel time).
 
-Do not rely on this page after Wed 23 Dec 2026, 04:22. Then check the sources: [Claude Code](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md), [Codex](https://learn.chatgpt.com/docs/changelog), [Lovable](https://docs.lovable.dev/changelog), [Bolt](https://support.bolt.new/release-notes), [Replit](https://docs.replit.com/updates), [v0](https://v0.app/changelog), [Lovable blog](https://lovable.dev/blog), [Replit blog](https://replit.com/blog), [Bolt blog](https://bolt.new/blog/category/product), [OpenAI news](https://openai.com/news/), [Vercel blog](https://vercel.com/blog), [TestingCatalog](https://www.testingcatalog.com/), [Hacker News](https://news.ycombinator.com/), [TechCrunch](https://techcrunch.com/category/artificial-intelligence/), [TechCrunch by competitor](https://techcrunch.com/tag/replit/), [The Verge](https://www.theverge.com/ai-artificial-intelligence), [simonwillison.net](https://simonwillison.net/atom/everything/).
+Do not rely on this page after Wed 23 Dec 2026, 05:17. Then check the sources: [Claude Code](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md), [Codex](https://learn.chatgpt.com/docs/changelog), [Lovable](https://docs.lovable.dev/changelog), [Bolt](https://support.bolt.new/release-notes), [Replit](https://docs.replit.com/updates), [v0](https://v0.app/changelog), [Lovable blog](https://lovable.dev/blog), [Replit blog](https://replit.com/blog), [Bolt blog](https://bolt.new/blog/category/product), [OpenAI news](https://openai.com/news/), [Vercel blog](https://vercel.com/blog), [TestingCatalog](https://www.testingcatalog.com/), [Hacker News](https://news.ycombinator.com/), [TechCrunch](https://techcrunch.com/category/artificial-intelligence/), [TechCrunch by competitor](https://techcrunch.com/tag/replit/), [The Verge](https://www.theverge.com/ai-artificial-intelligence), [simonwillison.net](https://simonwillison.net/atom/everything/).
 
 ## Act now
 
@@ -12,6 +12,12 @@ Do not rely on this page after Wed 23 Dec 2026, 04:22. Then check the sources: [
 - **Claude Code 2.1.353: Skills from MCP servers are now generally available** (Fri 18 Dec 19:37 IL)
   - Next: Read the source for "Claude Code 2.1.353: Skills from MCP servers are now generally available", then decide today whether Brightloop should respond.
   - Confidence 90%, impact high, relevance high. Source: [github.​com/anthropics/claude-code/blob/main/CHANGELOG.​md](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21353)
+- **Lovable: Chat connectors: Instagram** (Fri 18 Dec 22:40 IL)
+  - Next: Read the source for "Lovable: Chat connectors: Instagram", then decide today whether Brightloop should respond.
+  - Confidence 90%, impact high, relevance high. Source: [docs.​lovable.​dev/changelog](https://docs.lovable.dev/changelog#dec-18-2026)
+- **Create native mobile apps with Lovable** (Thu 17 Dec 16:00 IL)
+  - Next: Read the source for "Create native mobile apps with Lovable", then decide today whether Brightloop should respond.
+  - Confidence 90%, impact high, relevance high. Source: [lovable.​dev/blog/native-mobile-apps-in-lovable](https://lovable.dev/blog/native-mobile-apps-in-lovable), [docs.​lovable.​dev/changelog](https://docs.lovable.dev/changelog#dec-17-2026), [techcrunch.​com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/](https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/)
 - **Lovable: Create videos and images from templates** (Fri 18 Dec 00:06 IL)
   - Next: Read the source for "Lovable: Create videos and images from templates", then decide today whether Brightloop should respond.
   - Confidence 90%, impact high, relevance high. Source: [docs.​lovable.​dev/changelog](https://docs.lovable.dev/changelog#dec-17-2026)
@@ -26,6 +32,9 @@ Do not rely on this page after Wed 23 Dec 2026, 04:22. Then check the sources: [
   - Confidence 90%, impact high, relevance low. Source: [docs.​replit.​com/updates/2026/12/18/changelog](https://docs.replit.com/updates/2026/12/18/changelog#dictate-anywhere-with-replit-voice-beta-on-the-replit-desktop-app)
 - **Lovable: Removed members' projects stay in the workspace with no owner** (Fri 18 Dec 00:06 IL)
   - Next: Add "Lovable: Removed members' projects stay in the workspace with no owner" to this week's competitor notes.
+  - Confidence 90%, impact medium, relevance low. Source: [docs.​lovable.​dev/changelog](https://docs.lovable.dev/changelog#dec-16-2026)
+- **Lovable: Single sign-on and verified domains on every plan** (Fri 18 Dec 00:06 IL)
+  - Next: Add "Lovable: Single sign-on and verified domains on every plan" to this week's competitor notes.
   - Confidence 90%, impact medium, relevance medium. Source: [docs.​lovable.​dev/changelog](https://docs.lovable.dev/changelog#dec-16-2026)
 - **Codex CLI 0.177.3: GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI** (Sat 12 Dec 01:31 IL)
   - Next: Add "Codex CLI 0.177.3: GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI" to this week's competitor notes.
@@ -61,4 +70,4 @@ Do not rely on this page after Wed 23 Dec 2026, 04:22. Then check the sources: [
   - Next: Check the Codex changelog (https://learn.chatgpt.com/docs/changelog) for "Codex: OpenAI prepares model preview waitlist under Trusted Access" before using it. Do not post about it yet.
   - Confidence 40%, impact unverified, relevance medium. Source: [www.​testingcatalog.​com/openai-prepares-model-preview-waitlist-under-trusted-access/](https://www.testingcatalog.com/openai-prepares-model-preview-waitlist-under-trusted-access/)
 
-Not shown from the last 7 days: 10 rumour, 132 routine.
+Not shown from the last 7 days: 130 routine, 10 rumour.

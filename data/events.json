@@ -1,5 +1,64 @@
 [
  {
+  "id": "evt-replit-baf3ce48",
+  "competitor": "Replit",
+  "product": null,
+  "title": "Replit: Reclaiming the Home-Field Advantage in Cyber Defense",
+  "summary": null,
+  "event_type": "other",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "medium",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: replit.com/blog/reclaiming-home-field-advantage-cyber-defense (official, Wed 23 Dec 18:00 IL). One report gives a time later than the moment we read it, so its date may be wrong. First collected 2026-12-23T01:17:41Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-23T16:00:00Z",
+  "reported_local": "Wed 23 Dec 18:00 IL",
+  "first_seen_at": "2026-12-23T01:17:41.100066+00:00",
+  "last_updated_at": "2026-12-23T01:17:41.100066+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": "lower priority: low relevance, and this week's list has no room for it",
+  "rules": "9ea3ac417a8a",
+  "topic": null,
+  "evidence": [
+   {
+    "id": "blog:reclaiming-home-field-advantage-cyber-defense",
+    "source": "replit.com/blog/reclaiming-home-field-advantage-cyber-defense",
+    "url": "https://replit.com/blog/reclaiming-home-field-advantage-cyber-defense",
+    "ts_original": "2026-12-23T16:00:00+00:00",
+    "ts_utc": "2026-12-23T16:00:00Z",
+    "ts_precision": "exact",
+    "collected_at": "2026-12-23T01:17:41Z",
+    "flags": [
+     "time_in_future"
+    ],
+    "previous_text": null,
+    "tier": "official",
+    "origin_key": "official:replit",
+    "independent": true,
+    "quote": "Reclaiming the Home-Field Advantage in Cyber Defense\nFor the first time in the history of cyber conflict, the unit economics of finding and fixing vulnerabilities are beginning to outpace the cost of exploiting them. In DARPA’s AI Cyber Challenge, autonomous defensive systems audited more than 54 mi"
+   }
+  ],
+  "lead": {
+   "order": "official_only",
+   "unofficial_at": null,
+   "unofficial_source": null,
+   "official_at": "2026-12-23T16:00:00Z",
+   "minutes_before_official": null
+  },
+  "release_stage": null,
+  "date_note": "One report gives a time later than the moment we read it, so its date may be wrong.",
+  "interpretation": [],
+  "related": []
+ },
+ {
   "id": "evt-lovable-59208524",
   "competitor": "Lovable",
   "product": null,
@@ -1580,7 +1639,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "low",
+  "relevance": "medium",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Fri 18 Dec 22:40 IL). First collected 2026-12-18T21:22:25Z. Compared with stored events and this run's reports by text and time rules.",
@@ -1589,11 +1648,12 @@
   "first_seen_at": "2026-12-18T21:22:25.142190+00:00",
   "last_updated_at": "2026-12-18T21:22:25.142190+00:00",
   "field_sources": {
-   "event_type": "rule"
+   "event_type": "rule",
+   "relevance": "llm"
   },
-  "skip_reason": "small release: feature, low relevance",
+  "skip_reason": "lower priority: docs.lovable.dev already has 3 items this week",
   "rules": "9ea3ac417a8a",
-  "topic": null,
+  "topic": "hosting",
   "evidence": [
    {
     "id": "lovable:eeb3d05e6fb4c8c7#require-advanced-security-checks-before-publishing",
@@ -1620,7 +1680,9 @@
   },
   "release_stage": null,
   "date_note": null,
-  "interpretation": [],
+  "interpretation": [
+   "relevance"
+  ],
   "related": []
  },
  {
@@ -1636,10 +1698,10 @@
   "integrations": [],
   "target_audience": null,
   "confidence": 0.9,
-  "impact": "low",
-  "relevance": "medium",
-  "status": "routine",
-  "action": "No action needed.",
+  "impact": "high",
+  "relevance": "high",
+  "status": "act_now",
+  "action": "Read the source for \"Lovable: Chat connectors: Instagram\", then decide today whether Brightloop should respond.",
   "why": "One report: docs.lovable.dev/changelog (official, Fri 18 Dec 22:40 IL). First collected 2026-12-18T21:22:25Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-18T20:40:46Z",
   "reported_local": "Fri 18 Dec 22:40 IL",
@@ -1647,9 +1709,10 @@
   "last_updated_at": "2026-12-18T21:22:25.142190+00:00",
   "field_sources": {
    "event_type": "rule",
-   "availability": "rule"
+   "availability": "rule",
+   "impact": "llm"
   },
-  "skip_reason": "lower priority: docs.lovable.dev already has 3 items this week",
+  "skip_reason": null,
   "rules": "9ea3ac417a8a",
   "topic": "backend",
   "evidence": [
@@ -1678,7 +1741,9 @@
   },
   "release_stage": "shipped",
   "date_note": null,
-  "interpretation": [],
+  "interpretation": [
+   "impact"
+  ],
   "related": []
  },
  {
@@ -1695,7 +1760,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "low",
+  "relevance": "medium",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Fri 18 Dec 22:40 IL). First collected 2026-12-18T21:22:25Z. Compared with stored events and this run's reports by text and time rules.",
@@ -1705,11 +1770,12 @@
   "last_updated_at": "2026-12-18T21:22:25.142190+00:00",
   "field_sources": {
    "event_type": "rule",
-   "availability": "rule"
+   "availability": "rule",
+   "relevance": "llm"
   },
-  "skip_reason": "small release: model_support, low relevance",
+  "skip_reason": "lower priority: docs.lovable.dev already has 3 items this week",
   "rules": "9ea3ac417a8a",
-  "topic": null,
+  "topic": "backend",
   "evidence": [
    {
     "id": "lovable:eeb3d05e6fb4c8c7#classify-and-score-media-with-gemini-decision-2",
@@ -1736,7 +1802,9 @@
   },
   "release_stage": "gated_beta",
   "date_note": null,
-  "interpretation": [],
+  "interpretation": [
+   "relevance"
+  ],
   "related": []
  },
  {
@@ -1753,7 +1821,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Fri 18 Dec 22:40 IL). First collected 2026-12-18T21:22:25Z. Compared with stored events and this run's reports by text and time rules.",
@@ -1762,11 +1830,12 @@
   "first_seen_at": "2026-12-18T21:22:25.142190+00:00",
   "last_updated_at": "2026-12-18T21:22:25.142190+00:00",
   "field_sources": {
-   "event_type": "rule"
+   "event_type": "rule",
+   "relevance": "llm"
   },
-  "skip_reason": "lower priority: docs.lovable.dev already has 3 items this week",
+  "skip_reason": "small release: feature, low relevance",
   "rules": "9ea3ac417a8a",
-  "topic": "app",
+  "topic": null,
   "evidence": [
    {
     "id": "lovable:eeb3d05e6fb4c8c7#choose-a-voice-for-voiceovers",
@@ -1793,7 +1862,9 @@
   },
   "release_stage": null,
   "date_note": null,
-  "interpretation": [],
+  "interpretation": [
+   "relevance"
+  ],
   "related": []
  },
  {
@@ -1943,7 +2014,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "medium",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "this_week",
   "action": "Add \"Lovable: Removed members' projects stay in the workspace with no owner\" to this week's competitor notes.",
   "why": "One report: docs.lovable.dev/changelog (official, Fri 18 Dec 00:06 IL). First collected 2026-12-17T23:12:02Z. Compared with stored events and this run's reports by text and time rules.",
@@ -1953,11 +2024,12 @@
   "last_updated_at": "2026-12-17T23:12:02.622907+00:00",
   "field_sources": {
    "event_type": "rule",
-   "affected_plans": "rule"
+   "affected_plans": "rule",
+   "relevance": "llm"
   },
   "skip_reason": null,
   "rules": "9ea3ac417a8a",
-  "topic": "availability",
+  "topic": null,
   "evidence": [
    {
     "id": "lovable:32981f18e04a3196#removed-members-projects-stay-in-the-workspace-with-no-owner",
@@ -1984,7 +2056,9 @@
   },
   "release_stage": null,
   "date_note": null,
-  "interpretation": [],
+  "interpretation": [
+   "relevance"
+  ],
   "related": []
  },
  {
@@ -2066,8 +2140,8 @@
   "confidence": 0.9,
   "impact": "medium",
   "relevance": "medium",
-  "status": "routine",
-  "action": "No action needed.",
+  "status": "this_week",
+  "action": "Add \"Lovable: Single sign-on and verified domains on every plan\" to this week's competitor notes.",
   "why": "One report: docs.lovable.dev/changelog (official, Fri 18 Dec 00:06 IL). First collected 2026-12-17T23:12:02Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-17T22:06:49Z",
   "reported_local": "Fri 18 Dec 00:06 IL",
@@ -2077,7 +2151,7 @@
    "event_type": "rule",
    "affected_plans": "rule"
   },
-  "skip_reason": "lower priority: docs.lovable.dev already has 3 items this week",
+  "skip_reason": null,
   "rules": "9ea3ac417a8a",
   "topic": "availability",
   "evidence": [
@@ -2199,7 +2273,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "low",
+  "relevance": "medium",
   "status": "routine",
   "action": "No action needed.",
   "why": "2 reports merged: docs.lovable.dev/changelog (official, Fri 18 Dec 00:06 IL); docs.lovable.dev/changelog (official, Fri 18 Dec 00:06 IL). They come from 1 independent origin; copies add no weight. First collected 2026-12-17T22:22:20Z. Compared with stored events and this run's reports by text and time rules.",
@@ -2208,11 +2282,12 @@
   "first_seen_at": "2026-12-17T22:22:20.900971+00:00",
   "last_updated_at": "2026-12-17T22:22:20.900971+00:00",
   "field_sources": {
-   "event_type": "rule"
+   "event_type": "rule",
+   "relevance": "llm"
   },
-  "skip_reason": "small release: feature, low relevance",
+  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
   "rules": "9ea3ac417a8a",
-  "topic": null,
+  "topic": "agent",
   "evidence": [
    {
     "id": "lovable:32981f18e04a3196#fix-security-findings-while-lovable-is-working",
@@ -2254,7 +2329,9 @@
   },
   "release_stage": null,
   "date_note": null,
-  "interpretation": [],
+  "interpretation": [
+   "relevance"
+  ],
   "related": []
  },
  {
@@ -2276,7 +2353,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "low",
+  "relevance": "medium",
   "status": "routine",
   "action": "No action needed.",
   "why": "2 reports merged: docs.lovable.dev/changelog (official, Fri 18 Dec 00:06 IL); docs.lovable.dev/changelog (official, Fri 18 Dec 00:06 IL). They come from 1 independent origin; copies add no weight. First collected 2026-12-17T22:22:20Z. Compared with stored events and this run's reports by text and time rules.",
@@ -2286,11 +2363,12 @@
   "last_updated_at": "2026-12-17T22:22:20.900971+00:00",
   "field_sources": {
    "event_type": "rule",
-   "affected_plans": "rule"
+   "affected_plans": "rule",
+   "relevance": "llm"
   },
-  "skip_reason": "small release: feature, low relevance",
+  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
   "rules": "9ea3ac417a8a",
-  "topic": null,
+  "topic": "backend",
   "evidence": [
    {
     "id": "lovable:32981f18e04a3196#bytedance-models-enabled-by-default-on-free-and-pro",
@@ -2332,7 +2410,9 @@
   },
   "release_stage": null,
   "date_note": null,
-  "interpretation": [],
+  "interpretation": [
+   "relevance"
+  ],
   "related": []
  },
  {
@@ -2597,7 +2677,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "low",
+  "relevance": "medium",
   "status": "routine",
   "action": "No action needed.",
   "why": "2 reports merged: docs.lovable.dev/changelog (official, Fri 18 Dec 00:06 IL); docs.lovable.dev/changelog (official, Fri 18 Dec 00:06 IL). They come from 1 independent origin; copies add no weight. First collected 2026-12-17T22:22:20Z. Compared with stored events and this run's reports by text and time rules.",
@@ -2606,11 +2686,12 @@
   "first_seen_at": "2026-12-17T22:22:20.900971+00:00",
   "last_updated_at": "2026-12-17T22:22:20.900971+00:00",
   "field_sources": {
-   "event_type": "rule"
+   "event_type": "rule",
+   "relevance": "llm"
   },
-  "skip_reason": "small release: feature, low relevance",
+  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
   "rules": "9ea3ac417a8a",
-  "topic": null,
+  "topic": "backend",
   "evidence": [
    {
     "id": "lovable:32981f18e04a3196#change-who-owns-a-connection-or-replace-it-in-every-project",
@@ -2652,28 +2733,28 @@
   },
   "release_stage": null,
   "date_note": null,
-  "interpretation": [],
+  "interpretation": [
+   "relevance"
+  ],
   "related": []
  },
  {
   "id": "evt-lovable-c033edde",
   "competitor": "Lovable",
   "product": null,
-  "title": "You can now build native iPhone and Android apps with Lovable, in a new project or in a project you already have",
+  "title": "Create native mobile apps with Lovable",
   "summary": null,
-  "event_type": "feature",
-  "availability": "beta",
+  "event_type": "other",
+  "availability": "unknown",
   "capabilities": [],
-  "affected_plans": [
-   "all"
-  ],
+  "affected_plans": [],
   "integrations": [],
   "target_audience": null,
   "confidence": 0.9,
-  "impact": "low",
-  "relevance": "medium",
-  "status": "routine",
-  "action": "No action needed.",
+  "impact": "high",
+  "relevance": "high",
+  "status": "act_now",
+  "action": "Read the source for \"Create native mobile apps with Lovable\", then decide today whether Brightloop should respond.",
   "why": "3 reports merged: lovable.dev/blog/native-mobile-apps-in-lovable (official, Thu 17 Dec 16:00 IL); docs.lovable.dev/changelog (official, Fri 18 Dec 00:06 IL); techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/ (press, Thu 17 Dec 20:09 IL). They come from 2 independent origins; copies add no weight. First collected 2026-12-17T18:22:20Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-17T14:00:00Z",
   "reported_local": "Thu 17 Dec 16:00 IL",
@@ -2681,10 +2762,10 @@
   "last_updated_at": "2026-12-17T22:22:20.900971+00:00",
   "field_sources": {
    "event_type": "rule",
-   "availability": "rule",
-   "affected_plans": "rule"
+   "impact": "llm",
+   "relevance": "llm"
   },
-  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
+  "skip_reason": null,
   "rules": "9ea3ac417a8a",
   "topic": "app",
   "evidence": [
@@ -2747,9 +2828,12 @@
    "official_at": "2026-12-17T22:06:49Z",
    "minutes_before_official": null
   },
-  "release_stage": "gated_beta",
+  "release_stage": null,
   "date_note": null,
-  "interpretation": [],
+  "interpretation": [
+   "impact",
+   "relevance"
+  ],
   "related": []
  },
  {
