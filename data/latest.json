@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-23T05:22:25.911353+00:00",
+ "generated_at": "2026-12-23T06:22:28.631340+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261223T052225911895Z",
+  "id": "live-20261223T062228631675Z",
   "trigger": "timer",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-23T05:22:25.911895+00:00",
-  "finished_at": "2026-12-23T05:22:41.187507+00:00",
+  "started_at": "2026-12-23T06:22:28.631675+00:00",
+  "finished_at": "2026-12-23T06:22:52.886435+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -134,12 +134,10 @@
    "events": 0,
    "events_by_status": {}
   },
-  "cost_usd": 0.0821,
-  "errors": [
-   "the model was not asked or gave no answer for 7 reports (older ones, at most 20 a run; the next runs go on); the rules decided"
-  ]
+  "cost_usd": 0.0302,
+  "errors": []
  },
- "last_success_at": "2026-12-23T05:22:41.187507+00:00",
+ "last_success_at": "2026-12-23T06:22:52.886435+00:00",
  "inbox": [
   "evt-claude-code-149c83be",
   "evt-codex-704cf8ec",
@@ -195,5 +193,5 @@
   "to": 24,
   "every": 1
  },
- "next_run_at": "2026-12-23T06:22:00+00:00"
+ "next_run_at": "2026-12-23T07:22:00+00:00"
 }
