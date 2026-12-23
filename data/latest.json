@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-23T22:22:30.880467+00:00",
+ "generated_at": "2026-12-23T23:22:26.095587+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261223T222230880881Z",
+  "id": "live-20261223T232226096085Z",
   "trigger": "timer",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-23T22:22:30.880881+00:00",
-  "finished_at": "2026-12-23T22:22:40.305468+00:00",
+  "started_at": "2026-12-23T23:22:26.096085+00:00",
+  "finished_at": "2026-12-23T23:22:39.891465+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -26,9 +26,9 @@
    },
    "Lovable": {
     "status": "changed",
-    "signals": 53,
+    "signals": 63,
     "complete": 1.0,
-    "considered": 53,
+    "considered": 63,
     "shown": 6
    },
    "Bolt": {
@@ -79,7 +79,7 @@
     "shown": 0
    },
    "Vercel blog": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -112,7 +112,7 @@
     "shown": 1
    },
    "The Verge": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -127,16 +127,18 @@
    }
   },
   "counts": {
-   "signals": 105,
+   "signals": 115,
    "items": 0,
-   "skipped": 105,
-   "events": 0,
-   "events_by_status": {}
+   "skipped": 115,
+   "events": 12,
+   "events_by_status": {
+    "routine": 12
+   }
   },
-  "cost_usd": 0.0,
+  "cost_usd": 0.043022,
   "errors": []
  },
- "last_success_at": "2026-12-23T22:22:40.305468+00:00",
+ "last_success_at": "2026-12-23T23:22:39.891465+00:00",
  "inbox": [
   "evt-replit-baf3ce48",
   "evt-claude-code-ac47e676",
@@ -157,7 +159,7 @@
   "evt-replit-d450dbdf"
  ],
  "filtered": {
-  "routine": 46,
+  "routine": 56,
   "rumour": 10
  },
  "saved": {
@@ -191,5 +193,5 @@
   "to": 24,
   "every": 1
  },
- "next_run_at": "2026-12-23T23:22:00+00:00"
+ "next_run_at": "2026-12-24T00:22:00+00:00"
 }

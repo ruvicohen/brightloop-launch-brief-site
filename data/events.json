@@ -1,5 +1,607 @@
 [
  {
+  "id": "evt-lovable-3051d64c",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: App + chat connectors: Postmark, OneSignal, Trello, Moneybird, Fatture in Cloud, and tiun",
+  "summary": null,
+  "event_type": "integration",
+  "availability": "unknown",
+  "capabilities": [
+   "Postmark lets apps send email, manage templates, and read bounced emails and delivery statistics.",
+   "OneSignal lets apps send push notifications, emails, and SMS, and manage OneSignal users and message templates.",
+   "Moneybird lets apps read and manage the contacts and estimates of a Moneybird administration.",
+   "Fatture in Cloud lets apps read and manage clients, invoices, and products.",
+   "tiun lets apps sell subscriptions, one-time purchases, and time-based access with tiun's hosted checkout, and check which products a customer can access."
+  ],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "low",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Tue 22 Dec 13:15 IL). First collected 2026-12-23T23:22:26Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-22T11:15:05Z",
+  "reported_local": "Tue 22 Dec 13:15 IL",
+  "first_seen_at": "2026-12-23T23:22:26.095587+00:00",
+  "last_updated_at": "2026-12-23T23:22:26.095587+00:00",
+  "field_sources": {
+   "event_type": "rule",
+   "capabilities": "rule"
+  },
+  "skip_reason": "lower priority: docs.lovable.dev already has 3 items this week",
+  "rules": "9ea3ac417a8a",
+  "topic": "backend",
+  "evidence": [
+   {
+    "id": "lovable:cc9ee30c723c1349#app-chat-connectors-postmark-onesignal-trello-moneybird-fatture-in-cloud-and-tiu",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-22-2026",
+    "ts_original": "Tue, 22 Dec 2026 11:15:05 GMT",
+    "ts_utc": "2026-12-22T11:15:05Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-23T23:22:26Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "official",
+    "origin_key": "official:lovable",
+    "independent": true,
+    "quote": "App + chat connectors: Postmark, OneSignal, Trello, Moneybird, Fatture in Cloud, and tiun\nSix new app + chat connectors let your apps work with email and push services, Trello boards, invoicing tools, and subscription checkout. Add them from Connectors , or ask Lovable in a project to connect one.\n-"
+   }
+  ],
+  "lead": {
+   "order": "official_only",
+   "unofficial_at": null,
+   "unofficial_source": null,
+   "official_at": "2026-12-22T11:15:05Z",
+   "minutes_before_official": null
+  },
+  "release_stage": null,
+  "date_note": null,
+  "interpretation": [],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-42bc5059",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Ask for image and video ideas without uploading anything",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "low",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Tue 22 Dec 13:15 IL). First collected 2026-12-23T23:22:26Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-22T11:15:05Z",
+  "reported_local": "Tue 22 Dec 13:15 IL",
+  "first_seen_at": "2026-12-23T23:22:26.095587+00:00",
+  "last_updated_at": "2026-12-23T23:22:26.095587+00:00",
+  "field_sources": {
+   "event_type": "rule",
+   "relevance": "llm"
+  },
+  "skip_reason": "lower priority: docs.lovable.dev already has 3 items this week",
+  "rules": "9ea3ac417a8a",
+  "topic": "app",
+  "evidence": [
+   {
+    "id": "lovable:cc9ee30c723c1349#ask-for-image-and-video-ideas-without-uploading-anything",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-22-2026",
+    "ts_original": "Tue, 22 Dec 2026 11:15:05 GMT",
+    "ts_utc": "2026-12-22T11:15:05Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-23T23:22:26Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "official",
+    "origin_key": "official:lovable",
+    "independent": true,
+    "quote": "Ask for image and video ideas without uploading anything\nWhen you ask for image or video ideas in the project chat or in Chats , Lovable now suggests them even if you haven't uploaded any images or videos. Select an idea to plan it with Lovable before anything is created."
+   }
+  ],
+  "lead": {
+   "order": "official_only",
+   "unofficial_at": null,
+   "unofficial_source": null,
+   "official_at": "2026-12-22T11:15:05Z",
+   "minutes_before_official": null
+  },
+  "release_stage": null,
+  "date_note": null,
+  "interpretation": [
+   "relevance"
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-52b3873e",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: App + chat connectors: GetResponse, Bitly, PagerDuty, Clerk, and Brandfetch",
+  "summary": null,
+  "event_type": "integration",
+  "availability": "unknown",
+  "capabilities": [
+   "GetResponse lets apps add, update, and tag contacts, set custom field values, and read your lists.",
+   "Bitly lets apps create short links and QR Codes and read link details and click counts.",
+   "PagerDuty lets apps show incidents, services, and who is on call.",
+   "Clerk lets apps manage the users and sessions of a Clerk instance and check which signed-in user sent a request.",
+   "Brandfetch lets apps look up a company's logos, colors, fonts, and company data by domain."
+  ],
+  "affected_plans": [],
+  "integrations": [
+   "Clerk"
+  ],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "low",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Thu 24 Dec 01:02 IL). First collected 2026-12-23T23:22:26Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-23T23:02:11Z",
+  "reported_local": "Thu 24 Dec 01:02 IL",
+  "first_seen_at": "2026-12-23T23:22:26.095587+00:00",
+  "last_updated_at": "2026-12-23T23:22:26.095587+00:00",
+  "field_sources": {
+   "event_type": "rule",
+   "integrations": "rule",
+   "capabilities": "rule"
+  },
+  "skip_reason": "lower priority: docs.lovable.dev already has 3 items this week",
+  "rules": "9ea3ac417a8a",
+  "topic": "backend",
+  "evidence": [
+   {
+    "id": "lovable:0e8467f9c698730c#app-chat-connectors-getresponse-bitly-pagerduty-clerk-and-brandfetch",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-23-2026",
+    "ts_original": "Wed, 23 Dec 2026 23:02:11 GMT",
+    "ts_utc": "2026-12-23T23:02:11Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-23T23:22:26Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "official",
+    "origin_key": "official:lovable",
+    "independent": true,
+    "quote": "App + chat connectors: GetResponse, Bitly, PagerDuty, Clerk, and Brandfetch\nFive new app + chat connectors let your apps work with marketing lists, short links, incident tracking, user sign-in, and company brand data. Add them from Connectors , or ask Lovable in a project to connect one.\n- GetRespon"
+   }
+  ],
+  "lead": {
+   "order": "official_only",
+   "unofficial_at": null,
+   "unofficial_source": null,
+   "official_at": "2026-12-23T23:02:11Z",
+   "minutes_before_official": null
+  },
+  "release_stage": null,
+  "date_note": null,
+  "interpretation": [],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-5f9bd952",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Add a connector by typing its name",
+  "summary": null,
+  "event_type": "integration",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "low",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Tue 22 Dec 13:15 IL). First collected 2026-12-23T23:22:26Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-22T11:15:05Z",
+  "reported_local": "Tue 22 Dec 13:15 IL",
+  "first_seen_at": "2026-12-23T23:22:26.095587+00:00",
+  "last_updated_at": "2026-12-23T23:22:26.095587+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": "small release: integration, low relevance",
+  "rules": "9ea3ac417a8a",
+  "topic": null,
+  "evidence": [
+   {
+    "id": "lovable:cc9ee30c723c1349#add-a-connector-by-typing-its-name",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-22-2026",
+    "ts_original": "Tue, 22 Dec 2026 11:15:05 GMT",
+    "ts_utc": "2026-12-22T11:15:05Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-23T23:22:26Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "official",
+    "origin_key": "official:lovable",
+    "independent": true,
+    "quote": "Add a connector by typing its name\nWhen you type a connector's name in a prompt box, such as on the home page, in the project chat, or in Chats , a button with the connector's name now appears next to + . Select the button to set up the connector . If the connector is already connected, selecting th"
+   }
+  ],
+  "lead": {
+   "order": "official_only",
+   "unofficial_at": null,
+   "unofficial_source": null,
+   "official_at": "2026-12-22T11:15:05Z",
+   "minutes_before_official": null
+  },
+  "release_stage": null,
+  "date_note": null,
+  "interpretation": [],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-676c4075",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Link previews show the version you published",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "low",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Thu 24 Dec 01:02 IL). First collected 2026-12-23T23:22:26Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-23T23:02:11Z",
+  "reported_local": "Thu 24 Dec 01:02 IL",
+  "first_seen_at": "2026-12-23T23:22:26.095587+00:00",
+  "last_updated_at": "2026-12-23T23:22:26.095587+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": "lower priority: docs.lovable.dev already has 3 items this week",
+  "rules": "9ea3ac417a8a",
+  "topic": "hosting",
+  "evidence": [
+   {
+    "id": "lovable:0e8467f9c698730c#link-previews-show-the-version-you-published",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-23-2026",
+    "ts_original": "Wed, 23 Dec 2026 23:02:11 GMT",
+    "ts_utc": "2026-12-23T23:02:11Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-23T23:22:26Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "official",
+    "origin_key": "official:lovable",
+    "independent": true,
+    "quote": "Link previews show the version you published\nWhen your published app sets no social sharing image of its own, link previews now show a screenshot of the published version, so unpublished changes stay out of them. The image updates when you publish."
+   }
+  ],
+  "lead": {
+   "order": "official_only",
+   "unofficial_at": null,
+   "unofficial_source": null,
+   "official_at": "2026-12-23T23:02:11Z",
+   "minutes_before_official": null
+  },
+  "release_stage": null,
+  "date_note": null,
+  "interpretation": [],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-81ccd644",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Manage your personal skills from an AI client",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "low",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Thu 24 Dec 01:02 IL). First collected 2026-12-23T23:22:26Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-23T23:02:11Z",
+  "reported_local": "Thu 24 Dec 01:02 IL",
+  "first_seen_at": "2026-12-23T23:22:26.095587+00:00",
+  "last_updated_at": "2026-12-23T23:22:26.095587+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": "small release: feature, low relevance",
+  "rules": "9ea3ac417a8a",
+  "topic": null,
+  "evidence": [
+   {
+    "id": "lovable:0e8467f9c698730c#manage-your-personal-skills-from-an-ai-client",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-23-2026",
+    "ts_original": "Wed, 23 Dec 2026 23:02:11 GMT",
+    "ts_utc": "2026-12-23T23:02:11Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-23T23:22:26Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "official",
+    "origin_key": "official:lovable",
+    "independent": true,
+    "quote": "Manage your personal skills from an AI client\nAI clients connected to the Lovable MCP server can now list, read, create, update, and delete your personal skills in a workspace. These are the same skills you manage in your account settings, and other workspace members don't see them."
+   }
+  ],
+  "lead": {
+   "order": "official_only",
+   "unofficial_at": null,
+   "unofficial_source": null,
+   "official_at": "2026-12-23T23:02:11Z",
+   "minutes_before_official": null
+  },
+  "release_stage": null,
+  "date_note": null,
+  "interpretation": [],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-8455eeb1",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Seedance 2.5 videos in 1080p and 4K",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "low",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Tue 22 Dec 13:15 IL). First collected 2026-12-23T23:22:26Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-22T11:15:05Z",
+  "reported_local": "Tue 22 Dec 13:15 IL",
+  "first_seen_at": "2026-12-23T23:22:26.095587+00:00",
+  "last_updated_at": "2026-12-23T23:22:26.095587+00:00",
+  "field_sources": {
+   "event_type": "rule",
+   "relevance": "llm"
+  },
+  "skip_reason": "lower priority: docs.lovable.dev already has 3 items this week",
+  "rules": "9ea3ac417a8a",
+  "topic": "backend",
+  "evidence": [
+   {
+    "id": "lovable:cc9ee30c723c1349#seedance-2-5-videos-in-1080p-and-4k",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-22-2026",
+    "ts_original": "Tue, 22 Dec 2026 11:15:05 GMT",
+    "ts_utc": "2026-12-22T11:15:05Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-23T23:22:26Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "official",
+    "origin_key": "official:lovable",
+    "independent": true,
+    "quote": "Seedance 2.5 videos in 1080p and 4K\nYour app's AI features can now create Seedance 2.5 clips at 1080p and 4K, as well as 480p and 720p. A higher resolution costs more credits. Seedance 2.5 is a ByteDance model, available while ByteDance is enabled as an AI provider for your workspace."
+   }
+  ],
+  "lead": {
+   "order": "official_only",
+   "unofficial_at": null,
+   "unofficial_source": null,
+   "official_at": "2026-12-22T11:15:05Z",
+   "minutes_before_official": null
+  },
+  "release_stage": null,
+  "date_note": null,
+  "interpretation": [
+   "relevance"
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-94301822",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Use Blender from the desktop app",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "low",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Tue 22 Dec 13:15 IL). First collected 2026-12-23T23:22:26Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-22T11:15:05Z",
+  "reported_local": "Tue 22 Dec 13:15 IL",
+  "first_seen_at": "2026-12-23T23:22:26.095587+00:00",
+  "last_updated_at": "2026-12-23T23:22:26.095587+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": "small release: feature, low relevance",
+  "rules": "9ea3ac417a8a",
+  "topic": null,
+  "evidence": [
+   {
+    "id": "lovable:cc9ee30c723c1349#use-blender-from-the-desktop-app",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-22-2026",
+    "ts_original": "Tue, 22 Dec 2026 11:15:05 GMT",
+    "ts_utc": "2026-12-22T11:15:05Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-23T23:22:26Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "official",
+    "origin_key": "official:lovable",
+    "independent": true,
+    "quote": "Use Blender from the desktop app\nIn the Lovable desktop app , you can now connect Lovable to Blender on your computer. Lovable can then inspect scenes, change objects and materials, and render in your open Blender session while you build. The connection works with Blender 5.1 or newer and the Blende"
+   }
+  ],
+  "lead": {
+   "order": "official_only",
+   "unofficial_at": null,
+   "unofficial_source": null,
+   "official_at": "2026-12-22T11:15:05Z",
+   "minutes_before_official": null
+  },
+  "release_stage": null,
+  "date_note": null,
+  "interpretation": [],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-9dd21001",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable can use memory from your other projects",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "low",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Thu 24 Dec 01:02 IL). First collected 2026-12-23T23:22:26Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-23T23:02:11Z",
+  "reported_local": "Thu 24 Dec 01:02 IL",
+  "first_seen_at": "2026-12-23T23:22:26.095587+00:00",
+  "last_updated_at": "2026-12-23T23:22:26.095587+00:00",
+  "field_sources": {
+   "event_type": "rule",
+   "relevance": "llm"
+  },
+  "skip_reason": "lower priority: docs.lovable.dev already has 3 items this week",
+  "rules": "9ea3ac417a8a",
+  "topic": "agent",
+  "evidence": [
+   {
+    "id": "lovable:0e8467f9c698730c#lovable-can-use-memory-from-your-other-projects",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-23-2026",
+    "ts_original": "Wed, 23 Dec 2026 23:02:11 GMT",
+    "ts_utc": "2026-12-23T23:02:11Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-23T23:22:26Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "official",
+    "origin_key": "official:lovable",
+    "independent": true,
+    "quote": "Lovable can use memory from your other projects\nWhen you build, Lovable can now read the project memory of your other projects that you can edit in the same workspace. That way it can reuse a decision you settled in another project instead of asking you again. Lovable only reads that memory and neve"
+   }
+  ],
+  "lead": {
+   "order": "official_only",
+   "unofficial_at": null,
+   "unofficial_source": null,
+   "official_at": "2026-12-23T23:02:11Z",
+   "minutes_before_official": null
+  },
+  "release_stage": null,
+  "date_note": null,
+  "interpretation": [
+   "relevance"
+  ],
+  "related": []
+ },
+ {
+  "id": "evt-lovable-f03d2dfa",
+  "competitor": "Lovable",
+  "product": null,
+  "title": "Lovable: Claude Opus 5.6 and Sonnet 5.6 for your app's AI features",
+  "summary": null,
+  "event_type": "model_support",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "low",
+  "relevance": "medium",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: docs.lovable.dev/changelog (official, Thu 24 Dec 01:02 IL). First collected 2026-12-23T23:22:26Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-23T23:02:11Z",
+  "reported_local": "Thu 24 Dec 01:02 IL",
+  "first_seen_at": "2026-12-23T23:22:26.095587+00:00",
+  "last_updated_at": "2026-12-23T23:22:26.095587+00:00",
+  "field_sources": {
+   "event_type": "rule"
+  },
+  "skip_reason": "lower priority: docs.lovable.dev already has 3 items this week",
+  "rules": "9ea3ac417a8a",
+  "topic": "backend",
+  "evidence": [
+   {
+    "id": "lovable:0e8467f9c698730c#claude-opus-5-6-and-sonnet-5-6-for-your-app-s-ai-features",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-23-2026",
+    "ts_original": "Wed, 23 Dec 2026 23:02:11 GMT",
+    "ts_utc": "2026-12-23T23:02:11Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-23T23:22:26Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "official",
+    "origin_key": "official:lovable",
+    "independent": true,
+    "quote": "Claude Opus 5.6 and Sonnet 5.6 for your app's AI features\nAI features in newer TanStack Start apps can now use Claude Opus 5.6 and Claude Sonnet 5.6 ( anthropic/claude-opus-5-6 and anthropic/claude-sonnet-5-6 ). Opus 5.6 is for long-running, multi-step coding and knowledge work, and Sonnet 5.6 is fo"
+   }
+  ],
+  "lead": {
+   "order": "official_only",
+   "unofficial_at": null,
+   "unofficial_source": null,
+   "official_at": "2026-12-23T23:02:11Z",
+   "minutes_before_official": null
+  },
+  "release_stage": null,
+  "date_note": null,
+  "interpretation": [],
+  "related": [
+   {
+    "id": "evt-lovable-1f0e357c",
+    "basis": "similar wording about different names",
+    "title": "Lovable: Claude Fable 5.2 for your app's AI features"
+   }
+  ]
+ },
+ {
   "id": "evt-replit-baf3ce48",
   "competitor": "Replit",
   "product": null,
@@ -498,7 +1100,7 @@
   "relevance": "medium",
   "status": "routine",
   "action": "No action needed.",
-  "why": "One report: docs.lovable.dev/changelog (official, Tue 22 Dec 13:15 IL). First collected 2026-12-22T11:22:23Z. Compared with stored events and this run's reports by text and time rules.",
+  "why": "2 reports merged: docs.lovable.dev/changelog (official, Tue 22 Dec 13:15 IL); docs.lovable.dev/changelog (official, Tue 22 Dec 13:15 IL). They come from 1 independent origin; copies add no weight. First collected 2026-12-22T11:22:23Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-22T11:15:05Z",
   "reported_local": "Tue 22 Dec 13:15 IL",
   "first_seen_at": "2026-12-22T11:22:23.525527+00:00",
@@ -524,6 +1126,21 @@
     "origin_key": "official:lovable",
     "independent": true,
     "quote": "Claude Fable 5.2 for your app's AI features\nAI features in newer TanStack Start apps can now use Claude Fable 5.2 ( anthropic/claude-fable-5-2 ), an Anthropic chat model for demanding reasoning and long-running, multi-step tasks. It costs less than Claude Fable 5.1, and you can ask for fast mode to "
+   },
+   {
+    "id": "lovable:cc9ee30c723c1349#claude-fable-5-2-for-your-app-s-ai-features",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-22-2026",
+    "ts_original": "Tue, 22 Dec 2026 11:15:05 GMT",
+    "ts_utc": "2026-12-22T11:15:05Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-23T23:22:26Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "official",
+    "origin_key": "official:lovable",
+    "independent": false,
+    "quote": "Claude Fable 5.2 for your app's AI features\nAI features in newer TanStack Start apps can now use Claude Fable 5.2 ( anthropic/claude-fable-5-2 ), an Anthropic chat model for demanding reasoning and long-running, multi-step tasks. It costs less than Claude Fable 5.1, and you can ask for fast mode to "
    }
   ],
   "lead": {
@@ -536,7 +1153,13 @@
   "release_stage": null,
   "date_note": null,
   "interpretation": [],
-  "related": []
+  "related": [
+   {
+    "id": "evt-lovable-f03d2dfa",
+    "basis": "similar wording about different names",
+    "title": "Lovable: Claude Opus 5.6 and Sonnet 5.6 for your app's AI features"
+   }
+  ]
  },
  {
   "id": "evt-lovable-244258ab",
@@ -563,7 +1186,7 @@
   "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
-  "why": "One report: docs.lovable.dev/changelog (official, Tue 22 Dec 13:15 IL). First collected 2026-12-22T11:22:23Z. Compared with stored events and this run's reports by text and time rules.",
+  "why": "2 reports merged: docs.lovable.dev/changelog (official, Tue 22 Dec 13:15 IL); docs.lovable.dev/changelog (official, Tue 22 Dec 13:15 IL). They come from 1 independent origin; copies add no weight. First collected 2026-12-22T11:22:23Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-22T11:15:05Z",
   "reported_local": "Tue 22 Dec 13:15 IL",
   "first_seen_at": "2026-12-22T11:22:23.525527+00:00",
@@ -590,6 +1213,21 @@
     "tier": "official",
     "origin_key": "official:lovable",
     "independent": true,
+    "quote": "Reworked workspace settings\nYour workspace settings have shorter page names, and related settings now share a page:\n- Privacy & security is now Access , and App permissions is now Apps . The Build & deploy group is now Build .\n- Data , a new page in the Admin group, has the workspace's data settings"
+   },
+   {
+    "id": "lovable:cc9ee30c723c1349#reworked-workspace-settings",
+    "source": "docs.lovable.dev/changelog",
+    "url": "https://docs.lovable.dev/changelog#dec-22-2026",
+    "ts_original": "Tue, 22 Dec 2026 11:15:05 GMT",
+    "ts_utc": "2026-12-22T11:15:05Z",
+    "ts_precision": "exact-publish-time",
+    "collected_at": "2026-12-23T23:22:26Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "official",
+    "origin_key": "official:lovable",
+    "independent": false,
     "quote": "Reworked workspace settings\nYour workspace settings have shorter page names, and related settings now share a page:\n- Privacy & security is now Access , and App permissions is now Apps . The Build & deploy group is now Build .\n- Data , a new page in the Admin group, has the workspace's data settings"
    }
   ],
