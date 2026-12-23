@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-23T16:22:26.214000+00:00",
+ "generated_at": "2026-12-23T17:22:25.342545+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261223T162226214545Z",
+  "id": "live-20261223T172225342991Z",
   "trigger": "timer",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-23T16:22:26.214545+00:00",
-  "finished_at": "2026-12-23T16:22:34.151932+00:00",
+  "started_at": "2026-12-23T17:22:25.342991+00:00",
+  "finished_at": "2026-12-23T17:22:33.530306+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -25,7 +25,7 @@
     "shown": 3
    },
    "Lovable": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 53,
     "complete": 1.0,
     "considered": 53,
@@ -79,13 +79,13 @@
     "shown": 0
    },
    "Vercel blog": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
    },
    "TestingCatalog": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 4,
     "complete": 1.0,
     "considered": 3,
@@ -136,7 +136,7 @@
   "cost_usd": 0.0,
   "errors": []
  },
- "last_success_at": "2026-12-23T16:22:34.151932+00:00",
+ "last_success_at": "2026-12-23T17:22:33.530306+00:00",
  "inbox": [
   "evt-claude-code-ac47e676",
   "evt-claude-code-149c83be",
@@ -153,15 +153,10 @@
   "evt-claude-code-1a34b7bb",
   "evt-codex-ccc05fdc",
   "evt-codex-d0709e96",
-  "evt-replit-d450dbdf",
-  "evt-bolt-2bba801e",
-  "evt-claude-code-ea8c780f",
-  "evt-codex-52875e8f",
-  "evt-codex-55916000",
-  "evt-lovable-89c363e3"
+  "evt-replit-d450dbdf"
  ],
  "filtered": {
-  "routine": 131,
+  "routine": 49,
   "rumour": 10
  },
  "saved": {
@@ -195,5 +190,5 @@
   "to": 24,
   "every": 1
  },
- "next_run_at": "2026-12-23T17:22:00+00:00"
+ "next_run_at": "2026-12-23T18:22:00+00:00"
 }
