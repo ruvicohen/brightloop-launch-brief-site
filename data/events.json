@@ -1,5 +1,66 @@
 [
  {
+  "id": "evt-claude-code-fe53d587",
+  "competitor": "Claude Code",
+  "product": "Claude Code",
+  "title": "Claude Code 2.1.357: Bug fixes and reliability improvements",
+  "summary": null,
+  "event_type": "bugfix_patch",
+  "availability": "unknown",
+  "capabilities": [
+   "Bug fixes and reliability improvements"
+  ],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "low",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: github.com/anthropics/claude-code/blob/main/CHANGELOG.md (official, Wed 23 Dec 04:55 IL). First collected 2026-12-23T03:22:24Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-23T02:55:03Z",
+  "reported_local": "Wed 23 Dec 04:55 IL",
+  "first_seen_at": "2026-12-23T03:22:24.213569+00:00",
+  "last_updated_at": "2026-12-23T03:22:24.213569+00:00",
+  "field_sources": {
+   "product": "rule",
+   "event_type": "rule",
+   "capabilities": "rule"
+  },
+  "skip_reason": "small release: bugfix_patch, low relevance",
+  "rules": "9ea3ac417a8a",
+  "topic": null,
+  "evidence": [
+   {
+    "id": "@anthropic-ai/claude-code@2.1.357",
+    "source": "github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+    "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21357",
+    "ts_original": "2026-12-23T02:55:03.622Z",
+    "ts_utc": "2026-12-23T02:55:03Z",
+    "ts_precision": "exact",
+    "collected_at": "2026-12-23T03:22:24Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "official",
+    "origin_key": "official:claude code",
+    "independent": true,
+    "quote": "Claude Code 2.1.357\n- Bug fixes and reliability improvements"
+   }
+  ],
+  "lead": {
+   "order": "official_only",
+   "unofficial_at": null,
+   "unofficial_source": null,
+   "official_at": "2026-12-23T02:55:03Z",
+   "minutes_before_official": null
+  },
+  "release_stage": null,
+  "date_note": null,
+  "interpretation": [],
+  "related": []
+ },
+ {
   "id": "evt-codex-c6ac1e63",
   "competitor": "Codex",
   "product": "Codex CLI",
@@ -6487,7 +6548,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Tue 15 Dec 12:15 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -6496,11 +6557,12 @@
   "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
   "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
   "field_sources": {
-   "event_type": "rule"
+   "event_type": "rule",
+   "relevance": "llm"
   },
-  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
+  "skip_reason": "small release: feature, low relevance",
   "rules": "9ea3ac417a8a",
-  "topic": "app",
+  "topic": null,
   "evidence": [
    {
     "id": "lovable:9fb6afc1434ca481#redesigned-faster-lovable-mobile-app-on-ios",
@@ -6527,7 +6589,9 @@
   },
   "release_stage": null,
   "date_note": null,
-  "interpretation": [],
+  "interpretation": [
+   "relevance"
+  ],
   "related": []
  },
  {
@@ -6672,7 +6736,7 @@
   "field_sources": {
    "event_type": "rule"
   },
-  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
+  "skip_reason": "lower priority: docs.lovable.dev already has 3 items this week",
   "rules": "9ea3ac417a8a",
   "topic": "backend",
   "evidence": [
@@ -6982,7 +7046,7 @@
   "field_sources": {
    "event_type": "rule"
   },
-  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
+  "skip_reason": "lower priority: docs.lovable.dev already has 3 items this week",
   "rules": "9ea3ac417a8a",
   "topic": "backend",
   "evidence": [
@@ -7100,7 +7164,7 @@
    "event_type": "rule",
    "capabilities": "rule"
   },
-  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
+  "skip_reason": "lower priority: docs.lovable.dev already has 3 items this week",
   "rules": "9ea3ac417a8a",
   "topic": "backend",
   "evidence": [
@@ -7217,7 +7281,7 @@
   "field_sources": {
    "event_type": "rule"
   },
-  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
+  "skip_reason": "lower priority: docs.lovable.dev already has 3 items this week",
   "rules": "9ea3ac417a8a",
   "topic": "backend",
   "evidence": [
