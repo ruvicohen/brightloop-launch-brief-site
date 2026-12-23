@@ -1,5 +1,63 @@
 [
  {
+  "id": "evt-claude-code-ac47e676",
+  "competitor": "Claude Code",
+  "product": "Claude Code",
+  "title": "Claude Code: Quoting Boris Cherny",
+  "summary": null,
+  "event_type": "model_support",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.4,
+  "impact": "unverified",
+  "relevance": "low",
+  "status": "unconfirmed",
+  "action": "Check the Claude Code changelog (https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md) for \"Claude Code: Quoting Boris Cherny\" before using it. Do not post about it yet.",
+  "why": "One report: simonwillison.net/atom/everything (third party, Wed 23 Dec 12:29 IL). No official source among them. First collected 2026-12-23T11:22:29Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-23T10:29:47Z",
+  "reported_local": "Wed 23 Dec 12:29 IL",
+  "first_seen_at": "2026-12-23T11:22:29.459119+00:00",
+  "last_updated_at": "2026-12-23T11:22:29.459119+00:00",
+  "field_sources": {
+   "product": "rule",
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "rules": "9ea3ac417a8a",
+  "topic": null,
+  "evidence": [
+   {
+    "id": "added:https://simonwillison.net/2026/Dec/23/boris-cherny/#claude-code",
+    "source": "simonwillison.net/atom/everything",
+    "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+    "ts_original": "2026-12-23T10:29:47+00:00",
+    "ts_utc": "2026-12-23T10:29:47Z",
+    "ts_precision": "exact",
+    "collected_at": "2026-12-23T11:22:29Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "third_party",
+    "origin_key": "simonwillison.net",
+    "independent": true,
+    "quote": "Quoting Boris Cherny\nWhen Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Cod"
+   }
+  ],
+  "lead": {
+   "order": "unofficial_only",
+   "unofficial_at": "2026-12-23T10:29:47Z",
+   "unofficial_source": "simonwillison.net/atom/everything",
+   "official_at": null,
+   "minutes_before_official": null
+  },
+  "release_stage": null,
+  "date_note": null,
+  "interpretation": [],
+  "related": []
+ },
+ {
   "id": "evt-claude-code-fe53d587",
   "competitor": "Claude Code",
   "product": "Claude Code",
