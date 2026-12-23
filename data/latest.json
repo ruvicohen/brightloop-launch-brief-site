@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-23T14:22:28.135091+00:00",
+ "generated_at": "2026-12-23T15:22:33.002522+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261223T142228135497Z",
+  "id": "live-20261223T152233003042Z",
   "trigger": "timer",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-23T14:22:28.135497+00:00",
-  "finished_at": "2026-12-23T14:22:36.331302+00:00",
+  "started_at": "2026-12-23T15:22:33.003042+00:00",
+  "finished_at": "2026-12-23T15:22:40.235321+00:00",
   "outcome": "partial",
   "sources": {
    "Claude Code": {
@@ -25,7 +25,7 @@
     "shown": 3
    },
    "Lovable": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 53,
     "complete": 1.0,
     "considered": 53,
@@ -52,7 +52,7 @@
     "shown": 0
    },
    "Lovable blog": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 6,
     "complete": 1.0,
     "considered": 4,
@@ -79,7 +79,7 @@
     "shown": 0
    },
    "Vercel blog": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -99,7 +99,7 @@
     "shown": 0
    },
    "TechCrunch": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -136,7 +136,7 @@
    "source The Verge failed: www.theverge.com/rss/ai-artificial-intelligence/index.xml: the page is 70% shorter than last time, so it may be an error page"
   ]
  },
- "last_success_at": "2026-12-23T14:22:36.331302+00:00",
+ "last_success_at": "2026-12-23T15:22:40.235321+00:00",
  "inbox": [
   "evt-claude-code-ac47e676",
   "evt-claude-code-149c83be",
@@ -195,5 +195,5 @@
   "to": 24,
   "every": 1
  },
- "next_run_at": "2026-12-23T15:22:00+00:00"
+ "next_run_at": "2026-12-23T16:22:00+00:00"
 }
