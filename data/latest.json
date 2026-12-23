@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-23T21:22:45.261281+00:00",
+ "generated_at": "2026-12-23T22:22:30.880467+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261223T212245261581Z",
+  "id": "live-20261223T222230880881Z",
   "trigger": "timer",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-23T21:22:45.261581+00:00",
-  "finished_at": "2026-12-23T21:22:50.563090+00:00",
+  "started_at": "2026-12-23T22:22:30.880881+00:00",
+  "finished_at": "2026-12-23T22:22:40.305468+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -18,14 +18,14 @@
     "shown": 0
    },
    "Codex": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 12,
     "complete": 1.0,
     "considered": 12,
     "shown": 3
    },
    "Lovable": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 53,
     "complete": 1.0,
     "considered": 53,
@@ -72,7 +72,7 @@
     "shown": 0
    },
    "OpenAI news": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 1,
     "complete": 1.0,
     "considered": 0,
@@ -99,7 +99,7 @@
     "shown": 0
    },
    "TechCrunch": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -136,7 +136,7 @@
   "cost_usd": 0.0,
   "errors": []
  },
- "last_success_at": "2026-12-23T21:22:50.563090+00:00",
+ "last_success_at": "2026-12-23T22:22:40.305468+00:00",
  "inbox": [
   "evt-replit-baf3ce48",
   "evt-claude-code-ac47e676",
@@ -191,5 +191,5 @@
   "to": 24,
   "every": 1
  },
- "next_run_at": "2026-12-23T22:22:00+00:00"
+ "next_run_at": "2026-12-23T23:22:00+00:00"
 }
