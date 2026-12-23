@@ -1,8 +1,8 @@
 # Launch brief for Noa
 
-Last good update: Wed 23 Dec 2026, 05:22 (Israel time).
+Last good update: Wed 23 Dec 2026, 06:22 (Israel time).
 
-Do not rely on this page after Wed 23 Dec 2026, 07:22. Then check the sources: [Claude Code](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md), [Codex](https://learn.chatgpt.com/docs/changelog), [Lovable](https://docs.lovable.dev/changelog), [Bolt](https://support.bolt.new/release-notes), [Replit](https://docs.replit.com/updates), [v0](https://v0.app/changelog), [Lovable blog](https://lovable.dev/blog), [Replit blog](https://replit.com/blog), [Bolt blog](https://bolt.new/blog/category/product), [OpenAI news](https://openai.com/news/), [Vercel blog](https://vercel.com/blog), [TestingCatalog](https://www.testingcatalog.com/), [Hacker News](https://news.ycombinator.com/), [TechCrunch](https://techcrunch.com/category/artificial-intelligence/), [TechCrunch by competitor](https://techcrunch.com/tag/replit/), [The Verge](https://www.theverge.com/ai-artificial-intelligence), [simonwillison.net](https://simonwillison.net/atom/everything/).
+Do not rely on this page after Wed 23 Dec 2026, 08:22. Then check the sources: [Claude Code](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md), [Codex](https://learn.chatgpt.com/docs/changelog), [Lovable](https://docs.lovable.dev/changelog), [Bolt](https://support.bolt.new/release-notes), [Replit](https://docs.replit.com/updates), [v0](https://v0.app/changelog), [Lovable blog](https://lovable.dev/blog), [Replit blog](https://replit.com/blog), [Bolt blog](https://bolt.new/blog/category/product), [OpenAI news](https://openai.com/news/), [Vercel blog](https://vercel.com/blog), [TestingCatalog](https://www.testingcatalog.com/), [Hacker News](https://news.ycombinator.com/), [TechCrunch](https://techcrunch.com/category/artificial-intelligence/), [TechCrunch by competitor](https://techcrunch.com/tag/replit/), [The Verge](https://www.theverge.com/ai-artificial-intelligence), [simonwillison.net](https://simonwillison.net/atom/everything/).
 
 ## Act now
 
@@ -30,6 +30,9 @@ Do not rely on this page after Wed 23 Dec 2026, 07:22. Then check the sources: [
 - **Codex: Skydive in the ChatGPT desktop app for Mac** (Mon 14 Dec (day only))
   - Next: Read the source for "Codex: Skydive in the ChatGPT desktop app for Mac", then decide today whether Brightloop should respond.
   - Confidence 90%, impact high, relevance high. Source: [learn.​chatgpt.​com/docs/changelog](https://learn.chatgpt.com/docs/changelog#codex-2026-12-14-skydive)
+- **Lovable: Do marketing work from your AI client** (Tue 15 Dec 08:45 IL)
+  - Next: Read the source for "Lovable: Do marketing work from your AI client", then decide today whether Brightloop should respond.
+  - Confidence 90%, impact high, relevance high. Source: [docs.​lovable.​dev/changelog](https://docs.lovable.dev/changelog#dec-13-2026)
 
 ## This week
 
@@ -54,9 +57,6 @@ Do not rely on this page after Wed 23 Dec 2026, 07:22. Then check the sources: [
 - **Claude Code 2.1.345: Added a way to resume workflows that failed or that you stopped: press \`p\` in \`/workflows\`** (Thu 10 Dec 21:01 IL)
   - Next: Add "Claude Code 2.1.345: Added a way to resume workflows that failed or that you stopped: press \`p\` in \`/workflows\`" to this week's competitor notes.
   - Confidence 90%, impact low, relevance low. Source: [github.​com/anthropics/claude-code/blob/main/CHANGELOG.​md](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21345)
-- **Lovable: Do marketing work from your AI client** (Tue 15 Dec 08:45 IL)
-  - Next: Add "Lovable: Do marketing work from your AI client" to this week's competitor notes.
-  - Confidence 90%, impact medium, relevance high. Source: [docs.​lovable.​dev/changelog](https://docs.lovable.dev/changelog#dec-13-2026)
 
 ## Unconfirmed: check before using
 
