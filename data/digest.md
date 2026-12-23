@@ -1,8 +1,8 @@
 # Launch brief for Noa
 
-Last good update: Wed 23 Dec 2026, 03:17 (Israel time).
+Last good update: Wed 23 Dec 2026, 03:22 (Israel time).
 
-Do not rely on this page after Wed 23 Dec 2026, 05:17. Then check the sources: [Claude Code](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md), [Codex](https://learn.chatgpt.com/docs/changelog), [Lovable](https://docs.lovable.dev/changelog), [Bolt](https://support.bolt.new/release-notes), [Replit](https://docs.replit.com/updates), [v0](https://v0.app/changelog), [Lovable blog](https://lovable.dev/blog), [Replit blog](https://replit.com/blog), [Bolt blog](https://bolt.new/blog/category/product), [OpenAI news](https://openai.com/news/), [Vercel blog](https://vercel.com/blog), [TestingCatalog](https://www.testingcatalog.com/), [Hacker News](https://news.ycombinator.com/), [TechCrunch](https://techcrunch.com/category/artificial-intelligence/), [TechCrunch by competitor](https://techcrunch.com/tag/replit/), [The Verge](https://www.theverge.com/ai-artificial-intelligence), [simonwillison.net](https://simonwillison.net/atom/everything/).
+Do not rely on this page after Wed 23 Dec 2026, 05:22. Then check the sources: [Claude Code](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md), [Codex](https://learn.chatgpt.com/docs/changelog), [Lovable](https://docs.lovable.dev/changelog), [Bolt](https://support.bolt.new/release-notes), [Replit](https://docs.replit.com/updates), [v0](https://v0.app/changelog), [Lovable blog](https://lovable.dev/blog), [Replit blog](https://replit.com/blog), [Bolt blog](https://bolt.new/blog/category/product), [OpenAI news](https://openai.com/news/), [Vercel blog](https://vercel.com/blog), [TestingCatalog](https://www.testingcatalog.com/), [Hacker News](https://news.ycombinator.com/), [TechCrunch](https://techcrunch.com/category/artificial-intelligence/), [TechCrunch by competitor](https://techcrunch.com/tag/replit/), [The Verge](https://www.theverge.com/ai-artificial-intelligence), [simonwillison.net](https://simonwillison.net/atom/everything/).
 
 ## Act now
 
@@ -20,7 +20,7 @@ Do not rely on this page after Wed 23 Dec 2026, 05:17. Then check the sources: [
   - Confidence 90%, impact high, relevance high. Source: [lovable.​dev/blog/native-mobile-apps-in-lovable](https://lovable.dev/blog/native-mobile-apps-in-lovable), [docs.​lovable.​dev/changelog](https://docs.lovable.dev/changelog#dec-17-2026), [techcrunch.​com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/](https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/)
 - **Lovable: Create videos and images from templates** (Fri 18 Dec 00:06 IL)
   - Next: Read the source for "Lovable: Create videos and images from templates", then decide today whether Brightloop should respond.
-  - Confidence 90%, impact high, relevance high. Source: [docs.​lovable.​dev/changelog](https://docs.lovable.dev/changelog#dec-17-2026)
+  - Confidence 90%, impact high, relevance low. Source: [docs.​lovable.​dev/changelog](https://docs.lovable.dev/changelog#dec-17-2026)
 - **Replit Cloud Agents now keep your apps safe with OpenAI Daybreak Trusted Access** (Thu 17 Dec 18:00 IL)
   - Next: Read the source for "Replit Cloud Agents now keep your apps safe with OpenAI Daybreak Trusted Access", then decide today whether Brightloop should respond.
   - Confidence 90%, impact high, relevance high. Source: [replit.​com/blog/openai-daybreak-early-access](https://replit.com/blog/openai-daybreak-early-access), [docs.​replit.​com/updates/2026/12/18/changelog](https://docs.replit.com/updates/2026/12/18/changelog#join-the-openai-daybreak-security-scanning-early-access-waitlist)
