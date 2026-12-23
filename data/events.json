@@ -1,5 +1,79 @@
 [
  {
+  "id": "evt-codex-c6ac1e63",
+  "competitor": "Codex",
+  "product": "Codex CLI",
+  "title": "Codex CLI 0.180.0: Set reasoning effort with --effort in codex exec and codex review",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [
+   "Set reasoning effort with --effort in codex exec and codex review . Local runs also support --verbosity and --reasoning-summary .",
+   "Control service tier, approval reviewer, web search, and memory reads directly from local codex exec commands.",
+   "Eligible workspace-write sessions now default to automatic approval review, while respecting explicit reviewer choices and managed policies.",
+   "Codex can follow long-running MCP tasks to completion and display live progress in the TUI and codex exec .",
+   "Start a new session, resume a thread by name or ID, or open settings while a turn is running.",
+   "Open file links from either chat in split view, with local documents and media opening in their desktop apps and source locations staying in the sidebar.",
+   "Fixed /export silently omitting messages when conversation history was only partially loaded.",
+   "Reopening a disconnected Cloud thread now avoids resending confirmed messages and preserves interrupted input for review.",
+   "Automatic context compaction now accounts for incoming prompt text before starting a turn, reducing context overflows.",
+   "Fixed Enter and Backspace not working correctly in external editors on Windows."
+  ],
+  "affected_plans": [],
+  "integrations": [
+   "GitHub",
+   "Linear"
+  ],
+  "target_audience": null,
+  "confidence": 0.9,
+  "impact": "low",
+  "relevance": "low",
+  "status": "routine",
+  "action": "No action needed.",
+  "why": "One report: learn.chatgpt.com/docs/changelog (official, Wed 23 Dec 03:52 IL). First collected 2026-12-23T02:22:28Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-23T01:52:57Z",
+  "reported_local": "Wed 23 Dec 03:52 IL",
+  "first_seen_at": "2026-12-23T02:22:28.956589+00:00",
+  "last_updated_at": "2026-12-23T02:22:28.956589+00:00",
+  "field_sources": {
+   "product": "rule",
+   "event_type": "rule",
+   "integrations": "rule",
+   "capabilities": "rule"
+  },
+  "skip_reason": "small release: feature, low relevance",
+  "rules": "9ea3ac417a8a",
+  "topic": null,
+  "evidence": [
+   {
+    "id": "@openai/codex@0.180.0",
+    "source": "learn.chatgpt.com/docs/changelog",
+    "url": "https://learn.chatgpt.com/docs/changelog#github-release-493867928",
+    "ts_original": "2026-12-23T01:52:57.450Z",
+    "ts_utc": "2026-12-23T01:52:57Z",
+    "ts_precision": "exact",
+    "collected_at": "2026-12-23T02:22:28Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "official",
+    "origin_key": "official:codex",
+    "independent": true,
+    "quote": "Codex CLI 0.180.0\nNew Features\n- Set reasoning effort with --effort in codex exec and codex review . Local runs also support --verbosity and --reasoning-summary .\n- Control service tier, approval reviewer, web search, and memory reads directly from local codex exec commands.\n- Eligible workspace-wri"
+   }
+  ],
+  "lead": {
+   "order": "official_only",
+   "unofficial_at": null,
+   "unofficial_source": null,
+   "official_at": "2026-12-23T01:52:57Z",
+   "minutes_before_official": null
+  },
+  "release_stage": null,
+  "date_note": null,
+  "interpretation": [],
+  "related": []
+ },
+ {
   "id": "evt-replit-baf3ce48",
   "competitor": "Replit",
   "product": null,
@@ -4908,8 +4982,8 @@
   "confidence": 0.9,
   "impact": "low",
   "relevance": "medium",
-  "status": "this_week",
-  "action": "Add \"New homepage sidebar and templates in Bolt\" to this week's competitor notes.",
+  "status": "routine",
+  "action": "No action needed.",
   "why": "One report: support.bolt.new/release-notes (official, Mon 7 Dec to Sun 13 Dec (week only)). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-07/2026-12-13",
   "reported_local": "Mon 7 Dec to Sun 13 Dec (week only)",
@@ -4919,7 +4993,7 @@
    "event_type": "rule",
    "capabilities": "rule"
   },
-  "skip_reason": null,
+  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
   "rules": "9ea3ac417a8a",
   "topic": "app",
   "evidence": [
@@ -5407,7 +5481,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "low",
+  "relevance": "medium",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: github.com/anthropics/claude-code/blob/main/CHANGELOG.md (official, Mon 7 Dec 21:41 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -5419,11 +5493,12 @@
    "product": "rule",
    "event_type": "rule",
    "integrations": "rule",
-   "capabilities": "rule"
+   "capabilities": "rule",
+   "relevance": "llm"
   },
-  "skip_reason": "small release: model_support, low relevance",
+  "skip_reason": "older than 7 days",
   "rules": "9ea3ac417a8a",
-  "topic": null,
+  "topic": "availability",
   "evidence": [
    {
     "id": "@anthropic-ai/claude-code@2.1.339",
@@ -5450,7 +5525,9 @@
   },
   "release_stage": null,
   "date_note": null,
-  "interpretation": [],
+  "interpretation": [
+   "relevance"
+  ],
   "related": []
  },
  {
@@ -5628,7 +5705,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "this_week",
   "action": "Add \"Claude Code 2.1.345: Added a way to resume workflows that failed or that you stopped: press `p` in `/workflows`\" to this week's competitor notes.",
   "why": "One report: github.com/anthropics/claude-code/blob/main/CHANGELOG.md (official, Thu 10 Dec 21:01 IL). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
@@ -5641,11 +5718,12 @@
    "event_type": "rule",
    "affected_plans": "rule",
    "integrations": "rule",
-   "capabilities": "rule"
+   "capabilities": "rule",
+   "relevance": "llm"
   },
   "skip_reason": null,
   "rules": "9ea3ac417a8a",
-  "topic": "agent",
+  "topic": null,
   "evidence": [
    {
     "id": "@anthropic-ai/claude-code@2.1.345",
@@ -5672,7 +5750,9 @@
   },
   "release_stage": null,
   "date_note": null,
-  "interpretation": [],
+  "interpretation": [
+   "relevance"
+  ],
   "related": []
  },
  {
@@ -5766,10 +5846,10 @@
   "integrations": [],
   "target_audience": null,
   "confidence": 0.9,
-  "impact": "low",
-  "relevance": "low",
-  "status": "routine",
-  "action": "No action needed.",
+  "impact": "high",
+  "relevance": "high",
+  "status": "act_now",
+  "action": "Read the source for \"Codex: Chat and Work are now in one place\", then decide today whether Brightloop should respond.",
   "why": "One report: learn.chatgpt.com/docs/changelog (official, Mon 14 Dec (day only)). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-14",
   "reported_local": "Mon 14 Dec (day only)",
@@ -5779,11 +5859,13 @@
    "product": "rule",
    "event_type": "rule",
    "availability": "rule",
-   "affected_plans": "rule"
+   "affected_plans": "rule",
+   "impact": "llm",
+   "relevance": "llm"
   },
-  "skip_reason": "small release: feature, low relevance",
+  "skip_reason": null,
   "rules": "9ea3ac417a8a",
-  "topic": null,
+  "topic": "pricing",
   "evidence": [
    {
     "id": "codex:codex-2026-12-14-chat-and-work",
@@ -5810,7 +5892,10 @@
   },
   "release_stage": "shipped",
   "date_note": null,
-  "interpretation": [],
+  "interpretation": [
+   "impact",
+   "relevance"
+  ],
   "related": []
  },
  {
@@ -5826,21 +5911,23 @@
   "integrations": [],
   "target_audience": null,
   "confidence": 0.9,
-  "impact": "low",
-  "relevance": "low",
-  "status": "routine",
-  "action": "No action needed.",
+  "impact": "high",
+  "relevance": "high",
+  "status": "act_now",
+  "action": "Read the source for \"Codex: Skydive in the ChatGPT desktop app for Mac\", then decide today whether Brightloop should respond.",
   "why": "One report: learn.chatgpt.com/docs/changelog (official, Mon 14 Dec (day only)). First collected 2026-12-16T17:08:19Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-14",
   "reported_local": "Mon 14 Dec (day only)",
   "first_seen_at": "2026-12-16T17:08:19.585367+00:00",
   "last_updated_at": "2026-12-16T17:08:19.585367+00:00",
   "field_sources": {
-   "event_type": "rule"
+   "event_type": "rule",
+   "impact": "llm",
+   "relevance": "llm"
   },
-  "skip_reason": "small release: feature, low relevance",
+  "skip_reason": null,
   "rules": "9ea3ac417a8a",
-  "topic": null,
+  "topic": "agent",
   "evidence": [
    {
     "id": "codex:codex-2026-12-14-skydive",
@@ -5867,7 +5954,10 @@
   },
   "release_stage": null,
   "date_note": null,
-  "interpretation": [],
+  "interpretation": [
+   "impact",
+   "relevance"
+  ],
   "related": []
  },
  {
