@@ -1906,7 +1906,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.replit.com/updates/2026/12/18/changelog (official, Fri 18 Dec (day only)). First collected 2026-12-20T10:22:26Z. Compared with stored events and this run's reports by text and time rules.",
@@ -1915,11 +1915,12 @@
   "first_seen_at": "2026-12-20T10:22:26.481970+00:00",
   "last_updated_at": "2026-12-20T10:22:26.481970+00:00",
   "field_sources": {
-   "event_type": "rule"
+   "event_type": "rule",
+   "relevance": "llm"
   },
-  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
+  "skip_reason": "small release: feature, low relevance",
   "rules": "d35a46de8124",
-  "topic": "app",
+  "topic": null,
   "evidence": [
    {
     "id": "replit:2026-12-18#use-updated-light-and-dark-themes-across-web-mobile-app-and-desktop-app",
@@ -1946,7 +1947,9 @@
   },
   "release_stage": null,
   "date_note": null,
-  "interpretation": [],
+  "interpretation": [
+   "relevance"
+  ],
   "related": []
  },
  {
@@ -2081,8 +2084,8 @@
   "integrations": [],
   "target_audience": null,
   "confidence": 0.9,
-  "impact": "medium",
-  "relevance": "medium",
+  "impact": "high",
+  "relevance": "low",
   "status": "this_week",
   "action": "Add \"Dictate anywhere with Replit Voice (Beta) on the Replit Desktop App\" to this week's competitor notes.",
   "why": "One report: docs.replit.com/updates/2026/12/18/changelog (official, Fri 18 Dec (day only)). First collected 2026-12-20T10:22:26Z. Compared with stored events and this run's reports by text and time rules.",
@@ -2092,11 +2095,13 @@
   "last_updated_at": "2026-12-20T10:22:26.481970+00:00",
   "field_sources": {
    "event_type": "rule",
-   "availability": "rule"
+   "availability": "rule",
+   "impact": "llm",
+   "relevance": "llm"
   },
   "skip_reason": null,
   "rules": "d35a46de8124",
-  "topic": "app",
+  "topic": null,
   "evidence": [
    {
     "id": "replit:2026-12-18#dictate-anywhere-with-replit-voice-beta-on-the-replit-desktop-app",
@@ -2123,7 +2128,10 @@
   },
   "release_stage": "gated_beta",
   "date_note": null,
-  "interpretation": [],
+  "interpretation": [
+   "impact",
+   "relevance"
+  ],
   "related": []
  },
  {
@@ -2332,10 +2340,10 @@
   ],
   "target_audience": null,
   "confidence": 0.9,
-  "impact": "low",
-  "relevance": "low",
-  "status": "routine",
-  "action": "No action needed.",
+  "impact": "high",
+  "relevance": "high",
+  "status": "act_now",
+  "action": "Read the source for \"Claude Code 2.1.353: Skills from MCP servers are now generally available\", then decide today whether Brightloop should respond.",
   "why": "One report: github.com/anthropics/claude-code/blob/main/CHANGELOG.md (official, Fri 18 Dec 19:37 IL). First collected 2026-12-18T21:22:25Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-18T17:37:34Z",
   "reported_local": "Fri 18 Dec 19:37 IL",
@@ -2347,11 +2355,13 @@
    "availability": "rule",
    "affected_plans": "rule",
    "integrations": "rule",
-   "capabilities": "rule"
+   "capabilities": "rule",
+   "impact": "llm",
+   "relevance": "llm"
   },
-  "skip_reason": "small release: bugfix_patch, low relevance",
+  "skip_reason": null,
   "rules": "d35a46de8124",
-  "topic": null,
+  "topic": "availability",
   "evidence": [
    {
     "id": "@anthropic-ai/claude-code@2.1.353",
@@ -2378,7 +2388,10 @@
   },
   "release_stage": "shipped",
   "date_note": null,
-  "interpretation": [],
+  "interpretation": [
+   "impact",
+   "relevance"
+  ],
   "related": []
  },
  {
@@ -2452,7 +2465,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "low",
+  "relevance": "medium",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Fri 18 Dec 22:40 IL). First collected 2026-12-18T21:22:25Z. Compared with stored events and this run's reports by text and time rules.",
@@ -2461,11 +2474,12 @@
   "first_seen_at": "2026-12-18T21:22:25.142190+00:00",
   "last_updated_at": "2026-12-18T21:22:25.142190+00:00",
   "field_sources": {
-   "event_type": "rule"
+   "event_type": "rule",
+   "relevance": "llm"
   },
-  "skip_reason": "small release: feature, low relevance",
+  "skip_reason": "lower priority: docs.lovable.dev already has 3 items this week",
   "rules": "d35a46de8124",
-  "topic": null,
+  "topic": "hosting",
   "evidence": [
    {
     "id": "lovable:eeb3d05e6fb4c8c7#require-advanced-security-checks-before-publishing",
@@ -2492,7 +2506,9 @@
   },
   "release_stage": null,
   "date_note": null,
-  "interpretation": [],
+  "interpretation": [
+   "relevance"
+  ],
   "related": []
  },
  {
@@ -2508,10 +2524,10 @@
   "integrations": [],
   "target_audience": null,
   "confidence": 0.9,
-  "impact": "low",
-  "relevance": "medium",
-  "status": "routine",
-  "action": "No action needed.",
+  "impact": "high",
+  "relevance": "high",
+  "status": "act_now",
+  "action": "Read the source for \"Lovable: Chat connectors: Instagram\", then decide today whether Brightloop should respond.",
   "why": "One report: docs.lovable.dev/changelog (official, Fri 18 Dec 22:40 IL). First collected 2026-12-18T21:22:25Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-18T20:40:46Z",
   "reported_local": "Fri 18 Dec 22:40 IL",
@@ -2519,9 +2535,10 @@
   "last_updated_at": "2026-12-18T21:22:25.142190+00:00",
   "field_sources": {
    "event_type": "rule",
-   "availability": "rule"
+   "availability": "rule",
+   "impact": "llm"
   },
-  "skip_reason": "lower priority: docs.lovable.dev already has 3 items this week",
+  "skip_reason": null,
   "rules": "d35a46de8124",
   "topic": "backend",
   "evidence": [
@@ -2550,7 +2567,9 @@
   },
   "release_stage": "shipped",
   "date_note": null,
-  "interpretation": [],
+  "interpretation": [
+   "impact"
+  ],
   "related": []
  },
  {
@@ -2567,7 +2586,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "low",
+  "relevance": "medium",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Fri 18 Dec 22:40 IL). First collected 2026-12-18T21:22:25Z. Compared with stored events and this run's reports by text and time rules.",
@@ -2577,11 +2596,12 @@
   "last_updated_at": "2026-12-18T21:22:25.142190+00:00",
   "field_sources": {
    "event_type": "rule",
-   "availability": "rule"
+   "availability": "rule",
+   "relevance": "llm"
   },
-  "skip_reason": "small release: model_support, low relevance",
+  "skip_reason": "lower priority: docs.lovable.dev already has 3 items this week",
   "rules": "d35a46de8124",
-  "topic": null,
+  "topic": "backend",
   "evidence": [
    {
     "id": "lovable:eeb3d05e6fb4c8c7#classify-and-score-media-with-gemini-decision-2",
@@ -2608,7 +2628,9 @@
   },
   "release_stage": "gated_beta",
   "date_note": null,
-  "interpretation": [],
+  "interpretation": [
+   "relevance"
+  ],
   "related": []
  },
  {
@@ -2625,7 +2647,7 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "low",
-  "relevance": "medium",
+  "relevance": "low",
   "status": "routine",
   "action": "No action needed.",
   "why": "One report: docs.lovable.dev/changelog (official, Fri 18 Dec 22:40 IL). First collected 2026-12-18T21:22:25Z. Compared with stored events and this run's reports by text and time rules.",
@@ -2634,11 +2656,12 @@
   "first_seen_at": "2026-12-18T21:22:25.142190+00:00",
   "last_updated_at": "2026-12-18T21:22:25.142190+00:00",
   "field_sources": {
-   "event_type": "rule"
+   "event_type": "rule",
+   "relevance": "llm"
   },
-  "skip_reason": "lower priority: docs.lovable.dev already has 3 items this week",
+  "skip_reason": "small release: feature, low relevance",
   "rules": "d35a46de8124",
-  "topic": "app",
+  "topic": null,
   "evidence": [
    {
     "id": "lovable:eeb3d05e6fb4c8c7#choose-a-voice-for-voiceovers",
@@ -2665,7 +2688,9 @@
   },
   "release_stage": null,
   "date_note": null,
-  "interpretation": [],
+  "interpretation": [
+   "relevance"
+  ],
   "related": []
  },
  {
@@ -2815,9 +2840,9 @@
   "target_audience": null,
   "confidence": 0.9,
   "impact": "medium",
-  "relevance": "medium",
-  "status": "routine",
-  "action": "No action needed.",
+  "relevance": "low",
+  "status": "this_week",
+  "action": "Add \"Lovable: Removed members' projects stay in the workspace with no owner\" to this week's competitor notes.",
   "why": "One report: docs.lovable.dev/changelog (official, Fri 18 Dec 00:06 IL). First collected 2026-12-17T23:12:02Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-17T22:06:49Z",
   "reported_local": "Fri 18 Dec 00:06 IL",
@@ -2825,11 +2850,12 @@
   "last_updated_at": "2026-12-17T23:12:02.622907+00:00",
   "field_sources": {
    "event_type": "rule",
-   "affected_plans": "rule"
+   "affected_plans": "rule",
+   "relevance": "llm"
   },
-  "skip_reason": "lower priority: docs.lovable.dev already has 3 items this week",
+  "skip_reason": null,
   "rules": "d35a46de8124",
-  "topic": "availability",
+  "topic": null,
   "evidence": [
    {
     "id": "lovable:32981f18e04a3196#removed-members-projects-stay-in-the-workspace-with-no-owner",
@@ -2856,7 +2882,9 @@
   },
   "release_stage": null,
   "date_note": null,
-  "interpretation": [],
+  "interpretation": [
+   "relevance"
+  ],
   "related": []
  },
  {
@@ -2889,7 +2917,7 @@
    "event_type": "rule",
    "affected_plans": "rule"
   },
-  "skip_reason": "lower priority: docs.lovable.dev already has 3 items this week",
+  "skip_reason": "lower priority: medium relevance, and this week's list has no room for it",
   "rules": "d35a46de8124",
   "topic": "app",
   "evidence": [
