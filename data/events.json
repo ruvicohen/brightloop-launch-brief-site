@@ -1,5 +1,63 @@
 [
  {
+  "id": "evt-claude-code-02fa91ba",
+  "competitor": "Claude Code",
+  "product": "Claude Code",
+  "title": "Paywall Expert: Claude Code skill for paywall and pricing decisions",
+  "summary": null,
+  "event_type": "pricing_plan",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.15,
+  "impact": "unverified",
+  "relevance": "medium",
+  "status": "rumour",
+  "action": "Do not use \"Paywall Expert: Claude Code skill for paywall and pricing decisions\": nobody reliable has confirmed it.",
+  "why": "One report: news.ycombinator.com/item?id=51039125 (anonymous, Thu 24 Dec 17:54 IL). No official source among them. First collected 2026-12-24T16:22:24Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-24T15:54:06Z",
+  "reported_local": "Thu 24 Dec 17:54 IL",
+  "first_seen_at": "2026-12-24T16:22:24.035400+00:00",
+  "last_updated_at": "2026-12-24T16:22:24.035400+00:00",
+  "field_sources": {
+   "product": "rule",
+   "event_type": "rule"
+  },
+  "skip_reason": "unverified rumour from news.ycombinator.com/item?id=51039125; no official confirmation",
+  "rules": "d35a46de8124",
+  "topic": "pricing",
+  "evidence": [
+   {
+    "id": "hn:51039125#claude-code",
+    "source": "news.ycombinator.com/item?id=51039125",
+    "url": "https://news.ycombinator.com/item?id=51039125",
+    "ts_original": "2026-12-24T15:54:06Z",
+    "ts_utc": "2026-12-24T15:54:06Z",
+    "ts_precision": "exact",
+    "collected_at": "2026-12-24T16:22:24Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "anonymous",
+    "origin_key": "news.ycombinator.com/item?id=51039125",
+    "independent": true,
+    "quote": "Paywall Expert: Claude Code skill for paywall and pricing decisions\nhttps://paywall.expert/"
+   }
+  ],
+  "lead": {
+   "order": "unofficial_only",
+   "unofficial_at": "2026-12-24T15:54:06Z",
+   "unofficial_source": "news.ycombinator.com/item?id=51039125",
+   "official_at": null,
+   "minutes_before_official": null
+  },
+  "release_stage": null,
+  "date_note": null,
+  "interpretation": [],
+  "related": []
+ },
+ {
   "id": "evt-codex-4dcd2344",
   "competitor": "Codex",
   "product": "Codex",
