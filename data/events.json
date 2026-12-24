@@ -16,7 +16,7 @@
   "relevance": "low",
   "status": "rumour",
   "action": "Do not use \"Did OpenAI just ban Codex from composing music through code?\": nobody reliable has confirmed it.",
-  "why": "One report: news.ycombinator.com/item?id=51033607 (anonymous, Thu 24 Dec 07:23 IL). No official source among them. First collected 2026-12-24T07:22:33Z. This adds to an event you were told about or that was stored earlier. Compared with the other reports in this input by text and time rules.",
+  "why": "2 reports merged: news.ycombinator.com/item?id=51033607 (anonymous, Thu 24 Dec 07:23 IL); news.ycombinator.com/item?id=51036911 (anonymous, Thu 24 Dec 14:47 IL). No official source among them. First collected 2026-12-24T06:22:25Z. Compared with stored events and this run's reports by text and time rules.",
   "reported_utc": "2026-12-24T05:23:39Z",
   "reported_local": "Thu 24 Dec 07:23 IL",
   "first_seen_at": "2026-12-24T06:22:25.478486+00:00",
@@ -43,6 +43,21 @@
     "origin_key": "news.ycombinator.com/item?id=51033607",
     "independent": true,
     "quote": "Did OpenAI just ban Codex from composing music through code?\nhttps://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/"
+   },
+   {
+    "id": "hn:51036911#codex",
+    "source": "news.ycombinator.com/item?id=51036911",
+    "url": "https://news.ycombinator.com/item?id=51036911",
+    "ts_original": "2026-12-24T12:47:51Z",
+    "ts_utc": "2026-12-24T12:47:51Z",
+    "ts_precision": "exact",
+    "collected_at": "2026-12-24T13:22:29Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "anonymous",
+    "origin_key": "news.ycombinator.com/item?id=51036911",
+    "independent": true,
+    "quote": "OpenAI has banned composing music in Codex\nhttps://www.reddit.com/r/codex/s/Tgrc4tzo4a"
    }
   ],
   "lead": {
