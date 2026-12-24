@@ -1,5 +1,63 @@
 [
  {
+  "id": "evt-codex-4dcd2344",
+  "competitor": "Codex",
+  "product": "Codex",
+  "title": "OpenAI just banned Codex from composing music through code",
+  "summary": null,
+  "event_type": "other",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.15,
+  "impact": "unverified",
+  "relevance": "low",
+  "status": "rumour",
+  "action": "Do not use \"OpenAI just banned Codex from composing music through code\": nobody reliable has confirmed it.",
+  "why": "One report: news.ycombinator.com/item?id=51033607 (anonymous, Thu 24 Dec 07:23 IL). No official source among them. First collected 2026-12-24T06:22:25Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-24T05:23:39Z",
+  "reported_local": "Thu 24 Dec 07:23 IL",
+  "first_seen_at": "2026-12-24T06:22:25.478486+00:00",
+  "last_updated_at": "2026-12-24T06:22:25.478486+00:00",
+  "field_sources": {
+   "product": "rule",
+   "event_type": "rule"
+  },
+  "skip_reason": "unverified rumour from news.ycombinator.com/item?id=51033607; no official confirmation",
+  "rules": "d35a46de8124",
+  "topic": null,
+  "evidence": [
+   {
+    "id": "hn:51033607#codex",
+    "source": "news.ycombinator.com/item?id=51033607",
+    "url": "https://news.ycombinator.com/item?id=51033607",
+    "ts_original": "2026-12-24T05:23:39Z",
+    "ts_utc": "2026-12-24T05:23:39Z",
+    "ts_precision": "exact",
+    "collected_at": "2026-12-24T06:22:25Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "anonymous",
+    "origin_key": "news.ycombinator.com/item?id=51033607",
+    "independent": true,
+    "quote": "OpenAI just banned Codex from composing music through code\nhttps://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/"
+   }
+  ],
+  "lead": {
+   "order": "unofficial_only",
+   "unofficial_at": "2026-12-24T05:23:39Z",
+   "unofficial_source": "news.ycombinator.com/item?id=51033607",
+   "official_at": null,
+   "minutes_before_official": null
+  },
+  "release_stage": null,
+  "date_note": null,
+  "interpretation": [],
+  "related": []
+ },
+ {
   "id": "evt-codex-fe34c52d",
   "competitor": "Codex",
   "product": "Codex",
