@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-24T19:22:32.770059+00:00",
+ "generated_at": "2026-12-24T20:22:24.491515+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261224T192232770592Z",
+  "id": "live-20261224T202224491809Z",
   "trigger": "timer",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-24T19:22:32.770592+00:00",
-  "finished_at": "2026-12-24T19:22:43.044053+00:00",
+  "started_at": "2026-12-24T20:22:24.491809+00:00",
+  "finished_at": "2026-12-24T20:22:35.943951+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -25,14 +25,14 @@
     "shown": 4
    },
    "Lovable": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 63,
     "complete": 1.0,
     "considered": 63,
     "shown": 7
    },
    "Bolt": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 3,
     "complete": 1.0,
     "considered": 3,
@@ -46,7 +46,7 @@
     "shown": 3
    },
    "v0": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -78,13 +78,13 @@
     "shown": 0
    },
    "Vercel blog": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
    },
    "TestingCatalog": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 3,
     "complete": 1.0,
     "considered": 3,
@@ -92,9 +92,9 @@
    },
    "Hacker News": {
     "status": "changed",
-    "signals": 13,
+    "signals": 14,
     "complete": 1.0,
-    "considered": 13,
+    "considered": 14,
     "shown": 0
    },
    "TechCrunch": {
@@ -126,16 +126,18 @@
    }
   },
   "counts": {
-   "signals": 119,
+   "signals": 120,
    "items": 0,
-   "skipped": 119,
-   "events": 0,
-   "events_by_status": {}
+   "skipped": 120,
+   "events": 1,
+   "events_by_status": {
+    "rumour": 1
+   }
   },
-  "cost_usd": 0.0,
+  "cost_usd": 0.001301,
   "errors": []
  },
- "last_success_at": "2026-12-24T19:22:43.044053+00:00",
+ "last_success_at": "2026-12-24T20:22:35.943951+00:00",
  "inbox": [
   "evt-claude-code-ac47e676",
   "evt-lovable-50a46ecd",
@@ -151,7 +153,7 @@
   "evt-lovable-ee12d7ce"
  ],
  "filtered": {
-  "rumour": 9,
+  "rumour": 10,
   "routine": 44
  },
  "saved": {
@@ -185,5 +187,5 @@
   "to": 24,
   "every": 1
  },
- "next_run_at": "2026-12-24T20:22:00+00:00"
+ "next_run_at": "2026-12-24T21:22:00+00:00"
 }
