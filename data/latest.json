@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-24T04:22:52.870661+00:00",
+ "generated_at": "2026-12-24T05:22:26.152071+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261224T042252870959Z",
+  "id": "live-20261224T052226152485Z",
   "trigger": "timer",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-24T04:22:52.870959+00:00",
-  "finished_at": "2026-12-24T04:22:59.252096+00:00",
+  "started_at": "2026-12-24T05:22:26.152485+00:00",
+  "finished_at": "2026-12-24T05:22:38.665208+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -18,7 +18,7 @@
     "shown": 0
    },
    "Codex": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 12,
     "complete": 1.0,
     "considered": 12,
@@ -92,19 +92,19 @@
    },
    "Hacker News": {
     "status": "changed",
-    "signals": 9,
+    "signals": 10,
     "complete": 1.0,
-    "considered": 9,
+    "considered": 10,
     "shown": 0
    },
    "TechCrunch": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 0,
     "considered": 0,
     "shown": 0
    },
    "TechCrunch by competitor": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 1,
     "complete": 1.0,
     "considered": 1,
@@ -126,16 +126,18 @@
    }
   },
   "counts": {
-   "signals": 115,
+   "signals": 116,
    "items": 0,
-   "skipped": 115,
-   "events": 0,
-   "events_by_status": {}
+   "skipped": 116,
+   "events": 1,
+   "events_by_status": {
+    "rumour": 1
+   }
   },
-  "cost_usd": 0.0,
+  "cost_usd": 1e-06,
   "errors": []
  },
- "last_success_at": "2026-12-24T04:22:59.252096+00:00",
+ "last_success_at": "2026-12-24T05:22:38.665208+00:00",
  "inbox": [
   "evt-claude-code-ac47e676",
   "evt-lovable-50a46ecd",
@@ -153,8 +155,8 @@
   "evt-replit-4f28fadd"
  ],
  "filtered": {
-  "routine": 45,
-  "rumour": 6
+  "rumour": 7,
+  "routine": 45
  },
  "saved": {
   "evt-codex-0e6012fd": "2026-12-18T10:56:45+00:00",
@@ -187,5 +189,5 @@
   "to": 24,
   "every": 1
  },
- "next_run_at": "2026-12-24T05:22:00+00:00"
+ "next_run_at": "2026-12-24T06:22:00+00:00"
 }

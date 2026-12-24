@@ -1,5 +1,63 @@
 [
  {
+  "id": "evt-codex-fe34c52d",
+  "competitor": "Codex",
+  "product": "Codex",
+  "title": "Sound Generation in ChatGPT and Codex",
+  "summary": null,
+  "event_type": "other",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.15,
+  "impact": "unverified",
+  "relevance": "low",
+  "status": "rumour",
+  "action": "Do not use \"Sound Generation in ChatGPT and Codex\": nobody reliable has confirmed it.",
+  "why": "One report: news.ycombinator.com/item?id=51033549 (anonymous, Thu 24 Dec 07:16 IL). No official source among them. First collected 2026-12-24T05:22:26Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-24T05:16:16Z",
+  "reported_local": "Thu 24 Dec 07:16 IL",
+  "first_seen_at": "2026-12-24T05:22:26.152071+00:00",
+  "last_updated_at": "2026-12-24T05:22:26.152071+00:00",
+  "field_sources": {
+   "product": "rule",
+   "event_type": "rule"
+  },
+  "skip_reason": "unverified rumour from news.ycombinator.com/item?id=51033549; no official confirmation",
+  "rules": "d35a46de8124",
+  "topic": null,
+  "evidence": [
+   {
+    "id": "hn:51033549#codex",
+    "source": "news.ycombinator.com/item?id=51033549",
+    "url": "https://news.ycombinator.com/item?id=51033549",
+    "ts_original": "2026-12-24T05:16:16Z",
+    "ts_utc": "2026-12-24T05:16:16Z",
+    "ts_precision": "exact",
+    "collected_at": "2026-12-24T05:22:26Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "anonymous",
+    "origin_key": "news.ycombinator.com/item?id=51033549",
+    "independent": true,
+    "quote": "Sound Generation in ChatGPT and Codex\nhttps://community.openai.com/t/sound-generation-in-chatgpt-and-codex/1447015"
+   }
+  ],
+  "lead": {
+   "order": "unofficial_only",
+   "unofficial_at": "2026-12-24T05:16:16Z",
+   "unofficial_source": "news.ycombinator.com/item?id=51033549",
+   "official_at": null,
+   "minutes_before_official": null
+  },
+  "release_stage": null,
+  "date_note": null,
+  "interpretation": [],
+  "related": []
+ },
+ {
   "id": "evt-lovable-3051d64c",
   "competitor": "Lovable",
   "product": null,
