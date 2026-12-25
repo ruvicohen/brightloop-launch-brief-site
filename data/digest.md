@@ -1,20 +1,14 @@
 # Launch brief for Noa
 
-Last good update: Fri 25 Dec 2026, 22:22 (Israel time).
+Last good update: Fri 25 Dec 2026, 23:22 (Israel time).
 
-Do not rely on this page after Sat 26 Dec 2026, 00:22. Then check the sources: [Claude Code](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md), [Codex](https://learn.chatgpt.com/docs/changelog), [Lovable](https://docs.lovable.dev/changelog), [Bolt](https://support.bolt.new/release-notes), [Replit](https://docs.replit.com/updates), [v0](https://v0.app/changelog), [Lovable blog](https://lovable.dev/blog), [Replit blog](https://replit.com/blog), [Bolt blog](https://bolt.new/blog/category/product), [OpenAI news](https://openai.com/news/), [Vercel blog](https://vercel.com/blog), [TestingCatalog](https://www.testingcatalog.com/), [Hacker News](https://news.ycombinator.com/), [TechCrunch](https://techcrunch.com/category/artificial-intelligence/), [TechCrunch by competitor](https://techcrunch.com/tag/replit/), [The Verge](https://www.theverge.com/ai-artificial-intelligence), [simonwillison.net](https://simonwillison.net/atom/everything/).
+Do not rely on this page after Sat 26 Dec 2026, 01:22. Then check the sources: [Claude Code](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md), [Codex](https://learn.chatgpt.com/docs/changelog), [Lovable](https://docs.lovable.dev/changelog), [Bolt](https://support.bolt.new/release-notes), [Replit](https://docs.replit.com/updates), [v0](https://v0.app/changelog), [Lovable blog](https://lovable.dev/blog), [Replit blog](https://replit.com/blog), [Bolt blog](https://bolt.new/blog/category/product), [OpenAI news](https://openai.com/news/), [Vercel blog](https://vercel.com/blog), [TestingCatalog](https://www.testingcatalog.com/), [Hacker News](https://news.ycombinator.com/), [TechCrunch](https://techcrunch.com/category/artificial-intelligence/), [TechCrunch by competitor](https://techcrunch.com/tag/replit/), [The Verge](https://www.theverge.com/ai-artificial-intelligence), [simonwillison.net](https://simonwillison.net/atom/everything/).
 
 ## Act now
 
 - **Claude Code 2.1.354: Added Claude Opus 5.6 (\`claude-opus-5-6\`), now the default Opus model on most plans and providers — 1M context, $4/$20…** (Mon 21 Dec 20:16 IL)
   - Next: Read the source for "Claude Code 2.1.354: Added Claude Opus 5.6 (\`claude-opus-5-6\`), now the default Opus model on most plans and providers — 1M context, $4/$20…", then decide today whether Brightloop should respond.
   - Confidence 90%, impact high, relevance high. Source: [github.​com/anthropics/claude-code/blob/main/CHANGELOG.​md](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21354)
-- **Claude Code 2.1.353: Skills from MCP servers are now generally available** (Fri 18 Dec 19:37 IL)
-  - Next: Read the source for "Claude Code 2.1.353: Skills from MCP servers are now generally available", then decide today whether Brightloop should respond.
-  - Confidence 90%, impact high, relevance high. Source: [github.​com/anthropics/claude-code/blob/main/CHANGELOG.​md](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21353)
-- **Lovable: Chat connectors: Instagram** (Fri 18 Dec 22:40 IL)
-  - Next: Read the source for "Lovable: Chat connectors: Instagram", then decide today whether Brightloop should respond.
-  - Confidence 90%, impact high, relevance high. Source: [docs.​lovable.​dev/changelog](https://docs.lovable.dev/changelog#dec-18-2026)
 
 ## This week
 
@@ -40,4 +34,4 @@ Do not rely on this page after Sat 26 Dec 2026, 00:22. Then check the sources: [
   - Next: Check the Codex changelog (https://learn.chatgpt.com/docs/changelog) for "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases" before using it. Do not post about it yet.
   - Confidence 40%, impact unverified, relevance low. Source: [simonwillison.​net/atom/everything](https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/)
 
-Not shown from the last 7 days: 9 rumour, 32 routine.
+Not shown from the last 7 days: 9 rumour, 28 routine.

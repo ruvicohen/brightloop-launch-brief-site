@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T20:22:31.485858+00:00",
+ "generated_at": "2026-12-25T21:22:29.595956+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261225T202231486606Z",
+  "id": "live-20261225T212229596815Z",
   "trigger": "timer",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-25T20:22:31.486606+00:00",
-  "finished_at": "2026-12-25T20:22:37.343485+00:00",
+  "started_at": "2026-12-25T21:22:29.596815+00:00",
+  "finished_at": "2026-12-25T21:22:35.600256+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -135,7 +135,7 @@
   "cost_usd": 0.0,
   "errors": []
  },
- "last_success_at": "2026-12-25T20:22:37.343485+00:00",
+ "last_success_at": "2026-12-25T21:22:35.600256+00:00",
  "inbox": [
   "evt-claude-code-7a822714",
   "evt-claude-code-ac47e676",
@@ -143,13 +143,11 @@
   "evt-claude-code-149c83be",
   "evt-codex-704cf8ec",
   "evt-replit-c7e1e6b8",
-  "evt-codex-a3bd279c",
-  "evt-claude-code-724af850",
-  "evt-lovable-98a4ef86"
+  "evt-codex-a3bd279c"
  ],
  "filtered": {
   "rumour": 9,
-  "routine": 32
+  "routine": 28
  },
  "saved": {
   "evt-codex-0e6012fd": "2026-12-18T10:56:45+00:00",
@@ -182,5 +180,5 @@
   "to": 24,
   "every": 1
  },
- "next_run_at": "2026-12-25T21:22:00+00:00"
+ "next_run_at": "2026-12-25T22:22:00+00:00"
 }
