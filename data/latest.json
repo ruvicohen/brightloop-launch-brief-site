@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T11:29:55.605993+00:00",
+ "generated_at": "2026-12-25T12:22:35.423493+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261225T112955606719Z",
+  "id": "live-20261225T122235423890Z",
   "trigger": "timer",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-25T11:29:55.606719+00:00",
-  "finished_at": "2026-12-25T11:30:05.500673+00:00",
+  "started_at": "2026-12-25T12:22:35.423890+00:00",
+  "finished_at": "2026-12-25T12:22:47.398363+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -53,7 +53,7 @@
    },
    "Lovable blog": {
     "status": "unchanged",
-    "signals": 6,
+    "signals": 5,
     "complete": 1.0,
     "considered": 4,
     "shown": 3
@@ -111,32 +111,35 @@
     "shown": 1
    },
    "The Verge": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
    },
    "simonwillison.net": {
-    "status": "unchanged",
-    "signals": 3,
+    "status": "changed",
+    "signals": 4,
     "url": "https://simonwillison.net/atom/everything/",
     "complete": 1.0,
-    "considered": 3,
-    "shown": 2
+    "considered": 4,
+    "shown": 3
    }
   },
   "counts": {
-   "signals": 115,
-   "items": 0,
+   "signals": 116,
+   "items": 1,
    "skipped": 115,
-   "events": 0,
-   "events_by_status": {}
+   "events": 1,
+   "events_by_status": {
+    "unconfirmed": 1
+   }
   },
-  "cost_usd": 0.0,
+  "cost_usd": 2e-06,
   "errors": []
  },
- "last_success_at": "2026-12-25T11:30:05.500673+00:00",
+ "last_success_at": "2026-12-25T12:22:47.398363+00:00",
  "inbox": [
+  "evt-claude-code-7a822714",
   "evt-claude-code-ac47e676",
   "evt-lovable-50a46ecd",
   "evt-claude-code-149c83be",
@@ -181,5 +184,5 @@
   "to": 24,
   "every": 1
  },
- "next_run_at": "2026-12-25T12:22:00+00:00"
+ "next_run_at": "2026-12-25T13:22:00+00:00"
 }

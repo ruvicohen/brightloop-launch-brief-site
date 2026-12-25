@@ -1,5 +1,66 @@
 [
  {
+  "id": "evt-claude-code-7a822714",
+  "competitor": "Claude Code",
+  "product": "Claude Code",
+  "title": "Claude Code: How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using…",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [
+   "GitHub"
+  ],
+  "target_audience": null,
+  "confidence": 0.4,
+  "impact": "unverified",
+  "relevance": "low",
+  "status": "unconfirmed",
+  "action": "Check the Claude Code changelog (https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md) for \"Claude Code: How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using…\" before using it. Do not post about it yet.",
+  "why": "One report: simonwillison.net/atom/everything (third party, Fri 25 Dec 13:31 IL). No official source among them. First collected 2026-12-25T12:22:35Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-25T11:31:54Z",
+  "reported_local": "Fri 25 Dec 13:31 IL",
+  "first_seen_at": "2026-12-25T12:22:35.423493+00:00",
+  "last_updated_at": "2026-12-25T12:22:35.423493+00:00",
+  "field_sources": {
+   "product": "rule",
+   "event_type": "rule",
+   "integrations": "rule"
+  },
+  "skip_reason": null,
+  "rules": "d35a46de8124",
+  "topic": null,
+  "evidence": [
+   {
+    "id": "added:https://simonwillison.net/2026/Dec/25/building-datasette-plugins/#claude-code",
+    "source": "simonwillison.net/atom/everything",
+    "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+    "ts_original": "2026-12-25T11:31:54+00:00",
+    "ts_utc": "2026-12-25T11:31:54Z",
+    "ts_precision": "exact",
+    "collected_at": "2026-12-25T12:22:35Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "third_party",
+    "origin_key": "simonwillison.net",
+    "independent": true,
+    "quote": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , "
+   }
+  ],
+  "lead": {
+   "order": "unofficial_only",
+   "unofficial_at": "2026-12-25T11:31:54Z",
+   "unofficial_source": "simonwillison.net/atom/everything",
+   "official_at": null,
+   "minutes_before_official": null
+  },
+  "release_stage": null,
+  "date_note": null,
+  "interpretation": [],
+  "related": []
+ },
+ {
   "id": "evt-codex-92616f6d",
   "competitor": "Codex",
   "product": "Codex",
