@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T15:22:30.408630+00:00",
+ "generated_at": "2026-12-25T16:22:30.102478+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261225T152230409036Z",
+  "id": "live-20261225T162230102910Z",
   "trigger": "timer",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-25T15:22:30.409036+00:00",
-  "finished_at": "2026-12-25T15:22:39.856831+00:00",
+  "started_at": "2026-12-25T16:22:30.102910+00:00",
+  "finished_at": "2026-12-25T16:22:40.952484+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -117,7 +117,7 @@
     "shown": 0
    },
    "simonwillison.net": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 4,
     "url": "https://simonwillison.net/atom/everything/",
     "complete": 1.0,
@@ -135,7 +135,7 @@
   "cost_usd": 0.0,
   "errors": []
  },
- "last_success_at": "2026-12-25T15:22:39.856831+00:00",
+ "last_success_at": "2026-12-25T16:22:40.952484+00:00",
  "inbox": [
   "evt-claude-code-7a822714",
   "evt-claude-code-ac47e676",
@@ -182,5 +182,5 @@
   "to": 24,
   "every": 1
  },
- "next_run_at": "2026-12-25T16:22:00+00:00"
+ "next_run_at": "2026-12-25T17:22:00+00:00"
 }
