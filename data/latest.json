@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-26T14:22:32.943319+00:00",
+ "generated_at": "2026-12-26T15:15:49.219699+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261226T142232943854Z",
-  "trigger": "timer",
+  "id": "live-20261226T151549220170Z",
+  "trigger": "schedule",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-26T14:22:32.943854+00:00",
-  "finished_at": "2026-12-26T14:22:39.520973+00:00",
+  "started_at": "2026-12-26T15:15:49.220170+00:00",
+  "finished_at": "2026-12-26T15:15:58.093680+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -84,7 +84,7 @@
     "shown": 0
    },
    "TestingCatalog": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 3,
     "complete": 1.0,
     "considered": 3,
@@ -98,7 +98,7 @@
     "shown": 0
    },
    "TechCrunch": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -135,7 +135,7 @@
   "cost_usd": 0.0,
   "errors": []
  },
- "last_success_at": "2026-12-26T14:22:39.520973+00:00",
+ "last_success_at": "2026-12-26T15:15:58.093680+00:00",
  "inbox": [
   "evt-claude-code-7a822714",
   "evt-claude-code-ac47e676",
