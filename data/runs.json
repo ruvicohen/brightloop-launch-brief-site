@@ -1,5 +1,138 @@
 [
  {
+  "id": "live-20261226T202231751000Z",
+  "trigger": "timer",
+  "mode": "live",
+  "decisions": "rules-llm-raises",
+  "started_at": "2026-12-26T20:22:31.751000+00:00",
+  "finished_at": "2026-12-26T20:22:38.028271+00:00",
+  "outcome": "ok",
+  "sources": {
+   "Claude Code": {
+    "status": "paused",
+    "signals": 0,
+    "considered": 0,
+    "shown": 0
+   },
+   "Codex": {
+    "status": "unchanged",
+    "signals": 6,
+    "complete": 1.0,
+    "considered": 6,
+    "shown": 3
+   },
+   "Lovable": {
+    "status": "unchanged",
+    "signals": 51,
+    "complete": 1.0,
+    "considered": 51,
+    "shown": 7
+   },
+   "Bolt": {
+    "status": "unchanged",
+    "signals": 3,
+    "complete": 1.0,
+    "considered": 3,
+    "shown": 1
+   },
+   "Replit": {
+    "status": "unchanged",
+    "signals": 7,
+    "complete": 1.0,
+    "considered": 7,
+    "shown": 3
+   },
+   "v0": {
+    "status": "changed",
+    "signals": 0,
+    "considered": 0,
+    "shown": 0
+   },
+   "Lovable blog": {
+    "status": "unchanged",
+    "signals": 5,
+    "complete": 1.0,
+    "considered": 4,
+    "shown": 3
+   },
+   "Replit blog": {
+    "status": "unchanged",
+    "signals": 3,
+    "complete": 1.0,
+    "considered": 3,
+    "shown": 2
+   },
+   "Bolt blog": {
+    "status": "unchanged",
+    "signals": 0,
+    "considered": 0,
+    "shown": 0
+   },
+   "OpenAI news": {
+    "status": "changed",
+    "signals": 0,
+    "considered": 0,
+    "shown": 0
+   },
+   "Vercel blog": {
+    "status": "unchanged",
+    "signals": 0,
+    "considered": 0,
+    "shown": 0
+   },
+   "TestingCatalog": {
+    "status": "unchanged",
+    "signals": 3,
+    "complete": 1.0,
+    "considered": 3,
+    "shown": 3
+   },
+   "Hacker News": {
+    "status": "changed",
+    "signals": 14,
+    "complete": 1.0,
+    "considered": 14,
+    "shown": 0
+   },
+   "TechCrunch": {
+    "status": "unchanged",
+    "signals": 0,
+    "considered": 0,
+    "shown": 0
+   },
+   "TechCrunch by competitor": {
+    "status": "unchanged",
+    "signals": 1,
+    "complete": 1.0,
+    "considered": 1,
+    "shown": 1
+   },
+   "The Verge": {
+    "status": "unchanged",
+    "signals": 0,
+    "considered": 0,
+    "shown": 0
+   },
+   "simonwillison.net": {
+    "status": "unchanged",
+    "signals": 4,
+    "url": "https://simonwillison.net/atom/everything/",
+    "complete": 1.0,
+    "considered": 4,
+    "shown": 3
+   }
+  },
+  "counts": {
+   "signals": 96,
+   "items": 0,
+   "skipped": 96,
+   "events": 0,
+   "events_by_status": {}
+  },
+  "cost_usd": 0.0,
+  "errors": []
+ },
+ {
   "id": "live-20261226T192231966506Z",
   "trigger": "timer",
   "mode": "live",
@@ -26524,133 +26657,5 @@
   },
   "cost_usd": 0.0,
   "errors": []
- },
- {
-  "id": "live-20261218T212225143083Z",
-  "trigger": "timer",
-  "mode": "live",
-  "decisions": "rules-llm-raises",
-  "started_at": "2026-12-18T21:22:25.143083+00:00",
-  "finished_at": "2026-12-18T21:22:37.260423+00:00",
-  "outcome": "partial",
-  "sources": {
-   "Claude Code": {
-    "status": "changed",
-    "signals": 12,
-    "complete": 1.0,
-    "considered": 12,
-    "shown": 1
-   },
-   "Codex": {
-    "status": "failed",
-    "error": "the page is 44% shorter than last time, so it may be an error page"
-   },
-   "Lovable": {
-    "status": "changed",
-    "signals": 56,
-    "complete": 1.0,
-    "considered": 56,
-    "shown": 6
-   },
-   "Bolt": {
-    "status": "unchanged",
-    "signals": 6,
-    "complete": 1.0,
-    "considered": 6,
-    "shown": 2
-   },
-   "Replit": {
-    "status": "unchanged",
-    "signals": 8,
-    "complete": 1.0,
-    "considered": 8,
-    "shown": 1
-   },
-   "v0": {
-    "status": "changed",
-    "signals": 0,
-    "considered": 0,
-    "shown": 0
-   },
-   "Lovable blog": {
-    "status": "unchanged",
-    "signals": 6,
-    "complete": 1.0,
-    "considered": 2,
-    "shown": 1
-   },
-   "Replit blog": {
-    "status": "unchanged",
-    "signals": 3,
-    "complete": 1.0,
-    "considered": 2,
-    "shown": 2
-   },
-   "Bolt blog": {
-    "status": "unchanged",
-    "signals": 0,
-    "considered": 0,
-    "shown": 0
-   },
-   "OpenAI news": {
-    "status": "changed",
-    "signals": 0,
-    "considered": 0,
-    "shown": 0
-   },
-   "Vercel blog": {
-    "status": "changed",
-    "signals": 0,
-    "considered": 0,
-    "shown": 0
-   },
-   "TestingCatalog": {
-    "status": "unchanged",
-    "signals": 5,
-    "complete": 1.0,
-    "considered": 2,
-    "shown": 2
-   },
-   "Hacker News": {
-    "status": "changed",
-    "signals": 6,
-    "complete": 1.0,
-    "considered": 6,
-    "shown": 0
-   },
-   "TechCrunch": {
-    "status": "changed",
-    "signals": 1,
-    "complete": 1.0,
-    "considered": 1,
-    "shown": 1
-   },
-   "TechCrunch by competitor": {
-    "status": "unchanged",
-    "signals": 0,
-    "considered": 0,
-    "shown": 0
-   },
-   "The Verge": {
-    "status": "unchanged",
-    "signals": 0,
-    "considered": 0,
-    "shown": 0
-   }
-  },
-  "counts": {
-   "signals": 95,
-   "items": 2,
-   "skipped": 93,
-   "events": 6,
-   "events_by_status": {
-    "act_now": 2,
-    "routine": 4
-   }
-  },
-  "cost_usd": 0.021615,
-  "errors": [
-   "source Codex failed: the page is 44% shorter than last time, so it may be an error page"
-  ]
  }
 ]
