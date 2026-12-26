@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T23:22:29.232463+00:00",
+ "generated_at": "2026-12-26T00:22:31.540897+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261225T232229232850Z",
+  "id": "live-20261226T002231541411Z",
   "trigger": "timer",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-25T23:22:29.232850+00:00",
-  "finished_at": "2026-12-25T23:22:35.878734+00:00",
+  "started_at": "2026-12-26T00:22:31.541411+00:00",
+  "finished_at": "2026-12-26T00:22:39.970656+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -18,17 +18,17 @@
     "shown": 0
    },
    "Codex": {
-    "status": "changed",
-    "signals": 7,
+    "status": "unchanged",
+    "signals": 6,
     "complete": 1.0,
-    "considered": 7,
-    "shown": 4
+    "considered": 6,
+    "shown": 3
    },
    "Lovable": {
     "status": "unchanged",
-    "signals": 63,
+    "signals": 51,
     "complete": 1.0,
-    "considered": 63,
+    "considered": 51,
     "shown": 7
    },
    "Bolt": {
@@ -40,13 +40,13 @@
    },
    "Replit": {
     "status": "unchanged",
-    "signals": 14,
+    "signals": 7,
     "complete": 1.0,
-    "considered": 14,
+    "considered": 7,
     "shown": 3
    },
    "v0": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -98,7 +98,7 @@
     "shown": 0
    },
    "TechCrunch": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -126,16 +126,16 @@
    }
   },
   "counts": {
-   "signals": 116,
+   "signals": 96,
    "items": 0,
-   "skipped": 116,
+   "skipped": 96,
    "events": 0,
    "events_by_status": {}
   },
   "cost_usd": 0.0,
   "errors": []
  },
- "last_success_at": "2026-12-25T23:22:35.878734+00:00",
+ "last_success_at": "2026-12-26T00:22:39.970656+00:00",
  "inbox": [
   "evt-claude-code-7a822714",
   "evt-claude-code-ac47e676",
@@ -180,5 +180,5 @@
   "to": 24,
   "every": 1
  },
- "next_run_at": "2026-12-26T00:22:00+00:00"
+ "next_run_at": "2026-12-26T01:22:00+00:00"
 }
