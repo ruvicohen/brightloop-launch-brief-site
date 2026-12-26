@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-26T05:22:26.944069+00:00",
+ "generated_at": "2026-12-26T06:22:28.244325+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261226T052226944367Z",
+  "id": "live-20261226T062228244822Z",
   "trigger": "timer",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-26T05:22:26.944367+00:00",
-  "finished_at": "2026-12-26T05:22:34.375549+00:00",
+  "started_at": "2026-12-26T06:22:28.244822+00:00",
+  "finished_at": "2026-12-26T06:22:36.660830+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -104,7 +104,7 @@
     "shown": 0
    },
    "TechCrunch by competitor": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 1,
     "complete": 1.0,
     "considered": 1,
@@ -117,7 +117,7 @@
     "shown": 0
    },
    "simonwillison.net": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 4,
     "url": "https://simonwillison.net/atom/everything/",
     "complete": 1.0,
@@ -135,7 +135,7 @@
   "cost_usd": 0.0,
   "errors": []
  },
- "last_success_at": "2026-12-26T05:22:34.375549+00:00",
+ "last_success_at": "2026-12-26T06:22:36.660830+00:00",
  "inbox": [
   "evt-claude-code-7a822714",
   "evt-claude-code-ac47e676",
@@ -180,5 +180,5 @@
   "to": 24,
   "every": 1
  },
- "next_run_at": "2026-12-26T06:22:00+00:00"
+ "next_run_at": "2026-12-26T07:22:00+00:00"
 }
