@@ -1,8 +1,8 @@
 # Launch brief for Noa
 
-Last good update: Sun 27 Dec 2026, 11:22 (Israel time).
+Last good update: Sun 27 Dec 2026, 12:22 (Israel time).
 
-Do not rely on this page after Sun 27 Dec 2026, 13:22. Then check the sources: [Claude Code](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md), [Codex](https://learn.chatgpt.com/docs/changelog), [Lovable](https://docs.lovable.dev/changelog), [Bolt](https://support.bolt.new/release-notes), [Replit](https://docs.replit.com/updates), [v0](https://v0.app/changelog), [Lovable blog](https://lovable.dev/blog), [Replit blog](https://replit.com/blog), [Bolt blog](https://bolt.new/blog/category/product), [OpenAI news](https://openai.com/news/), [Vercel blog](https://vercel.com/blog), [TestingCatalog](https://www.testingcatalog.com/), [Hacker News](https://news.ycombinator.com/), [TechCrunch](https://techcrunch.com/category/artificial-intelligence/), [TechCrunch by competitor](https://techcrunch.com/tag/replit/), [The Verge](https://www.theverge.com/ai-artificial-intelligence), [simonwillison.net](https://simonwillison.net/atom/everything/).
+Do not rely on this page after Sun 27 Dec 2026, 14:22. Then check the sources: [Claude Code](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md), [Codex](https://learn.chatgpt.com/docs/changelog), [Lovable](https://docs.lovable.dev/changelog), [Bolt](https://support.bolt.new/release-notes), [Replit](https://docs.replit.com/updates), [v0](https://v0.app/changelog), [Lovable blog](https://lovable.dev/blog), [Replit blog](https://replit.com/blog), [Bolt blog](https://bolt.new/blog/category/product), [OpenAI news](https://openai.com/news/), [Vercel blog](https://vercel.com/blog), [TestingCatalog](https://www.testingcatalog.com/), [Hacker News](https://news.ycombinator.com/), [TechCrunch](https://techcrunch.com/category/artificial-intelligence/), [TechCrunch by competitor](https://techcrunch.com/tag/replit/), [The Verge](https://www.theverge.com/ai-artificial-intelligence), [simonwillison.net](https://simonwillison.net/atom/everything/).
 
 ## Act now
 
@@ -15,9 +15,6 @@ Do not rely on this page after Sun 27 Dec 2026, 13:22. Then check the sources: [
 - **Every Lovable preview now runs on OJ** (Tue 22 Dec 14:00 IL)
   - Next: Add "Every Lovable preview now runs on OJ" to this week's competitor notes.
   - Confidence 90%, impact medium, relevance low. Source: [lovable.​dev/blog/every-preview-runs-on-oj](https://lovable.dev/blog/every-preview-runs-on-oj)
-- **Dictate anywhere with Replit Voice (Beta) on the Replit Desktop App** (Fri 18 Dec (day only))
-  - Next: Add "Dictate anywhere with Replit Voice (Beta) on the Replit Desktop App" to this week's competitor notes.
-  - Confidence 90%, impact high, relevance low. Source: [docs.​replit.​com/updates/2026/12/18/changelog](https://docs.replit.com/updates/2026/12/18/changelog#dictate-anywhere-with-replit-voice-beta-on-the-replit-desktop-app)
 
 ## Unconfirmed: check before using
 
@@ -31,4 +28,4 @@ Do not rely on this page after Sun 27 Dec 2026, 13:22. Then check the sources: [
   - Next: Check the Codex changelog (https://learn.chatgpt.com/docs/changelog) for "Codex: OpenAI launches Voyager program with new GPT-Ada model" before using it. Do not post about it yet.
   - Confidence 40%, impact unverified, relevance low. Source: [www.​testingcatalog.​com/openai-launches-voyager-program-with-new-gpt-ada-model/](https://www.testingcatalog.com/openai-launches-voyager-program-with-new-gpt-ada-model/)
 
-Not shown from the last 7 days: 9 rumour, 27 routine.
+Not shown from the last 7 days: 9 rumour, 23 routine.
