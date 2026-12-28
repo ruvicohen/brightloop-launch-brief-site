@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-28T09:22:33.527503+00:00",
+ "generated_at": "2026-12-28T10:22:33.996823+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261228T092233527836Z",
+  "id": "live-20261228T102233997211Z",
   "trigger": "timer",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-28T09:22:33.527836+00:00",
-  "finished_at": "2026-12-28T09:22:42.768680+00:00",
+  "started_at": "2026-12-28T10:22:33.997211+00:00",
+  "finished_at": "2026-12-28T10:22:40.743124+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -18,7 +18,7 @@
     "shown": 0
    },
    "Codex": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 5,
     "complete": 1.0,
     "considered": 5,
@@ -135,7 +135,7 @@
   "cost_usd": 0.0,
   "errors": []
  },
- "last_success_at": "2026-12-28T09:22:42.768680+00:00",
+ "last_success_at": "2026-12-28T10:22:40.743124+00:00",
  "inbox": [
   "evt-claude-code-7a822714",
   "evt-claude-code-ac47e676",
@@ -178,5 +178,5 @@
   "to": 24,
   "every": 1
  },
- "next_run_at": "2026-12-28T10:22:00+00:00"
+ "next_run_at": "2026-12-28T11:22:00+00:00"
 }
