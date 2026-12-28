@@ -1,5 +1,63 @@
 [
  {
+  "id": "evt-codex-9c7613c7",
+  "competitor": "Codex",
+  "product": "Codex",
+  "title": "OpenAI adds iPhone and iPad app previews to Codex Cloud",
+  "summary": null,
+  "event_type": "feature",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.4,
+  "impact": "unverified",
+  "relevance": "low",
+  "status": "unconfirmed",
+  "action": "Check the Codex changelog (https://learn.chatgpt.com/docs/changelog) for \"OpenAI adds iPhone and iPad app previews to Codex Cloud\" before using it. Do not post about it yet.",
+  "why": "One report: www.testingcatalog.com/openai-adds-iphone-and-ipad-app-previews-to-codex-cloud/ (third party, Mon 28 Dec 23:18 IL). No official source among them. First collected 2026-12-28T21:22:29Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-28T21:18:17Z",
+  "reported_local": "Mon 28 Dec 23:18 IL",
+  "first_seen_at": "2026-12-28T21:22:29.747595+00:00",
+  "last_updated_at": "2026-12-28T21:22:29.747595+00:00",
+  "field_sources": {
+   "product": "rule",
+   "event_type": "rule"
+  },
+  "skip_reason": null,
+  "rules": "d35a46de8124",
+  "topic": null,
+  "evidence": [
+   {
+    "id": "press:6b32c94897e3c70001605efb#codex",
+    "source": "www.testingcatalog.com/openai-adds-iphone-and-ipad-app-previews-to-codex-cloud/",
+    "url": "https://www.testingcatalog.com/openai-adds-iphone-and-ipad-app-previews-to-codex-cloud/",
+    "ts_original": "2026-12-28T21:18:17+00:00",
+    "ts_utc": "2026-12-28T21:18:17Z",
+    "ts_precision": "exact",
+    "collected_at": "2026-12-28T21:22:29Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "third_party",
+    "origin_key": "testingcatalog.com",
+    "independent": true,
+    "quote": "OpenAI adds iPhone and iPad app previews to Codex Cloud\nOpenAI's Codex Cloud now lets users build and preview iPhone and iPad apps from a phone or computer, with no Xcode setup required."
+   }
+  ],
+  "lead": {
+   "order": "unofficial_only",
+   "unofficial_at": "2026-12-28T21:18:17Z",
+   "unofficial_source": "www.testingcatalog.com/openai-adds-iphone-and-ipad-app-previews-to-codex-cloud/",
+   "official_at": null,
+   "minutes_before_official": null
+  },
+  "release_stage": null,
+  "date_note": null,
+  "interpretation": [],
+  "related": []
+ },
+ {
   "id": "evt-claude-code-408ac4a4",
   "competitor": "Claude Code",
   "product": "Claude Code",
