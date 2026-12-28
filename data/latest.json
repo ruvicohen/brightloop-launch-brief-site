@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-28T19:22:30.553615+00:00",
+ "generated_at": "2026-12-28T20:22:31.307342+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261228T192230554429Z",
+  "id": "live-20261228T202231307743Z",
   "trigger": "timer",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-28T19:22:30.554429+00:00",
-  "finished_at": "2026-12-28T19:22:42.518351+00:00",
+  "started_at": "2026-12-28T20:22:31.307743+00:00",
+  "finished_at": "2026-12-28T20:22:45.450929+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -25,14 +25,14 @@
     "shown": 3
    },
    "Lovable": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 51,
     "complete": 1.0,
     "considered": 51,
     "shown": 7
    },
    "Bolt": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 2,
     "complete": 1.0,
     "considered": 2,
@@ -53,7 +53,7 @@
    },
    "Lovable blog": {
     "status": "unchanged",
-    "signals": 5,
+    "signals": 4,
     "complete": 1.0,
     "considered": 4,
     "shown": 3
@@ -104,7 +104,7 @@
     "shown": 0
    },
    "TechCrunch by competitor": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 1,
     "complete": 1.0,
     "considered": 1,
@@ -129,13 +129,15 @@
    "signals": 90,
    "items": 0,
    "skipped": 90,
-   "events": 0,
-   "events_by_status": {}
+   "events": 1,
+   "events_by_status": {
+    "rumour": 1
+   }
   },
-  "cost_usd": 0.0,
+  "cost_usd": 1e-06,
   "errors": []
  },
- "last_success_at": "2026-12-28T19:22:42.518351+00:00",
+ "last_success_at": "2026-12-28T20:22:45.450929+00:00",
  "inbox": [
   "evt-claude-code-7a822714",
   "evt-claude-code-ac47e676",
@@ -143,7 +145,7 @@
   "evt-claude-code-149c83be"
  ],
  "filtered": {
-  "rumour": 7,
+  "rumour": 8,
   "routine": 22
  },
  "saved": {
@@ -177,5 +179,5 @@
   "to": 24,
   "every": 1
  },
- "next_run_at": "2026-12-28T20:22:00+00:00"
+ "next_run_at": "2026-12-28T21:22:00+00:00"
 }

@@ -1,5 +1,63 @@
 [
  {
+  "id": "evt-claude-code-408ac4a4",
+  "competitor": "Claude Code",
+  "product": "Claude Code",
+  "title": "AI-OFFICE, a test gate and subagent limit for Claude Code",
+  "summary": null,
+  "event_type": "other",
+  "availability": "unknown",
+  "capabilities": [],
+  "affected_plans": [],
+  "integrations": [],
+  "target_audience": null,
+  "confidence": 0.15,
+  "impact": "unverified",
+  "relevance": "medium",
+  "status": "rumour",
+  "action": "Do not use \"AI-OFFICE, a test gate and subagent limit for Claude Code\": nobody reliable has confirmed it.",
+  "why": "One report: news.ycombinator.com/item?id=51093298 (anonymous, Mon 28 Dec 22:02 IL). No official source among them. First collected 2026-12-28T20:22:31Z. Compared with the other reports in this input by text and time rules.",
+  "reported_utc": "2026-12-28T20:02:54Z",
+  "reported_local": "Mon 28 Dec 22:02 IL",
+  "first_seen_at": "2026-12-28T20:22:31.307342+00:00",
+  "last_updated_at": "2026-12-28T20:22:31.307342+00:00",
+  "field_sources": {
+   "product": "rule",
+   "event_type": "rule"
+  },
+  "skip_reason": "unverified rumour from news.ycombinator.com/item?id=51093298; no official confirmation",
+  "rules": "d35a46de8124",
+  "topic": "pricing",
+  "evidence": [
+   {
+    "id": "hn:51093298#claude-code",
+    "source": "news.ycombinator.com/item?id=51093298",
+    "url": "https://news.ycombinator.com/item?id=51093298",
+    "ts_original": "2026-12-28T20:02:54Z",
+    "ts_utc": "2026-12-28T20:02:54Z",
+    "ts_precision": "exact",
+    "collected_at": "2026-12-28T20:22:31Z",
+    "flags": [],
+    "previous_text": null,
+    "tier": "anonymous",
+    "origin_key": "news.ycombinator.com/item?id=51093298",
+    "independent": true,
+    "quote": "AI-OFFICE, a test gate and subagent limit for Claude Code\nhttps://github.com/SOCRAMbt/AI-OFFICE"
+   }
+  ],
+  "lead": {
+   "order": "unofficial_only",
+   "unofficial_at": "2026-12-28T20:02:54Z",
+   "unofficial_source": "news.ycombinator.com/item?id=51093298",
+   "official_at": null,
+   "minutes_before_official": null
+  },
+  "release_stage": null,
+  "date_note": null,
+  "interpretation": [],
+  "related": []
+ },
+ {
   "id": "evt-claude-code-7a822714",
   "competitor": "Claude Code",
   "product": "Claude Code",
