@@ -8,6 +8,6 @@
   "unconfirmed": "digest"
  },
  "last_sent_at": "2026-12-29T06:22:41.916856+00:00",
- "outcome": "sent",
+ "outcome": "not due",
  "service": "https://launch-brief-mcp.onrender.com"
 }
