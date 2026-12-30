@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-30T13:22:35.501774+00:00",
+ "generated_at": "2026-12-30T14:22:28.625262+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261230T132235502250Z",
+  "id": "live-20261230T142228625876Z",
   "trigger": "timer",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-30T13:22:35.502250+00:00",
-  "finished_at": "2026-12-30T13:22:41.831639+00:00",
+  "started_at": "2026-12-30T14:22:28.625876+00:00",
+  "finished_at": "2026-12-30T14:22:36.131673+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -111,13 +111,13 @@
     "shown": 1
    },
    "The Verge": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 0,
     "considered": 0,
     "shown": 0
    },
    "simonwillison.net": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 3,
     "url": "https://simonwillison.net/atom/everything/",
     "complete": 1.0,
@@ -135,7 +135,7 @@
   "cost_usd": 0.0,
   "errors": []
  },
- "last_success_at": "2026-12-30T13:22:41.831639+00:00",
+ "last_success_at": "2026-12-30T14:22:36.131673+00:00",
  "inbox": [
   "evt-codex-9c7613c7",
   "evt-claude-code-7a822714"
@@ -175,5 +175,5 @@
   "to": 24,
   "every": 1
  },
- "next_run_at": "2026-12-30T14:22:00+00:00"
+ "next_run_at": "2026-12-30T15:22:00+00:00"
 }
