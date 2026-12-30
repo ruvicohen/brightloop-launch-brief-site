@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-30T17:22:33.772990+00:00",
+ "generated_at": "2026-12-30T18:22:29.480961+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261230T172233773415Z",
+  "id": "live-20261230T182229481274Z",
   "trigger": "timer",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-30T17:22:33.773415+00:00",
-  "finished_at": "2026-12-30T17:22:43.493647+00:00",
+  "started_at": "2026-12-30T18:22:29.481274+00:00",
+  "finished_at": "2026-12-30T18:22:49.504494+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -18,7 +18,7 @@
     "shown": 0
    },
    "Codex": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 2,
     "complete": 1.0,
     "considered": 2,
@@ -92,9 +92,9 @@
    },
    "Hacker News": {
     "status": "changed",
-    "signals": 9,
+    "signals": 8,
     "complete": 1.0,
-    "considered": 9,
+    "considered": 8,
     "shown": 0
    },
    "TechCrunch": {
@@ -126,16 +126,16 @@
    }
   },
   "counts": {
-   "signals": 69,
+   "signals": 68,
    "items": 0,
-   "skipped": 69,
+   "skipped": 68,
    "events": 0,
    "events_by_status": {}
   },
   "cost_usd": 0.0,
   "errors": []
  },
- "last_success_at": "2026-12-30T17:22:43.493647+00:00",
+ "last_success_at": "2026-12-30T18:22:49.504494+00:00",
  "inbox": [
   "evt-codex-9c7613c7",
   "evt-claude-code-7a822714"
@@ -175,5 +175,5 @@
   "to": 24,
   "every": 1
  },
- "next_run_at": "2026-12-30T18:22:00+00:00"
+ "next_run_at": "2026-12-30T19:22:00+00:00"
 }
