@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-30T02:22:31.266238+00:00",
+ "generated_at": "2026-12-30T03:22:29.479267+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261230T022231266804Z",
+  "id": "live-20261230T032229479626Z",
   "trigger": "timer",
   "mode": "live",
   "decisions": "rules-llm-raises",
-  "started_at": "2026-12-30T02:22:31.266804+00:00",
-  "finished_at": "2026-12-30T02:22:38.898505+00:00",
+  "started_at": "2026-12-30T03:22:29.479626+00:00",
+  "finished_at": "2026-12-30T03:22:38.628369+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -92,9 +92,9 @@
    },
    "Hacker News": {
     "status": "changed",
-    "signals": 8,
+    "signals": 9,
     "complete": 1.0,
-    "considered": 8,
+    "considered": 9,
     "shown": 0
    },
    "TechCrunch": {
@@ -104,7 +104,7 @@
     "shown": 0
    },
    "TechCrunch by competitor": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 1,
     "complete": 1.0,
     "considered": 1,
@@ -117,7 +117,7 @@
     "shown": 0
    },
    "simonwillison.net": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 3,
     "url": "https://simonwillison.net/atom/everything/",
     "complete": 1.0,
@@ -126,24 +126,26 @@
    }
   },
   "counts": {
-   "signals": 71,
+   "signals": 72,
    "items": 0,
-   "skipped": 71,
-   "events": 0,
-   "events_by_status": {}
+   "skipped": 72,
+   "events": 1,
+   "events_by_status": {
+    "rumour": 1
+   }
   },
-  "cost_usd": 0.0,
+  "cost_usd": 1e-06,
   "errors": []
  },
- "last_success_at": "2026-12-30T02:22:38.898505+00:00",
+ "last_success_at": "2026-12-30T03:22:38.628369+00:00",
  "inbox": [
   "evt-codex-9c7613c7",
   "evt-claude-code-7a822714",
   "evt-claude-code-ac47e676"
  ],
  "filtered": {
-  "rumour": 6,
-  "routine": 12
+  "rumour": 7,
+  "routine": 11
  },
  "saved": {
   "evt-codex-0e6012fd": "2026-12-18T10:56:45+00:00",
@@ -176,5 +178,5 @@
   "to": 24,
   "every": 1
  },
- "next_run_at": "2026-12-30T03:22:00+00:00"
+ "next_run_at": "2026-12-30T04:22:00+00:00"
 }
