@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-31T23:22:28.696369+00:00",
+ "generated_at": "2027-01-01T00:22:29.661618+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20261231T232228696866Z",
+  "id": "live-20270101T002229661986Z",
   "trigger": "timer",
   "mode": "live",
   "decisions": "rules-only",
-  "started_at": "2026-12-31T23:22:28.696866+00:00",
-  "finished_at": "2026-12-31T23:22:38.882574+00:00",
+  "started_at": "2027-01-01T00:22:29.661986+00:00",
+  "finished_at": "2027-01-01T00:22:38.322909+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -26,10 +26,10 @@
    },
    "Lovable": {
     "status": "unchanged",
-    "signals": 37,
+    "signals": 23,
     "complete": 1.0,
-    "considered": 37,
-    "shown": 6
+    "considered": 23,
+    "shown": 1
    },
    "Bolt": {
     "status": "unchanged",
@@ -84,7 +84,7 @@
     "shown": 0
    },
    "TestingCatalog": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 2,
     "complete": 1.0,
     "considered": 2,
@@ -110,13 +110,13 @@
     "shown": 0
    },
    "The Verge": {
-    "status": "changed",
+    "status": "unchanged",
     "signals": 0,
     "considered": 0,
     "shown": 0
    },
    "simonwillison.net": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 3,
     "url": "https://simonwillison.net/atom/everything/",
     "complete": 1.0,
@@ -125,16 +125,16 @@
    }
   },
   "counts": {
-   "signals": 62,
+   "signals": 48,
    "items": 0,
-   "skipped": 62,
+   "skipped": 48,
    "events": 0,
    "events_by_status": {}
   },
   "cost_usd": 0.0,
   "errors": []
  },
- "last_success_at": "2026-12-31T23:22:38.882574+00:00",
+ "last_success_at": "2027-01-01T00:22:38.322909+00:00",
  "inbox": [
   "evt-codex-9c7613c7",
   "evt-claude-code-7a822714"
@@ -173,5 +173,5 @@
   "to": 24,
   "every": 1
  },
- "next_run_at": "2027-01-01T00:22:00+00:00"
+ "next_run_at": "2027-01-01T01:22:00+00:00"
 }
