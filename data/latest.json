@@ -1,14 +1,14 @@
 {
- "generated_at": "2027-01-01T12:22:24.080254+00:00",
+ "generated_at": "2027-01-01T13:22:30.023668+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20270101T122224081064Z",
+  "id": "live-20270101T132230024289Z",
   "trigger": "timer",
   "mode": "live",
   "decisions": "rules-only",
-  "started_at": "2027-01-01T12:22:24.081064+00:00",
-  "finished_at": "2027-01-01T12:22:29.590832+00:00",
+  "started_at": "2027-01-01T13:22:30.024289+00:00",
+  "finished_at": "2027-01-01T13:22:43.629835+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -104,13 +104,13 @@
     "shown": 0
    },
    "TechCrunch by competitor": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
    },
    "The Verge": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 0,
     "considered": 0,
     "shown": 0
@@ -134,10 +134,9 @@
   "cost_usd": 0.0,
   "errors": []
  },
- "last_success_at": "2027-01-01T12:22:29.590832+00:00",
+ "last_success_at": "2027-01-01T13:22:43.629835+00:00",
  "inbox": [
-  "evt-codex-9c7613c7",
-  "evt-claude-code-7a822714"
+  "evt-codex-9c7613c7"
  ],
  "filtered": {
   "rumour": 3
@@ -173,5 +172,5 @@
   "to": 24,
   "every": 1
  },
- "next_run_at": "2027-01-01T13:22:00+00:00"
+ "next_run_at": "2027-01-01T14:22:00+00:00"
 }
