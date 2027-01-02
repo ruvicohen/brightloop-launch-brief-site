@@ -1,14 +1,14 @@
 {
- "generated_at": "2027-01-02T04:22:30.001468+00:00",
+ "generated_at": "2027-01-02T05:22:28.523963+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20270102T042230001879Z",
+  "id": "live-20270102T052228524300Z",
   "trigger": "timer",
   "mode": "live",
   "decisions": "rules-only",
-  "started_at": "2027-01-02T04:22:30.001879+00:00",
-  "finished_at": "2027-01-02T04:22:39.636675+00:00",
+  "started_at": "2027-01-02T05:22:28.524300+00:00",
+  "finished_at": "2027-01-02T05:22:35.059891+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -136,7 +136,7 @@
    "Replit gave 0 entries instead of about 7. Its page may have changed."
   ]
  },
- "last_success_at": "2027-01-02T04:22:39.636675+00:00",
+ "last_success_at": "2027-01-02T05:22:35.059891+00:00",
  "inbox": [
   "evt-codex-9c7613c7"
  ],
@@ -174,5 +174,5 @@
   "to": 24,
   "every": 1
  },
- "next_run_at": "2027-01-02T05:22:00+00:00"
+ "next_run_at": "2027-01-02T06:22:00+00:00"
 }
