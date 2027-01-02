@@ -1,5 +1,139 @@
 [
  {
+  "id": "live-20270102T002225632723Z",
+  "trigger": "timer",
+  "mode": "live",
+  "decisions": "rules-only",
+  "started_at": "2027-01-02T00:22:25.632723+00:00",
+  "finished_at": "2027-01-02T00:22:41.462716+00:00",
+  "outcome": "ok",
+  "sources": {
+   "Claude Code": {
+    "status": "paused",
+    "signals": 0,
+    "considered": 0,
+    "shown": 0
+   },
+   "Codex": {
+    "status": "unchanged",
+    "signals": 1,
+    "complete": 1.0,
+    "considered": 1,
+    "shown": 0
+   },
+   "Lovable": {
+    "status": "unchanged",
+    "signals": 18,
+    "complete": 1.0,
+    "considered": 18,
+    "shown": 0
+   },
+   "Bolt": {
+    "status": "unchanged",
+    "signals": 2,
+    "complete": 1.0,
+    "considered": 2,
+    "shown": 1
+   },
+   "Replit": {
+    "status": "unchanged",
+    "signals": 0,
+    "warning": "Replit gave 0 entries instead of about 7. Its page may have changed.",
+    "considered": 0,
+    "shown": 0
+   },
+   "v0": {
+    "status": "unchanged",
+    "signals": 0,
+    "considered": 0,
+    "shown": 0
+   },
+   "Lovable blog": {
+    "status": "unchanged",
+    "signals": 2,
+    "complete": 1.0,
+    "considered": 2,
+    "shown": 1
+   },
+   "Replit blog": {
+    "status": "unchanged",
+    "signals": 1,
+    "complete": 1.0,
+    "considered": 1,
+    "shown": 0
+   },
+   "Bolt blog": {
+    "status": "unchanged",
+    "signals": 0,
+    "considered": 0,
+    "shown": 0
+   },
+   "OpenAI news": {
+    "status": "changed",
+    "signals": 0,
+    "considered": 0,
+    "shown": 0
+   },
+   "Vercel blog": {
+    "status": "unchanged",
+    "signals": 0,
+    "considered": 0,
+    "shown": 0
+   },
+   "TestingCatalog": {
+    "status": "unchanged",
+    "signals": 2,
+    "complete": 1.0,
+    "considered": 2,
+    "shown": 2
+   },
+   "Hacker News": {
+    "status": "changed",
+    "signals": 7,
+    "complete": 1.0,
+    "considered": 7,
+    "shown": 0
+   },
+   "TechCrunch": {
+    "status": "unchanged",
+    "signals": 0,
+    "considered": 0,
+    "shown": 0
+   },
+   "TechCrunch by competitor": {
+    "status": "unchanged",
+    "signals": 0,
+    "considered": 0,
+    "shown": 0
+   },
+   "The Verge": {
+    "status": "unchanged",
+    "signals": 0,
+    "considered": 0,
+    "shown": 0
+   },
+   "simonwillison.net": {
+    "status": "unchanged",
+    "signals": 3,
+    "url": "https://simonwillison.net/atom/everything/",
+    "complete": 1.0,
+    "considered": 3,
+    "shown": 2
+   }
+  },
+  "counts": {
+   "signals": 36,
+   "items": 0,
+   "skipped": 36,
+   "events": 0,
+   "events_by_status": {}
+  },
+  "cost_usd": 0.0,
+  "errors": [
+   "Replit gave 0 entries instead of about 7. Its page may have changed."
+  ]
+ },
+ {
   "id": "live-20270101T232224088927Z",
   "trigger": "timer",
   "mode": "live",
@@ -26425,139 +26559,6 @@
    },
    "The Verge": {
     "status": "changed",
-    "signals": 0,
-    "considered": 0,
-    "shown": 0
-   },
-   "simonwillison.net": {
-    "status": "unchanged",
-    "signals": 3,
-    "url": "https://simonwillison.net/atom/everything/",
-    "complete": 1.0,
-    "considered": 3,
-    "shown": 2
-   }
-  },
-  "counts": {
-   "signals": 119,
-   "items": 0,
-   "skipped": 119,
-   "events": 0,
-   "events_by_status": {}
-  },
-  "cost_usd": 0.0,
-  "errors": []
- },
- {
-  "id": "live-20261224T172229174878Z",
-  "trigger": "timer",
-  "mode": "live",
-  "decisions": "rules-llm-raises",
-  "started_at": "2026-12-24T17:22:29.174878+00:00",
-  "finished_at": "2026-12-24T17:22:36.109116+00:00",
-  "outcome": "ok",
-  "sources": {
-   "Claude Code": {
-    "status": "paused",
-    "signals": 0,
-    "considered": 0,
-    "shown": 0
-   },
-   "Codex": {
-    "status": "changed",
-    "signals": 12,
-    "complete": 1.0,
-    "considered": 12,
-    "shown": 4
-   },
-   "Lovable": {
-    "status": "unchanged",
-    "signals": 63,
-    "complete": 1.0,
-    "considered": 63,
-    "shown": 7
-   },
-   "Bolt": {
-    "status": "unchanged",
-    "signals": 3,
-    "complete": 1.0,
-    "considered": 3,
-    "shown": 1
-   },
-   "Replit": {
-    "status": "unchanged",
-    "signals": 14,
-    "complete": 1.0,
-    "considered": 14,
-    "shown": 3
-   },
-   "v0": {
-    "status": "unchanged",
-    "signals": 0,
-    "considered": 0,
-    "shown": 0
-   },
-   "Lovable blog": {
-    "status": "unchanged",
-    "signals": 6,
-    "complete": 1.0,
-    "considered": 4,
-    "shown": 3
-   },
-   "Replit blog": {
-    "status": "unchanged",
-    "signals": 3,
-    "complete": 1.0,
-    "considered": 3,
-    "shown": 2
-   },
-   "Bolt blog": {
-    "status": "unchanged",
-    "signals": 0,
-    "considered": 0,
-    "shown": 0
-   },
-   "OpenAI news": {
-    "status": "changed",
-    "signals": 0,
-    "considered": 0,
-    "shown": 0
-   },
-   "Vercel blog": {
-    "status": "unchanged",
-    "signals": 0,
-    "considered": 0,
-    "shown": 0
-   },
-   "TestingCatalog": {
-    "status": "changed",
-    "signals": 3,
-    "complete": 1.0,
-    "considered": 3,
-    "shown": 3
-   },
-   "Hacker News": {
-    "status": "changed",
-    "signals": 13,
-    "complete": 1.0,
-    "considered": 13,
-    "shown": 0
-   },
-   "TechCrunch": {
-    "status": "changed",
-    "signals": 0,
-    "considered": 0,
-    "shown": 0
-   },
-   "TechCrunch by competitor": {
-    "status": "unchanged",
-    "signals": 1,
-    "complete": 1.0,
-    "considered": 1,
-    "shown": 1
-   },
-   "The Verge": {
-    "status": "unchanged",
     "signals": 0,
     "considered": 0,
     "shown": 0

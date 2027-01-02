@@ -1,14 +1,14 @@
 {
- "generated_at": "2027-01-01T23:22:24.088419+00:00",
+ "generated_at": "2027-01-02T00:22:25.631868+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20270101T232224088927Z",
+  "id": "live-20270102T002225632723Z",
   "trigger": "timer",
   "mode": "live",
   "decisions": "rules-only",
-  "started_at": "2027-01-01T23:22:24.088927+00:00",
-  "finished_at": "2027-01-01T23:22:31.831938+00:00",
+  "started_at": "2027-01-02T00:22:25.632723+00:00",
+  "finished_at": "2027-01-02T00:22:41.462716+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -26,10 +26,10 @@
    },
    "Lovable": {
     "status": "unchanged",
-    "signals": 23,
+    "signals": 18,
     "complete": 1.0,
-    "considered": 23,
-    "shown": 1
+    "considered": 18,
+    "shown": 0
    },
    "Bolt": {
     "status": "unchanged",
@@ -40,10 +40,10 @@
    },
    "Replit": {
     "status": "unchanged",
-    "signals": 7,
-    "complete": 1.0,
-    "considered": 7,
-    "shown": 3
+    "signals": 0,
+    "warning": "Replit gave 0 entries instead of about 7. Its page may have changed.",
+    "considered": 0,
+    "shown": 0
    },
    "v0": {
     "status": "unchanged",
@@ -125,16 +125,18 @@
    }
   },
   "counts": {
-   "signals": 48,
+   "signals": 36,
    "items": 0,
-   "skipped": 48,
+   "skipped": 36,
    "events": 0,
    "events_by_status": {}
   },
   "cost_usd": 0.0,
-  "errors": []
+  "errors": [
+   "Replit gave 0 entries instead of about 7. Its page may have changed."
+  ]
  },
- "last_success_at": "2027-01-01T23:22:31.831938+00:00",
+ "last_success_at": "2027-01-02T00:22:41.462716+00:00",
  "inbox": [
   "evt-codex-9c7613c7"
  ],
@@ -172,5 +174,5 @@
   "to": 24,
   "every": 1
  },
- "next_run_at": "2027-01-02T00:22:00+00:00"
+ "next_run_at": "2027-01-02T01:22:00+00:00"
 }
