@@ -1,14 +1,14 @@
 {
- "generated_at": "2027-01-02T00:22:25.631868+00:00",
+ "generated_at": "2027-01-02T01:22:24.312705+00:00",
  "timezone": "Asia/Jerusalem",
  "stale_after_minutes": 120,
  "last_run": {
-  "id": "live-20270102T002225632723Z",
+  "id": "live-20270102T012224313475Z",
   "trigger": "timer",
   "mode": "live",
   "decisions": "rules-only",
-  "started_at": "2027-01-02T00:22:25.632723+00:00",
-  "finished_at": "2027-01-02T00:22:41.462716+00:00",
+  "started_at": "2027-01-02T01:22:24.313475+00:00",
+  "finished_at": "2027-01-02T01:22:36.687498+00:00",
   "outcome": "ok",
   "sources": {
    "Claude Code": {
@@ -116,7 +116,7 @@
     "shown": 0
    },
    "simonwillison.net": {
-    "status": "unchanged",
+    "status": "changed",
     "signals": 3,
     "url": "https://simonwillison.net/atom/everything/",
     "complete": 1.0,
@@ -136,7 +136,7 @@
    "Replit gave 0 entries instead of about 7. Its page may have changed."
   ]
  },
- "last_success_at": "2027-01-02T00:22:41.462716+00:00",
+ "last_success_at": "2027-01-02T01:22:36.687498+00:00",
  "inbox": [
   "evt-codex-9c7613c7"
  ],
@@ -174,5 +174,5 @@
   "to": 24,
   "every": 1
  },
- "next_run_at": "2027-01-02T01:22:00+00:00"
+ "next_run_at": "2027-01-02T02:22:00+00:00"
 }
